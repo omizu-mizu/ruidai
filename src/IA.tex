@@ -24,6 +24,13 @@
   title={STEP},fonttitle=\sffamily\bfseries\scriptsize,coltitle=white,colbacktitle=green!35!black,
   attach boxed title to top left={xshift=4pt,yshift=-2pt},boxed title style={boxrule=0pt,arc=1pt,top=0pt,bottom=0pt}}
 
+% 方針（アプリでは問題文の下の「方針」ボタンで開く）
+\newcommand{\housin}[1]{\textbf{方針}\quad #1\par\vspace{2pt}}
+% 定義・性質・定理・解法の枠（使う式の直後に置く）
+\newcommand{\kousiki}[2][定理]{\par\hspace*{2em}\tcbox[enhanced,colback=yellow!3,colframe=black!55,boxrule=0.4pt,arc=1pt,
+  borderline={0.4pt}{0pt}{black!55,dashed},frame hidden,left=5pt,right=5pt,top=2pt,bottom=2pt,
+  nobeforeafter,tcbox raise base]{\small{\sffamily\bfseries\scriptsize\color{orange!50!black}#1}\quad #2}\par\vspace{2pt}}
+
 \pagestyle{fancy}
 \fancyhf{}
 \fancyhead[L]{\small\sffamily 数学Ⅰ・A 類題集}
@@ -1189,7 +1196,7 @@ $x^2-y^2=24$ をみたす自然数 $x,\ y$ の組をすべて求めよ．
 
 \ans{1}{指数の計算}
 \begin{kai}
-\textbf{方針}\quad 指数法則 \point{$a^m\times a^n=a^{m+n}$，\ $(a^m)^n=a^{mn}$，\ $(ab)^n=a^nb^n$} を使う．係数は係数どうし，文字は文字ごとにまとめる．\\[2pt]
+\housin{指数法則 \point{$a^m\times a^n=a^{m+n}$，\ $(a^m)^n=a^{mn}$，\ $(ab)^n=a^nb^n$} を使う．係数は係数どうし，文字は文字ごとにまとめる．}
 (1)\ $2^4\times2^3=2^{4+3}=2^7=128$\\[2pt]
 (2)\ $(3^2)^3=3^{2\times3}=3^6=729$\\[2pt]
 (3)\ $x^3y\times xy^4=x^{3+1}y^{1+4}=x^4y^5$\\[2pt]
@@ -1201,7 +1208,7 @@ $x^2-y^2=24$ をみたす自然数 $x,\ y$ の組をすべて求めよ．
 
 \ans{2}{整式の加減}
 \begin{kai}
-\textbf{方針}\quad 式をかっこでくくって代入し，同類項（次数が同じ項）どうしをまとめる．\\[2pt]
+\housin{式をかっこでくくって代入し，同類項（次数が同じ項）どうしをまとめる．}
 $A+B=(2x^2-3x+1)+(x^2+5x-4)$\\
 \hspace*{1.5em}$=(2x^2+x^2)+(-3x+5x)+(1-4)=3x^2+2x-3$\\[2pt]
 $A-B=(2x^2-3x+1)-(x^2+5x-4)=2x^2-3x+1-x^2-5x+4$\\
@@ -1211,7 +1218,7 @@ $A-B=(2x^2-3x+1)-(x^2+5x-4)=2x^2-3x+1-x^2-5x+4$\\
 
 \ans{3}{式の展開}
 \begin{kai}
-\textbf{方針}\quad そのまま展開せず，\point{共通な部分を1つの文字におきかえる}か，\point{組み合わせを工夫して}公式が使える形にする．\\[2pt]
+\housin{そのまま展開せず，\point{共通な部分を1つの文字におきかえる}か，\point{組み合わせを工夫して}公式が使える形にする．}
 (1)\ $x-z=u$ とおくと，$(x+y-z)(x-y-z)=(u+y)(u-y)=u^2-y^2$\\
 \hspace*{1.5em}$=(x-z)^2-y^2=x^2-2xz+z^2-y^2=x^2-y^2+z^2-2xz$\\[2pt]
 (2)\ $x^2-x=t$ とおくと，$x^2-x+1=t+1$，$2x^2-2x-3=2t-3$ だから\\
@@ -1231,7 +1238,7 @@ $A-B=(2x^2-3x+1)-(x^2+5x-4)=2x^2-3x+1-x^2-5x+4$\\
 
 \ans{4}{因数分解}
 \begin{kai}
-\textbf{方針}\quad 共通因数をくくる → 公式 → たすきがけ，の順に考える．文字が多いときは\point{次数の低い文字について整理}する．\\[2pt]
+\housin{共通因数をくくる → 公式 → たすきがけ，の順に考える．文字が多いときは\point{次数の低い文字について整理}する．}
 (1)\ 前2項と後2項に分けてくくると\\
 \hspace*{1.5em}$x^2(3x+2)-4(3x+2)=(x^2-4)(3x+2)=(x+2)(x-2)(3x+2)$\\[2pt]
 (2)\ \point{$x$ について整理}\quad $xy-x-y+1=(y-1)x-(y-1)=(x-1)(y-1)$\\[2pt]
@@ -1251,7 +1258,7 @@ $A-B=(2x^2-3x+1)-(x^2+5x-4)=2x^2-3x+1-x^2-5x+4$\\
 
 \ans{5}{対称式}
 \begin{kai}
-\textbf{方針}\quad 対称式は\point{基本対称式（和と積）で表して}から値を代入する．\\[2pt]
+\housin{対称式は\point{基本対称式（和と積）で表して}から値を代入する．}
 (1)\ (i)\ $x^2+y^2=(x+y)^2-2xy=3^2-2\cdot1=7$\\
 \hspace*{1.5em}(ii)\ $x^3+y^3=(x+y)^3-3xy(x+y)=27-3\cdot1\cdot3=18$\\
 \hspace*{1.5em}(iii)\ $x^4+y^4=(x^2+y^2)^2-2x^2y^2=(x^2+y^2)^2-2(xy)^2=7^2-2\cdot1^2=47$\\[2pt]
@@ -1267,7 +1274,7 @@ $A-B=(2x^2-3x+1)-(x^2+5x-4)=2x^2-3x+1-x^2-5x+4$\\
 
 \ans{6}{実数（有理数・無理数）}
 \begin{kai}
-\textbf{方針}\quad 循環小数は，\point{循環する部分の桁数だけ10倍（100倍，1000倍）してもとの数を引く}と，循環部分が消える．\\[2pt]
+\housin{循環小数は，\point{循環する部分の桁数だけ10倍（100倍，1000倍）してもとの数を引く}と，循環部分が消える．}
 (1)\ (i)\ $x=0.777\cdots$ とおくと $10x=7.777\cdots$．引いて $9x=7$．\quad $x=\dfrac79$\\[2pt]
 \hspace*{1.5em}(ii)\ $y=0.4545\cdots$ とおくと $100y=45.4545\cdots$．引いて $99y=45$．\quad $y=\dfrac{45}{99}=\dfrac5{11}$\\[2pt]
 \hspace*{1.5em}(iii)\ $z=0.216216\cdots$ とおくと $1000z=216.216\cdots$．引いて $999z=216$．\\
@@ -1280,7 +1287,7 @@ $A-B=(2x^2-3x+1)-(x^2+5x-4)=2x^2-3x+1-x^2-5x+4$\\
 
 \ans{7}{無理数の計算（有理化）}
 \begin{kai}
-\textbf{方針}\quad $(a+b)(a-b)=a^2-b^2$ を使って分母の $\sqrt{\ }$ を消す．\\[2pt]
+\housin{$(a+b)(a-b)=a^2-b^2$ を使って分母の $\sqrt{\ }$ を消す．}
 (1)\ 分母分子に $\sqrt7-2$ を掛けて\\
 \hspace*{1.5em}$\dfrac{1}{\sqrt7+2}=\dfrac{\sqrt7-2}{(\sqrt7+2)(\sqrt7-2)}=\dfrac{\sqrt7-2}{7-4}=\dfrac{\sqrt7-2}{3}$\\[4pt]
 (2)\ 項が3つあるので，\point{2つをひとまとめにして} $(2+\sqrt2)+\sqrt6$ と見る．\\
@@ -1292,7 +1299,7 @@ $A-B=(2x^2-3x+1)-(x^2+5x-4)=2x^2-3x+1-x^2-5x+4$\\
 
 \ans{8}{無理数の計算（数値代入）}
 \begin{kai}
-\textbf{方針}\quad $x$ をそのまま代入すると計算が大変．\point{$x$ がみたす2次方程式をつくり，次数を下げる}．\\[2pt]
+\housin{$x$ をそのまま代入すると計算が大変．\point{$x$ がみたす2次方程式をつくり，次数を下げる}．}
 (1)\ \point{$\sqrt5$ を単独にして2乗}\quad $x=\dfrac{\sqrt5+1}{2}$ より $2x-1=\sqrt5$．\\
 \hspace*{1.5em}両辺を2乗して $4x^2-4x+1=5$，\quad $4x^2-4x=4$．\quad よって\quad $x^2-x=1$\\[2pt]
 (2)\ (1)より $x^2=x+1$．これを使って次数を下げる．\\
@@ -1304,7 +1311,7 @@ $A-B=(2x^2-3x+1)-(x^2+5x-4)=2x^2-3x+1-x^2-5x+4$\\
 
 \ans{9}{無理数の大小比較}
 \begin{kai}
-\textbf{方針}\quad 正の数どうしなら，\point{2乗して比べても大小は変わらない}．分母に $\sqrt{\ }$ があるときは有理化してから比べる．\\[2pt]
+\housin{正の数どうしなら，\point{2乗して比べても大小は変わらない}．分母に $\sqrt{\ }$ があるときは有理化してから比べる．}
 (1)\ $16<19<25$ より $\sqrt{16}<\sqrt{19}<\sqrt{25}$．\quad よって $4<\sqrt{19}<5$\\
 \hspace*{1.5em}\point{示すべき式を先に書かない．根拠 → 結論の順に書く}\\[2pt]
 (2)\ それぞれ分母を有理化する．\\
@@ -1317,7 +1324,7 @@ $A-B=(2x^2-3x+1)-(x^2+5x-4)=2x^2-3x+1-x^2-5x+4$\\
 
 \ans{10}{整数部分・小数部分}
 \begin{kai}
-\textbf{方針}\quad 整数部分 $a$ は\point{平方数ではさんで}求める．小数部分は $b=(\text{もとの数})-a$．\\[2pt]
+\housin{整数部分 $a$ は\point{平方数ではさんで}求める．小数部分は $b=(\text{もとの数})-a$．}
 (1)\ $4<7<9$ より $2<\sqrt7<3$．よって整数部分は\quad $a=2$\\
 \hspace*{1.5em}小数部分は\quad $b=\sqrt7-2$\\
 \hspace*{1.5em}\point{「小数部分 $=0.6457\cdots$」のように答えない．$\sqrt7-a$ の形で表す}\\[2pt]
@@ -1330,7 +1337,7 @@ $A-B=(2x^2-3x+1)-(x^2+5x-4)=2x^2-3x+1-x^2-5x+4$\\
 
 \ans{11}{絶対値記号}
 \begin{kai}
-\textbf{方針}\quad \point{$|A|=\begin{cases}A & (A\geqq0)\\ -A & (A<0)\end{cases}$}．中身の符号を調べてから絶対値をはずす．\\[2pt]
+\housin{\point{$|A|=\begin{cases}A & (A\geqq0)\\ -A & (A<0)\end{cases}$}．中身の符号を調べてから絶対値をはずす．}
 (1)\ $\sqrt3=1.73\cdots$ だから，$\sqrt3-2<0$，\quad $1-\sqrt3<0$．\\
 \hspace*{1.5em}よって\quad $|\sqrt3-2|+|1-\sqrt3|=-(\sqrt3-2)-(1-\sqrt3)=-\sqrt3+2-1+\sqrt3=1$\\[2pt]
 (2)\ 中身が0になるのは $x=-2,\ 3$．この2点で符号が変わる．\\
@@ -1344,19 +1351,17 @@ $A-B=(2x^2-3x+1)-(x^2+5x-4)=2x^2-3x+1-x^2-5x+4$\\
 
 \ans{12}{文字式の平方根}
 \begin{kai}
-\begin{kakunin}
-$\sqrt{A^2}=|A|$\quad（$\sqrt{A^2}=A$ とは限らない．たとえば $\sqrt{(-3)^2}=3=|-3|$）\\
-$|A|=\begin{cases}A & (A\geqq0)\\ -A & (A<0)\end{cases}$
-\end{kakunin}
+\housin{根号の中を平方の形にして，\point{$\sqrt{A^2}=|A|$}（$\sqrt{A^2}=A$ ではない）を使う．}
 \begin{steps}
 \textbf{1}\ 根号の中を $(\ \ )^2$ の形にする\\
 \textbf{2}\ $\sqrt{A^2}=|A|$ で絶対値に直す\\
 \textbf{3}\ 絶対値の中身が0になる値で場合分けし，絶対値をはずす
 \end{steps}
-\textbf{方針}\quad 根号の中を平方の形にして，\point{$\sqrt{A^2}=|A|$}（$\sqrt{A^2}=A$ ではない）を使う．\\[2pt]
 $x^2-4x+4=(x-2)^2$，$x^2+6x+9=(x+3)^2$ だから\\
 \hspace*{1.5em}与式 $=\sqrt{(x-2)^2}+\sqrt{(x+3)^2}=|x-2|+|x+3|$\\
+\kousiki[性質]{$\sqrt{A^2}=|A|$\quad（$\sqrt{A^2}=A$ とは限らない）}
 中身が0になる $x=-3,\ 2$ で場合分けする．\\[2pt]
+\kousiki[定義]{$|A|=\begin{cases}A & (A\geqq0)\\ -A & (A<0)\end{cases}$}
 (i)\ $x<-3$ のとき\quad $x-2<0$，$x+3<0$ より\quad $-(x-2)-(x+3)=-2x-1$\\
 (ii)\ $-3\leqq x\leqq2$ のとき\quad $x-2\leqq0$，$x+3\geqq0$ より\quad $-(x-2)+(x+3)=5$\\
 (iii)\ $2<x$ のとき\quad $x-2>0$，$x+3>0$ より\quad $(x-2)+(x+3)=2x+1$
@@ -1364,7 +1369,7 @@ $x^2-4x+4=(x-2)^2$，$x^2+6x+9=(x+3)^2$ だから\\
 
 \ans{13}{2重根号}
 \begin{kai}
-\textbf{方針}\quad \point{$\sqrt{(a+b)\pm2\sqrt{ab}}=\sqrt a\pm\sqrt b$\ \ （$a>b>0$）}．内側を「$2\sqrt{\ }$」の形にし，たして○，かけて△となる2数を探す．\\[2pt]
+\housin{\point{$\sqrt{(a+b)\pm2\sqrt{ab}}=\sqrt a\pm\sqrt b$\ \ （$a>b>0$）}．内側を「$2\sqrt{\ }$」の形にし，たして○，かけて△となる2数を探す．}
 (1)\ たして7，かけて10 となる2数は 5 と 2．\\
 \hspace*{1.5em}$\sqrt{7+2\sqrt{10}}=\sqrt5+\sqrt2$，\quad $\sqrt{7-2\sqrt{10}}=\sqrt5-\sqrt2$\\
 \hspace*{1.5em}よって\quad 与式 $=(\sqrt5+\sqrt2)+(\sqrt5-\sqrt2)=2\sqrt5$\\[2pt]
@@ -1379,7 +1384,7 @@ $x^2-4x+4=(x-2)^2$，$x^2+6x+9=(x+3)^2$ だから\\
 
 \ans{14}{文字係数の方程式}
 \begin{kai}
-\textbf{方針}\quad $(\text{係数})\times x=(\text{定数})$ の形にし，\point{係数が0かどうかで場合分け}する．0で割ることはできない．\\[2pt]
+\housin{$(\text{係数})\times x=(\text{定数})$ の形にし，\point{係数が0かどうかで場合分け}する．0で割ることはできない．}
 $ax+2=x+b$ より\quad $(a-1)x=b-2$\\[2pt]
 (i)\ $a\neq1$ のとき，両辺を $a-1\ (\neq0)$ で割って\quad $x=\dfrac{b-2}{a-1}$\\[2pt]
 (ii)\ $a=1$ のとき，方程式は $0\cdot x=b-2$ となる．左辺はつねに0．\\
@@ -1391,7 +1396,7 @@ $\begin{cases}a\neq1\ \text{のとき，}\ x=\dfrac{b-2}{a-1}\\ a=1,\ b\neq2\ \t
 
 \ans{15}{1次不等式}
 \begin{kai}
-\textbf{方針}\quad 移項して $ax>b$ の形にする．\point{負の数で割る（掛ける）と不等号の向きが逆}になる．分数があれば分母の最小公倍数を掛けて整数係数にする．\\[2pt]
+\housin{移項して $ax>b$ の形にする．\point{負の数で割る（掛ける）と不等号の向きが逆}になる．分数があれば分母の最小公倍数を掛けて整数係数にする．}
 (1)\ $x$ の項を左辺，定数項を右辺に移項して\quad $3x-5x>-4-2$，\quad $-2x>-6$\\
 \hspace*{1.5em}両辺を $-2$ で割って（向きが逆）\quad $x<3$\\[2pt]
 (2)\ 分母 3，2，4 の最小公倍数12を両辺に掛けて\\
@@ -1401,7 +1406,7 @@ $\begin{cases}a\neq1\ \text{のとき，}\ x=\dfrac{b-2}{a-1}\\ a=1,\ b\neq2\ \t
 
 \ans{16}{連立不等式}
 \begin{kai}
-\textbf{方針}\quad それぞれの不等式を解き，\point{数直線上で共通部分}をとる．\\[2pt]
+\housin{それぞれの不等式を解き，\point{数直線上で共通部分}をとる．}
 ①より\quad $2x>7-1$，$2x>6$，\quad $x>3$\\
 ②より\quad $3x\leqq10+5$，$3x\leqq15$，\quad $x\leqq5$\\[2pt]
 数直線で重なった部分をとって\quad $3<x\leqq5$\\
@@ -1410,7 +1415,7 @@ $\begin{cases}a\neq1\ \text{のとき，}\ x=\dfrac{b-2}{a-1}\\ a=1,\ b\neq2\ \t
 
 \ans{17}{文字係数の1次不等式}
 \begin{kai}
-\textbf{方針}\quad $x$ の係数 $a$ で割るが，\point{$a$ の符号で不等号の向きが変わる}．$a=0$ のときは割れないので別に考える．\\[2pt]
+\housin{$x$ の係数 $a$ で割るが，\point{$a$ の符号で不等号の向きが変わる}．$a=0$ のときは割れないので別に考える．}
 (i)\ $a>0$ のとき，両辺を $a$ で割って（向きはそのまま）\quad $x<\dfrac ba$\\[2pt]
 (ii)\ $a<0$ のとき，両辺を $a$ で割って（向きが逆）\quad $x>\dfrac ba$\\[2pt]
 (iii)\ $a=0$ のとき，不等式は $0\cdot x<b$，つまり $0<b$ となる．左辺はつねに0なので，\\
@@ -1419,7 +1424,7 @@ $\begin{cases}a\neq1\ \text{のとき，}\ x=\dfrac{b-2}{a-1}\\ a=1,\ b\neq2\ \t
 
 \ans{18}{絶対値記号のついた1次方程式}
 \begin{kai}
-\textbf{方針}\quad $|A|=c\ (c>0)$ なら $A=\pm c$．絶対値が2つ以上あるときは，\point{中身が0になる値で場合分け}して絶対値をはずす．\\[2pt]
+\housin{$|A|=c\ (c>0)$ なら $A=\pm c$．絶対値が2つ以上あるときは，\point{中身が0になる値で場合分け}して絶対値をはずす．}
 (1)\ $|x+2|=3$ より $x+2=3$ または $x+2=-3$．\quad よって\quad $x=1,\ -5$\\[2pt]
 (2)\ \point{絶対値の中身が0になる $x=0,\ 2$ で場合分け}\\
 \hspace*{1.5em}(i)\ $x<0$ のとき，$|x|=-x$，$|x-2|=-(x-2)$ だから\\
@@ -1434,7 +1439,7 @@ $\begin{cases}a\neq1\ \text{のとき，}\ x=\dfrac{b-2}{a-1}\\ a=1,\ b\neq2\ \t
 
 \ans{19}{絶対値記号のついた1次不等式}
 \begin{kai}
-\textbf{方針}\quad $|A|<c\ (c>0)$ なら $-c<A<c$．絶対値が2つあるときは場合分けし，\point{各範囲で解いた結果と，その範囲の共通部分}をとってから最後に合わせる．\\[2pt]
+\housin{$|A|<c\ (c>0)$ なら $-c<A<c$．絶対値が2つあるときは場合分けし，\point{各範囲で解いた結果と，その範囲の共通部分}をとってから最後に合わせる．}
 (1)\ $|x+1|<3$ より $-3<x+1<3$．各辺から1を引いて\quad $-4<x<2$\\[2pt]
 (2)\ 中身が0になる $x=0,\ 2$ で場合分けする．\\
 \hspace*{1.5em}(i)\ $x<0$ のとき\quad $-x-(x-2)<4$，$-2x<2$，$x>-1$．\\
@@ -1448,7 +1453,7 @@ $\begin{cases}a\neq1\ \text{のとき，}\ x=\dfrac{b-2}{a-1}\\ a=1,\ b\neq2\ \t
 
 \ans{20}{1次不等式の応用}
 \begin{kai}
-\textbf{方針}\quad 求めたい量を $x$ とおき，\point{濃度の条件を食塩の量の条件に言いかえて}不等式をつくる．\\[2pt]
+\housin{求めたい量を $x$ とおき，\point{濃度の条件を食塩の量の条件に言いかえて}不等式をつくる．}
 4\,\% の食塩水を $x$\,g 使うとすると，10\,\% の食塩水は $(600-x)$\,g．\quad ただし $0\leqq x\leqq600$．\\
 含まれる食塩の量は\quad $x\times\dfrac{4}{100}+(600-x)\times\dfrac{10}{100}$\,(g)．\\[2pt]
 600\,g の 6\,\% は $600\times\dfrac{6}{100}=36$\,g，8\,\% は $600\times\dfrac{8}{100}=48$\,g だから
@@ -1463,7 +1468,7 @@ $\begin{cases}a\neq1\ \text{のとき，}\ x=\dfrac{b-2}{a-1}\\ a=1,\ b\neq2\ \t
 \shouans{第2章}{集合と論理}
 \ans{21}{集合に関する様々な記号}
 \begin{kai}
-\textbf{方針}\quad まず $A,\ B,\ A\cap B$ の要素を書き並べる．\point{要素と集合の関係は $\in,\ \notin$，集合と集合の関係は $\subset,\ \supset$}．\\[2pt]
+\housin{まず $A,\ B,\ A\cap B$ の要素を書き並べる．\point{要素と集合の関係は $\in,\ \notin$，集合と集合の関係は $\subset,\ \supset$}．}
 $A=\{2,\ 4,\ 6,\ \cdots,\ 20\}$，\quad $B=\{3,\ 6,\ 9,\ 12,\ 15,\ 18\}$\\
 $A\cap B$ は2の倍数かつ3の倍数，つまり6の倍数だから\quad $A\cap B=\{6,\ 12,\ 18\}$\\[2pt]
 (1)\ (i)\ 9は奇数なので $A$ の要素でない．\quad $9\notin A$\\
@@ -1476,7 +1481,7 @@ $A\cap B$ は2の倍数かつ3の倍数，つまり6の倍数だから\quad $A\c
 
 \ans{22}{集合の関係}
 \begin{kai}
-\textbf{方針}\quad \point{数直線に $A,\ B$ を図示して考える}．端の点に「$=$」がつくかつかないかに注意する．\\[2pt]
+\housin{\point{数直線に $A,\ B$ を図示して考える}．端の点に「$=$」がつくかつかないかに注意する．}
 $A$ は $-2$ 以上 $2$ 以下，$B$ は $0$ より小さいか $3$ より大きい範囲．\\[2pt]
 (1)\ $A$ に含まれない部分だから\quad $\overline A=\{x\,|\,x<-2,\ 2<x\}$\\
 \hspace*{1.5em}\point{補集合では端の等号がつけかわる（$\leqq$ ↔ $<$）}\\[2pt]
@@ -1492,7 +1497,7 @@ $A$ は $-2$ 以上 $2$ 以下，$B$ は $0$ より小さいか $3$ より大き
 
 \ans{23}{集合の要素の個数}
 \begin{kai}
-\textbf{方針}\quad \point{1から $N$ までに $m$ の倍数は「$N\div m$ の商」の個数だけある}．「かつ」は公倍数，和集合は包含と排除の原理で求める．\\[2pt]
+\housin{\point{1から $N$ までに $m$ の倍数は「$N\div m$ の商」の個数だけある}．「かつ」は公倍数，和集合は包含と排除の原理で求める．}
 (1)\ $200\div2=100$，\quad $200\div3=66$ 余り2，\quad $200\div7=28$ 余り4 より\\
 \hspace*{1.5em}$n(A)=100$，\quad $n(B)=66$，\quad $n(C)=28$\\[2pt]
 (2)\ 2と3，3と7，7と2はそれぞれ互いに素なので，最小公倍数はその積．\\
@@ -1506,7 +1511,7 @@ $A$ は $-2$ 以上 $2$ 以下，$B$ は $0$ より小さいか $3$ より大き
 
 \ans{24}{命題の真偽}
 \begin{kai}
-\textbf{方針}\quad 「$p\Rightarrow q$」に対し，逆は「$q\Rightarrow p$」，裏は「$\overline p\Rightarrow\overline q$」，対偶は「$\overline q\Rightarrow\overline p$」．\point{もとの命題と対偶の真偽は一致する}．偽を示すには反例を1つあげる．\\[2pt]
+\housin{「$p\Rightarrow q$」に対し，逆は「$q\Rightarrow p$」，裏は「$\overline p\Rightarrow\overline q$」，対偶は「$\overline q\Rightarrow\overline p$」．\point{もとの命題と対偶の真偽は一致する}．偽を示すには反例を1つあげる．}
 (1)\ まず，もとの命題は真（$x\geqq2>0$，$y\geqq2>0$ より $xy\geqq2\cdot2=4$）．\\
 \hspace*{1.5em}「$x\geqq2$ かつ $y\geqq2$」の否定は「$x<2$ または $y<2$」であることに注意する．\\[2pt]
 \hspace*{1.5em}逆：$xy\geqq4$ ならば $x\geqq2$ かつ $y\geqq2$．\\
@@ -1531,7 +1536,7 @@ $A$ は $-2$ 以上 $2$ 以下，$B$ は $0$ より小さいか $3$ より大き
 
 \ans{25}{必要条件・十分条件}
 \begin{kai}
-\textbf{方針}\quad \point{「$p\Rightarrow q$」が真のとき，$p$ は $q$ であるための十分条件，$q$ は $p$ であるための必要条件}．$p\Rightarrow q$ と $q\Rightarrow p$ の真偽をそれぞれ調べる．範囲で表せる条件は，集合の包含関係（小さい方が十分条件）で判断する．\\[2pt]
+\housin{\point{「$p\Rightarrow q$」が真のとき，$p$ は $q$ であるための十分条件，$q$ は $p$ であるための必要条件}．$p\Rightarrow q$ と $q\Rightarrow p$ の真偽をそれぞれ調べる．範囲で表せる条件は，集合の包含関係（小さい方が十分条件）で判断する．}
 (1)\ $x^2=9$ を解くと $x=\pm3$．\\
 \hspace*{1.5em}「$x=3\Rightarrow x^2=9$」は真．「$x^2=9\Rightarrow x=3$」は $x=-3$ が反例で偽．\quad \textbf{十分条件}\\[2pt]
 (2)\ $|p-2|<3$ より $-3<p-2<3$，\quad $-1<p<5$．\quad $|p|<1$ より $-1<p<1$．\\
@@ -1551,7 +1556,7 @@ $A$ は $-2$ 以上 $2$ 以下，$B$ は $0$ より小さいか $3$ より大き
 \shouans{第3章}{2次関数}
 \ans{26}{1次関数のグラフ}
 \begin{kai}
-\textbf{方針}\quad $y=mx+n$ は傾き $m$，$y$ 切片 $n$ の直線．$y=k$ は $x$ 軸に平行，$x=k$ は $y$ 軸に平行な直線．絶対値を含む関数は，\point{中身の符号で場合分けしてから}値域を考える．\\[2pt]
+\housin{$y=mx+n$ は傾き $m$，$y$ 切片 $n$ の直線．$y=k$ は $x$ 軸に平行，$x=k$ は $y$ 軸に平行な直線．絶対値を含む関数は，\point{中身の符号で場合分けしてから}値域を考える．}
 (1)\\
 \begin{tikzpicture}[scale=0.42]
 \ax{-3}{3}{-2.5}{2.5}
@@ -1589,7 +1594,7 @@ $A$ は $-2$ 以上 $2$ 以下，$B$ は $0$ より小さいか $3$ より大き
 
 \ans{27}{点の移動}
 \begin{kai}
-\textbf{方針}\quad 平行移動は座標に移動量を加える．対称移動は\point{どの座標の符号が変わるか}を考える．\\[2pt]
+\housin{平行移動は座標に移動量を加える．対称移動は\point{どの座標の符号が変わるか}を考える．}
 (1)\ $x$ 座標に3，$y$ 座標に $-2$ を加えて\quad $(2+3,\ -3-2)=(5,\ -5)$\\[2pt]
 (2)\ $x$ 軸に関して対称：$y$ 座標の符号が変わる．\quad $(2,\ 3)$\\[2pt]
 (3)\ $y$ 軸に関して対称：$x$ 座標の符号が変わる．\quad $(-2,\ -3)$\\[2pt]
@@ -1615,7 +1620,7 @@ $A$ は $-2$ 以上 $2$ 以下，$B$ は $0$ より小さいか $3$ より大き
 
 \ans{28}{平方完成}
 \begin{kai}
-\textbf{方針}\quad \point{$x^2$ の係数で $x$ の項までをくくり}，$x^2+2px=(x+p)^2-p^2$ を使う．定数項はくくらない．\\[2pt]
+\housin{\point{$x^2$ の係数で $x$ の項までをくくり}，$x^2+2px=(x+p)^2-p^2$ を使う．定数項はくくらない．}
 (1)\ $y=-x^2+4x-1=-(x^2-4x)-1$\\
 \hspace*{1.5em}$x^2-4x=(x-2)^2-4$ だから\\
 \hspace*{1.5em}$y=-\{(x-2)^2-4\}-1=-(x-2)^2+4-1=-(x-2)^2+3$\\
@@ -1628,7 +1633,7 @@ $A$ は $-2$ 以上 $2$ 以下，$B$ は $0$ より小さいか $3$ より大き
 
 \ans{29}{2次関数 $y=a(x-p)^2+q$ のグラフ}
 \begin{kai}
-\textbf{方針}\quad 平方完成して $y=a(x-p)^2+q$ の形にすると，\point{頂点 $(p,\ q)$，$a>0$ なら下に凸，$a<0$ なら上に凸}．$y$ 切片（$x=0$ のときの $y$）もかき込む．\\[2pt]
+\housin{平方完成して $y=a(x-p)^2+q$ の形にすると，\point{頂点 $(p,\ q)$，$a>0$ なら下に凸，$a<0$ なら上に凸}．$y$ 切片（$x=0$ のときの $y$）もかき込む．}
 (1)\ 下に凸，頂点 $(-2,\ -1)$，$y$ 切片 $3$\qquad
 (2)\ $y=2(x^2+2x)-1=2\{(x+1)^2-1\}-1=2(x+1)^2-3$．下に凸，頂点 $(-1,\ -3)$，$y$ 切片 $-1$\\[2pt]
 (3)\ $y=-2\left(x^2-\dfrac52x\right)-2=-2\left\{\left(x-\dfrac54\right)^2-\dfrac{25}{16}\right\}-2=-2\left(x-\dfrac54\right)^2+\dfrac98$．\\
@@ -1671,8 +1676,7 @@ $A$ は $-2$ 以上 $2$ 以下，$B$ は $0$ より小さいか $3$ より大き
 
 \ans{30}{放物線の平行移動}
 \begin{kai}
-\textbf{方針}\quad 平行移動しても\point{$x^2$ の係数（形と凸の向き）は変わらない}．頂点がどこへ移るかを考える．\\
-（$x$ 軸方向に $p$，$y$ 軸方向に $q$ の平行移動は，$x$ を $x-p$，$y$ を $y-q$ におきかえてもよい．）\\[2pt]
+\housin{平行移動しても\point{$x^2$ の係数（形と凸の向き）は変わらない}．頂点がどこへ移るかを考える．\\（$x$ 軸方向に $p$，$y$ 軸方向に $q$ の平行移動は，$x$ を $x-p$，$y$ を $y-q$ におきかえてもよい．）}
 (1)\ (i)\ $y=3x^2$ の頂点 $(0,\ 0)$ は $(2,\ -3)$ に移る．\quad $y=3(x-2)^2-3$\\
 \hspace*{1.5em}(ii)\ $y=x^2+4x+1=(x+2)^2-3$ より頂点は $(-2,\ -3)$．\\
 \hspace*{1.5em}これを移動すると $(-2+2,\ -3-3)=(0,\ -6)$．\quad $y=x^2-6$\\[2pt]
@@ -1698,8 +1702,7 @@ $A$ は $-2$ 以上 $2$ 以下，$B$ は $0$ より小さいか $3$ より大き
 
 \ans{31}{放物線の対称移動}
 \begin{kai}
-\textbf{方針}\quad \point{頂点を移動し，凸の向きも確認}する．$x$ 軸対称・原点対称では凸の向きが逆になる．\\
-（式で考えるなら，$x$ 軸対称は $y\to-y$，$y$ 軸対称は $x\to-x$，原点対称は両方をおきかえる．）\\[2pt]
+\housin{\point{頂点を移動し，凸の向きも確認}する．$x$ 軸対称・原点対称では凸の向きが逆になる．\\（式で考えるなら，$x$ 軸対称は $y\to-y$，$y$ 軸対称は $x\to-x$，原点対称は両方をおきかえる．）}
 $y=x^2+6x+5=(x+3)^2-4$ より，頂点は $(-3,\ -4)$，下に凸．\\[2pt]
 \begin{center}
 \begin{tikzpicture}[x=2.6mm,y=2.6mm]
@@ -1737,7 +1740,7 @@ $y=x^2+6x+5=(x+3)^2-4$ より，頂点は $(-3,\ -4)$，下に凸．\\[2pt]
 
 \ans{32}{放物線の移動}
 \begin{kai}
-\textbf{方針}\quad \point{具体的にわかっている移動後の式から，移動を逆にたどる}．逆にたどるときは移動の順番も逆にする．\\[2pt]
+\housin{\point{具体的にわかっている移動後の式から，移動を逆にたどる}．逆にたどるときは移動の順番も逆にする．}
 移動後の放物線は $y=-x^2+4x-1=-(x-2)^2+3$ より，頂点 $(2,\ 3)$，上に凸．\\[2pt]
 最後の移動「$x$ 軸に関する対称移動」をもとにもどす（もう一度 $x$ 軸に関して対称移動する）と，\\
 \hspace*{1.5em}頂点 $(2,\ -3)$ で下に凸．\\
@@ -1765,7 +1768,7 @@ $y=x^2+6x+5=(x+3)^2-4$ より，頂点は $(-3,\ -4)$，下に凸．\\[2pt]
 
 \ans{33}{2次関数の決定}
 \begin{kai}
-\textbf{方針}\quad 条件に合わせて式の形を選ぶ．\point{頂点がわかれば $y=a(x-p)^2+q$，$x$ 軸との交点がわかれば $y=a(x-\alpha)(x-\beta)$，3点なら $y=ax^2+bx+c$}．\\[2pt]
+\housin{条件に合わせて式の形を選ぶ．\point{頂点がわかれば $y=a(x-p)^2+q$，$x$ 軸との交点がわかれば $y=a(x-\alpha)(x-\beta)$，3点なら $y=ax^2+bx+c$}．}
 (1)\ 頂点が $(1,\ -2)$ だから $y=a(x-1)^2-2$ とおく．\\
 \hspace*{1.5em}点 $(3,\ 6)$ を通るので $6=a(3-1)^2-2$，\quad $4a=8$，\quad $a=2$．\quad $y=2(x-1)^2-2$\\[2pt]
 (2)\ $x$ 軸と $x=-1,\ 3$ で交わるから $y=a(x+1)(x-3)$ とおく．\\
@@ -1785,7 +1788,7 @@ $y=x^2+6x+5=(x+3)^2-4$ より，頂点は $(-3,\ -4)$，下に凸．\\[2pt]
 
 \ans{34}{絶対値記号のついた関数のグラフ}
 \begin{kai}
-\textbf{方針}\quad 絶対値は\point{中身の符号で場合分けしてはずす}．$y=|f(x)|$ のグラフは，$y=f(x)$ のグラフの $x$ 軸より下の部分を $x$ 軸に関して折り返したもの．\\[2pt]
+\housin{絶対値は\point{中身の符号で場合分けしてはずす}．$y=|f(x)|$ のグラフは，$y=f(x)$ のグラフの $x$ 軸より下の部分を $x$ 軸に関して折り返したもの．}
 (1)\ $y=\begin{cases}x+2 & (x\geqq-2)\\ -x-2 & (x<-2)\end{cases}$\quad $y=x+2$ のグラフの $x$ 軸より下の部分を折り返す．\\
 (2)\ 中身が0になる $x=0,\ 2$ で場合分けして\quad $y=\begin{cases}-2x+2 & (x<0)\\ 2 & (0\leqq x<2)\\ 2x-2 & (2\leqq x)\end{cases}$\\[2pt]
 (3)\ $y=x^2-2x-3=(x-1)^2-4$ のグラフの $x$ 軸より下の部分を折り返す．$x$ 軸との交点は $x=-1,\ 3$．\\
@@ -1826,7 +1829,7 @@ $y=x^2+6x+5=(x+3)^2-4$ より，頂点は $(-3,\ -4)$，下に凸．\\[2pt]
 
 \ans{35}{最大・最小（Ⅰ）}
 \begin{kai}
-\textbf{方針}\quad グラフをかき，\point{定義域の両端と頂点の $y$ 座標を比べる}．定義域の端が含まれない（$<$）ときは，その値をとらないことに注意．\\[2pt]
+\housin{グラフをかき，\point{定義域の両端と頂点の $y$ 座標を比べる}．定義域の端が含まれない（$<$）ときは，その値をとらないことに注意．}
 (1)\ 傾きが負なので右下がりの直線．$x=-1$ のとき $y=5$，$x=2$ のとき $y=-4$．\\
 \hspace*{1.5em}$x=-1$ のとき最大値 $5$，\quad $x=2$ のとき最小値 $-4$
 \begin{center}
@@ -1941,22 +1944,20 @@ $y=x^2+6x+5=(x+3)^2-4$ より，頂点は $(-3,\ -4)$，下に凸．\\[2pt]
 
 \ans{36}{最大・最小（Ⅱ）}
 \begin{kai}
-\begin{kakunin}
-下に凸の2次関数の定義域 $p\leqq x\leqq q$ での最大・最小は，\textbf{頂点}と\textbf{定義域の両端}のどれかでとる．\\
-最小：軸が定義域の中なら頂点，外なら軸に近い端．\quad 最大：軸から遠い方の端．
-\end{kakunin}
+\housin{平方完成して軸 $x=a$ を求め，\point{軸と定義域 $0\leqq x\leqq2$ の位置関係で場合分け}する．最小値は「軸が定義域の左・中・右」，最大値は「軸が定義域の中央 $x=1$ より左か右か」で分ける．}
 \begin{steps}
 \textbf{1}\ 平方完成して軸 $x=a$ を求める\\
 \textbf{2}\ 最小値：軸が定義域の「左・中・右」で場合分け\\
 \textbf{3}\ 最大値：軸が定義域の中央 $x=1$ より「左・右」で場合分け\\
 \textbf{4}\ (3)は場合ごとに方程式を解き，その場合の範囲に入るか確かめる
 \end{steps}
-\textbf{方針}\quad 平方完成して軸 $x=a$ を求め，\point{軸と定義域 $0\leqq x\leqq2$ の位置関係で場合分け}する．最小値は「軸が定義域の左・中・右」，最大値は「軸が定義域の中央 $x=1$ より左か右か」で分ける．\\[2pt]
 $f(x)=x^2-2ax+3=(x-a)^2+3-a^2$．下に凸で，軸は $x=a$．\\
+\kousiki[定理]{$x^2+2px=(x+p)^2-p^2$}
 $f(0)=3$，\quad $f(2)=4-4a+3=7-4a$，\quad $f(a)=3-a^2$\\[2pt]
 (1)\ (i)\ $a<0$ のとき（軸が定義域の左），$f(x)$ は $0\leqq x\leqq2$ で増加．\quad $m(a)=f(0)=3$\\
 \hspace*{1.5em}(ii)\ $0\leqq a\leqq2$ のとき（軸が定義域の中），頂点で最小．\quad $m(a)=f(a)=3-a^2$\\
 \hspace*{1.5em}(iii)\ $2<a$ のとき（軸が定義域の右），$f(x)$ は減少．\quad $m(a)=f(2)=7-4a$\\[2pt]
+\kousiki[性質]{下に凸の2次関数の最小値：軸が定義域の中なら頂点，外なら軸に近い端}
 \begin{center}
 \begin{tikzpicture}[x=4mm,y=3.5mm]
 \fill[blue!10] (0,-0.3) rectangle (2,3.6);\draw[->] (-1.6,0)--(3.6,0) node[right]{\tiny $x$};
@@ -1984,6 +1985,7 @@ $f(0)=3$，\quad $f(2)=4-4a+3=7-4a$，\quad $f(a)=3-a^2$\\[2pt]
 \end{tikzpicture}
 \end{center}
 (2)\ \point{下に凸のグラフでは，軸から遠い方の端で最大になる}．定義域の中央は $x=1$．\\
+\kousiki[性質]{下に凸の2次関数の最大値：軸から遠い方の端}
 \hspace*{1.5em}(i)\ $a\leqq1$ のとき，$x=2$ の方が軸から遠い（$a=1$ のときは両端で等しい）．\\
 \hspace*{3em}$M(a)=f(2)=7-4a$\\
 \hspace*{1.5em}(ii)\ $1<a$ のとき，$x=0$ の方が軸から遠い．\quad $M(a)=f(0)=3$\\[2pt]
@@ -2015,7 +2017,7 @@ $f(0)=3$，\quad $f(2)=4-4a+3=7-4a$，\quad $f(a)=3-a^2$\\[2pt]
 
 \ans{37}{最大・最小（Ⅲ）}
 \begin{kai}
-\textbf{方針}\quad (1)は条件式で1文字を消去して1変数の2次関数にする．(2)はおきかえで2次関数にする．どちらも\point{新しい変数の動く範囲を必ず求める}．\\[2pt]
+\housin{(1)は条件式で1文字を消去して1変数の2次関数にする．(2)はおきかえで2次関数にする．どちらも\point{新しい変数の動く範囲を必ず求める}．}
 (1)\ $2x+y=4$ より $y=4-2x$．\point{消した文字の条件を残った文字に移す}\\
 \hspace*{1.5em}$y\geqq0$ より $4-2x\geqq0$，$x\leqq2$．$x\geqq0$ とあわせて\quad $0\leqq x\leqq2$\\[2pt]
 \hspace*{1.5em}$xy=x(4-2x)=-2x^2+4x=-2(x-1)^2+2$\\
@@ -2088,7 +2090,7 @@ $f(0)=3$，\quad $f(2)=4-4a+3=7-4a$，\quad $f(a)=3-a^2$\\[2pt]
 
 \ans{38}{最大・最小（Ⅳ）}
 \begin{kai}
-\textbf{方針}\quad 2変数の2次式は，\point{まず一方の文字について平方完成し，残りをもう一方の文字について平方完成}する．\\[2pt]
+\housin{2変数の2次式は，\point{まず一方の文字について平方完成し，残りをもう一方の文字について平方完成}する．}
 (1)\ \point{$x$ について整理して平方完成}．$x$ を含む項は $x^2-4xy+2x=x^2-2(2y-1)x$ だから\\
 \hspace*{1.5em}$z=x^2-2(2y-1)x+5y^2-6y+4$\\
 \hspace*{1.5em}$=\{x-(2y-1)\}^2-(2y-1)^2+5y^2-6y+4$\\
@@ -2103,7 +2105,7 @@ $f(0)=3$，\quad $f(2)=4-4a+3=7-4a$，\quad $f(a)=3-a^2$\\[2pt]
 
 \ans{39}{最大・最小（Ⅴ）}
 \begin{kai}
-\textbf{方針}\quad 平行線による相似（比）を使って，長方形の2辺を $x$ で表す．\point{図形の問題では変数に範囲がつく}．\\[2pt]
+\housin{平行線による相似（比）を使って，長方形の2辺を $x$ で表す．\point{図形の問題では変数に範囲がつく}．}
 $\angle\mathrm{ACB}=90^\circ$ だから，三平方の定理より\quad $\mathrm{AB}=\sqrt{6^2+8^2}=10$\\[2pt]
 \begin{center}
 \begin{tikzpicture}[scale=0.42]
@@ -2132,7 +2134,7 @@ $\angle\mathrm{ACB}=90^\circ$ だから，三平方の定理より\quad $\mathrm
 
 \ans{40}{2次方程式の解とその判別}
 \begin{kai}
-\textbf{方針}\quad 因数分解できなければ解の公式．\point{同じ式のかたまりはおきかえ}，4次式は $x^2$ の2次式と見る．おきかえた文字の範囲にも注意．\\[2pt]
+\housin{因数分解できなければ解の公式．\point{同じ式のかたまりはおきかえ}，4次式は $x^2$ の2次式と見る．おきかえた文字の範囲にも注意．}
 (1)\ (i)\ $x^2+6x-3=0$．$x$ の係数が偶数なので $b'=3$ の公式を使って\\
 \hspace*{1.5em}$x=-3\pm\sqrt{3^2-1\cdot(-3)}=-3\pm\sqrt{12}=-3\pm2\sqrt3$\\[2pt]
 \hspace*{1.5em}(ii)\ $x^2=X$ とおくと $X^2-13X+36=0$，$(X-4)(X-9)=0$．\\
@@ -2150,7 +2152,7 @@ $\angle\mathrm{ACB}=90^\circ$ だから，三平方の定理より\quad $\mathrm
 
 \ans{41}{放物線と $x$ 軸との位置関係}
 \begin{kai}
-\textbf{方針}\quad 平方完成して，\point{凸の向きと頂点の $y$ 座標の符号で判断}する（判別式の符号で判断してもよい）．共有点の $x$ 座標は $y=0$ とおいた2次方程式の解．\\[2pt]
+\housin{平方完成して，\point{凸の向きと頂点の $y$ 座標の符号で判断}する（判別式の符号で判断してもよい）．共有点の $x$ 座標は $y=0$ とおいた2次方程式の解．}
 (1)\ $y=(x-1)^2-4$．下に凸で頂点の $y$ 座標 $-4<0$ だから，$x$ 軸と異なる2点で交わる．\\
 \hspace*{1.5em}$x^2-2x-3=0$，$(x+1)(x-3)=0$ より\quad $x=-1,\ 3$\\[2pt]
 (2)\ $y=-(x^2-6x)-7=-(x-3)^2+2$．上に凸で頂点の $y$ 座標 $2>0$ だから，異なる2点で交わる．\\
@@ -2196,7 +2198,7 @@ $\angle\mathrm{ACB}=90^\circ$ だから，三平方の定理より\quad $\mathrm
 
 \ans{42}{放物線と直線との位置関係}
 \begin{kai}
-\textbf{方針}\quad 共有点の $x$ 座標は2式を連立した方程式の実数解．\point{連立してできる2次方程式の判別式の符号}で個数がわかる．\\[2pt]
+\housin{共有点の $x$ 座標は2式を連立した方程式の実数解．\point{連立してできる2次方程式の判別式の符号}で個数がわかる．}
 (1)\ $x^2-4x+5=2x$ より $x^2-6x+5=0$．\quad $\dfrac D4=(-3)^2-5=4>0$．\quad 共有点は2個\\
 \hspace*{1.5em}（実際，$(x-1)(x-5)=0$ より共有点の $x$ 座標は $1,\ 5$）\\[2pt]
 (2)\ $x^2-4x+5=2x-4$ より $x^2-6x+9=0$．\quad $\dfrac D4=(-3)^2-9=0$．\quad 共有点は1個（接する）\\[2pt]
@@ -2219,7 +2221,7 @@ $\angle\mathrm{ACB}=90^\circ$ だから，三平方の定理より\quad $\mathrm
 
 \ans{43}{放物線の接線}
 \begin{kai}
-\textbf{方針}\quad \point{放物線と直線が接する ⇔ 連立した2次方程式が重解をもつ ⇔ 判別式 $=0$}．\\[2pt]
+\housin{\point{放物線と直線が接する ⇔ 連立した2次方程式が重解をもつ ⇔ 判別式 $=0$}．}
 $y$ を消去して $x^2+4x+1=-2x+a$．整理して\quad $x^2+6x+(1-a)=0$ ……①\\
 放物線と直線が接するのは①が重解をもつときだから\\
 \hspace*{1.5em}$\dfrac D4=3^2-1\cdot(1-a)=8+a=0$．\quad $a=-8$\\[2pt]
@@ -2238,7 +2240,7 @@ $y$ を消去して $x^2+4x+1=-2x+a$．整理して\quad $x^2+6x+(1-a)=0$ ……
 
 \ans{44}{2次不等式}
 \begin{kai}
-\textbf{方針}\quad $x^2$ の係数を正にしてから，\point{$y=(\text{左辺})$ のグラフが $x$ 軸より上（下）にある $x$ の範囲}を読む．$(x-\alpha)(x-\beta)<0$ なら $\alpha<x<\beta$，$>0$ なら $x<\alpha,\ \beta<x$（$\alpha<\beta$）．\\[2pt]
+\housin{$x^2$ の係数を正にしてから，\point{$y=(\text{左辺})$ のグラフが $x$ 軸より上（下）にある $x$ の範囲}を読む．$(x-\alpha)(x-\beta)<0$ なら $\alpha<x<\beta$，$>0$ なら $x<\alpha,\ \beta<x$（$\alpha<\beta$）．}
 (1)\ $(x-1)(x-4)<0$ より\quad $1<x<4$\\[2pt]
 \begin{center}
 \begin{tikzpicture}[x=3.2mm,y=2.5mm]
@@ -2298,7 +2300,7 @@ $y$ を消去して $x^2+4x+1=-2x+a$．整理して\quad $x^2+6x+(1-a)=0$ ……
 
 \ans{45}{係数の符号}
 \begin{kai}
-\textbf{方針}\quad グラフから読みとれること（\point{凸の向き，軸の位置，$y$ 切片，$x$ 軸との交点の個数，特定の $x$ での $y$ の符号}）を，それぞれ係数の式に言いかえる．$f(x)=ax^2+bx+c$ とおく．\\[2pt]
+\housin{グラフから読みとれること（\point{凸の向き，軸の位置，$y$ 切片，$x$ 軸との交点の個数，特定の $x$ での $y$ の符号}）を，それぞれ係数の式に言いかえる．$f(x)=ax^2+bx+c$ とおく．}
 (1)\ グラフは上に凸だから\quad $a<0$\\[2pt]
 (2)\ 軸は $x=-\dfrac{b}{2a}$ で，これが $y$ 軸より左にあるから $-\dfrac{b}{2a}<0$，すなわち $\dfrac{b}{2a}>0$．\\
 \hspace*{1.5em}$a<0$ だから $b$ も負．\quad $b<0$\\[2pt]
@@ -2313,7 +2315,7 @@ $y$ を消去して $x^2+4x+1=-2x+a$．整理して\quad $x^2+6x+(1-a)=0$ ……
 
 \ans{46}{解の配置}
 \begin{kai}
-\textbf{方針}\quad $y=f(x)$ のグラフ（下に凸の放物線）が $x$ 軸とどこで交わるかを考える．調べるのは \point{判別式，軸の位置，区間の端での $f$ の値} の3つ．\\[2pt]
+\housin{$y=f(x)$ のグラフ（下に凸の放物線）が $x$ 軸とどこで交わるかを考える．調べるのは \point{判別式，軸の位置，区間の端での $f$ の値} の3つ．}
 $f(x)=x^2+2ax+a+2=(x+a)^2-a^2+a+2$ より，軸は直線 $x=-a$．\\
 判別式は\quad $\dfrac D4=a^2-(a+2)=a^2-a-2=(a+1)(a-2)$\\[4pt]
 (1)\ 2つの交点がともに $x>0$ の部分にあるための条件は，次の3つが同時に成りたつこと．\\
@@ -2364,7 +2366,7 @@ $f(x)=x^2+2ax+a+2=(x+a)^2-a^2+a+2$ より，軸は直線 $x=-a$．\\
 
 \ans{47}{絶対不等式（Ⅰ）}
 \begin{kai}
-\textbf{方針}\quad 「範囲内のすべての $x$ で $f(x)\geqq0$」 ⇔ \point{範囲内での $f(x)$ の最小値 $\geqq0$}．\\[2pt]
+\housin{「範囲内のすべての $x$ で $f(x)\geqq0$」 ⇔ \point{範囲内での $f(x)$ の最小値 $\geqq0$}．}
 $f(x)=2x+a$ とおく．傾きが正なので，$x\geqq2$ で $f(x)$ は増加する．\\
 よって，$x\geqq2$ における最小値は\quad $f(2)=4+a$\\[2pt]
 \begin{center}
@@ -2384,7 +2386,7 @@ $f(x)=2x+a$ とおく．傾きが正なので，$x\geqq2$ で $f(x)$ は増加�
 
 \ans{48}{絶対不等式（Ⅱ）}
 \begin{kai}
-\textbf{方針}\quad 下に凸の放物線 $y=f(x)$ が\point{つねに $x$ 軸より上にある ⇔ 頂点の $y$ 座標 $>0$ ⇔ 判別式 $D<0$}．\\[2pt]
+\housin{下に凸の放物線 $y=f(x)$ が\point{つねに $x$ 軸より上にある ⇔ 頂点の $y$ 座標 $>0$ ⇔ 判別式 $D<0$}．}
 $f(x)=x^2+2ax+2a+8=(x+a)^2-a^2+2a+8$\\
 頂点の $y$ 座標は $-a^2+2a+8$．すべての $x$ で $f(x)>0$ となる条件は\\
 \hspace*{1.5em}$-a^2+2a+8>0$，\quad $a^2-2a-8<0$，\quad $(a+2)(a-4)<0$\\
@@ -2403,7 +2405,7 @@ $f(x)=x^2+2ax+2a+8=(x+a)^2-a^2+2a+8$\\
 
 \ans{49}{文字係数の2次不等式}
 \begin{kai}
-\textbf{方針}\quad 左辺を因数分解すると解が $2$ と $a$．\point{2と $a$ の大小で場合分け}する．整数解の個数は数直線で考える．\\[2pt]
+\housin{左辺を因数分解すると解が $2$ と $a$．\point{2と $a$ の大小で場合分け}する．整数解の個数は数直線で考える．}
 (1)\ $x^2-(a+2)x+2a=(x-2)(x-a)$ だから，①は $(x-2)(x-a)<0$．\\
 \hspace*{1.5em}(i)\ $a<2$ のとき\quad $a<x<2$\\
 \hspace*{1.5em}(ii)\ $a=2$ のとき，$(x-2)^2<0$ となり\quad 解なし\\
@@ -2429,7 +2431,7 @@ $f(x)=x^2+2ax+2a+8=(x+a)^2-a^2+2a+8$\\
 
 \ans{50}{絶対値記号のついた2次方程式}
 \begin{kai}
-\textbf{方針}\quad (1)は \point{$x^2=|x|^2$} を使い $|x|$ の2次方程式と見る．(2)は絶対値の中身の符号で場合分けし，\point{求めた解が場合分けの範囲に入るか}を確かめる．\\[2pt]
+\housin{(1)は \point{$x^2=|x|^2$} を使い $|x|$ の2次方程式と見る．(2)は絶対値の中身の符号で場合分けし，\point{求めた解が場合分けの範囲に入るか}を確かめる．}
 (1)\ $x^2=|x|^2$ だから，①は $|x|^2-3|x|-4=0$，\quad $(|x|+1)(|x|-4)=0$\\
 \hspace*{1.5em}$|x|\geqq0$ より $|x|+1>0$ だから $|x|=4$．\quad $x=\pm4$\\[2pt]
 (2)\ $x^2-x-6=(x+2)(x-3)$ は，$x\leqq-2,\ 3\leqq x$ で $0$ 以上，$-2<x<3$ で負．\\[2pt]
@@ -2460,7 +2462,7 @@ $f(x)=x^2+2ax+2a+8=(x+a)^2-a^2+2a+8$\\
 
 \ans{51}{絶対値記号のついた2次不等式}
 \begin{kai}
-\textbf{方針}\quad (1)は $x^2=|x|^2$ を使う．(2)は場合分けし，\point{各場合で「解いた結果」と「場合分けの範囲」の共通部分}をとってから合わせる．\\[2pt]
+\housin{(1)は $x^2=|x|^2$ を使う．(2)は場合分けし，\point{各場合で「解いた結果」と「場合分けの範囲」の共通部分}をとってから合わせる．}
 (1)\ $x^2=|x|^2$ だから，①は $|x|^2-|x|-6\leqq0$，\quad $(|x|+2)(|x|-3)\leqq0$\\
 \hspace*{1.5em}$|x|+2>0$ だから $|x|-3\leqq0$，\quad $|x|\leqq3$．\quad よって\quad $-3\leqq x\leqq3$\\[2pt]
 (2)\ $x^2+4x+3=(x+1)(x+3)$ は，$x\leqq-3,\ -1\leqq x$ で $0$ 以上，$-3<x<-1$ で負．\\[2pt]
@@ -2491,7 +2493,7 @@ $f(x)=x^2+2ax+2a+8=(x+a)^2-a^2+2a+8$\\
 \shouans{第4章}{図形の性質}
 \ans{52}{三角形の重心，外心，内心，垂心}
 \begin{kai}
-\textbf{方針}\quad 三角形の五心のうち4つの定義を整理する．\point{何の交点か}と，\point{どの円の中心か}をセットで覚える．\\[2pt]
+\housin{三角形の五心のうち4つの定義を整理する．\point{何の交点か}と，\point{どの円の中心か}をセットで覚える．}
 (1)\ 3辺の垂直二等分線の交点は\quad \textbf{外心}\\
 \hspace*{1.5em}垂直二等分線上の点は両端から等距離なので，交点は3頂点から等距離 → 外接円の中心．\\[2pt]
 (2)\ 3つの内角の二等分線の交点は\quad \textbf{内心}\\
@@ -2504,7 +2506,7 @@ $f(x)=x^2+2ax+2a+8=(x+a)^2-a^2+2a+8$\\
 
 \ans{53}{角の2等分線の性質}
 \begin{kai}
-\textbf{方針}\quad \point{角の二等分線は，対辺をはさむ2辺の比に内分する}：$\angle\mathrm A$ の二等分線と BC の交点 D について $\mathrm{BD}:\mathrm{DC}=\mathrm{AB}:\mathrm{AC}$．どの三角形のどの角の二等分線かをはっきりさせて使う．\\[2pt]
+\housin{\point{角の二等分線は，対辺をはさむ2辺の比に内分する}：$\angle\mathrm A$ の二等分線と BC の交点 D について $\mathrm{BD}:\mathrm{DC}=\mathrm{AB}:\mathrm{AC}$．どの三角形のどの角の二等分線かをはっきりさせて使う．}
 \begin{center}
 \begin{tikzpicture}[scale=0.6]
 \draw[thick] (4.500,3.969)--(0.000,0.000)--(5.000,0.000)--cycle; \draw (4.500,3.969)--(3.000,0.000); \draw (0.000,0.000)--(4.773,1.804);\fill (3.000,0.000) circle (1.5pt);\fill (4.773,1.804) circle (1.5pt);\fill (3.500,1.323) circle (1.5pt);\node[above] at (4.500,3.969){\scriptsize A};\node[below left] at (0.000,0.000){\scriptsize B};\node[below right] at (5.000,0.000){\scriptsize C};\node[below] at (3.000,0.000){\scriptsize D};\node[right] at (4.773,1.804){\scriptsize E};\node[above left] at (3.500,1.323){\scriptsize I};\node[above left] at (2.250,1.984){\scriptsize 6};\node[right] at (4.625,2.976){\scriptsize 4};\node[below] at (1.500,0.000){\scriptsize 3};\node[below] at (4.000,0.000){\scriptsize 2};
@@ -2522,7 +2524,7 @@ $f(x)=x^2+2ax+2a+8=(x+a)^2-a^2+2a+8$\\
 
 \ans{54}{チェバの定理}
 \begin{kai}
-\textbf{方針}\quad 三角形の3頂点から引いた3直線が1点で交わるときは\point{チェバの定理}．頂点 → 分点 → 頂点 → … と三角形を1周するように比を並べる．\\[2pt]
+\housin{三角形の3頂点から引いた3直線が1点で交わるときは\point{チェバの定理}．頂点 → 分点 → 頂点 → … と三角形を1周するように比を並べる．}
 条件より $\mathrm{BD}:\mathrm{DC}=2:3$，\quad $\mathrm{CE}:\mathrm{EA}=4:3$．\\
 3直線 AD，BE，CF は1点 P で交わるから，\\
 チェバの定理より\quad $\dfrac{\mathrm{AF}}{\mathrm{FB}}\cdot\dfrac{\mathrm{BD}}{\mathrm{DC}}\cdot\dfrac{\mathrm{CE}}{\mathrm{EA}}=1$，\quad
@@ -2532,7 +2534,7 @@ $\dfrac{\mathrm{AF}}{\mathrm{FB}}\cdot\dfrac23\cdot\dfrac43=1$，\quad $\dfrac{\
 
 \ans{55}{メネラウスの定理}
 \begin{kai}
-\textbf{方針}\quad 三角形と，その辺（の延長）を横切る1本の直線があるときは\point{メネラウスの定理}．どの三角形とどの直線に使うかを決め，頂点 → 分点 → 頂点 → … と1周する．\\[2pt]
+\housin{三角形と，その辺（の延長）を横切る1本の直線があるときは\point{メネラウスの定理}．どの三角形とどの直線に使うかを決め，頂点 → 分点 → 頂点 → … と1周する．}
 (1)\ AP:PD を求めたいので，AD を辺にもつ $\triangle\mathrm{ABD}$ と，それを横切る直線 EC を考える．\\
 \hspace*{1.5em}$\mathrm{BD}:\mathrm{DC}=2:1$ より $\mathrm{BC}:\mathrm{CD}=3:1$．メネラウスの定理より\\
 \hspace*{1.5em}
@@ -2548,7 +2550,7 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 
 \ans{56}{円周角}
 \begin{kai}
-\textbf{方針}\quad \point{同じ弧に対する円周角は等しい}，\point{中心角は円周角の2倍}．どの弧に対する角かを確かめてから使う．
+\housin{\point{同じ弧に対する円周角は等しい}，\point{中心角は円周角の2倍}．どの弧に対する角かを確かめてから使う．}
 \begin{center}
 \begin{tikzpicture}[scale=1.1]
 \draw (0,0) circle (1.6);
@@ -2587,7 +2589,7 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 
 \ans{57}{接弦定理}
 \begin{kai}
-\textbf{方針}\quad \point{接弦定理：接線と弦のつくる角は，その角の内部にある弧に対する円周角に等しい}．\\[2pt]
+\housin{\point{接弦定理：接線と弦のつくる角は，その角の内部にある弧に対する円周角に等しい}．}
 \begin{center}
 \begin{tikzpicture}[scale=0.9]
 \draw (0,0) circle (1.5); \draw (-2,-1.5)--(2.6,-1.5); \draw[thick] (-0.000,-1.500)--(1.410,0.513)--(-0.964,1.149)--cycle;\node[below] at (-0.000,-1.500){\scriptsize A};\node[right] at (1.410,0.513){\scriptsize B};\node[above left] at (-0.964,1.149){\scriptsize C};\node[below] at (2.400,-1.500){\scriptsize T};\draw[blue!70!black] (0.55,-1.5) arc (0:55:0.55); \node[blue!70!black] at (0.95,-1.25){\tiny $55^\circ$};\node[blue!70!black] at (-0.597,0.788){\tiny $55^\circ$};\node at (1.031,0.375){\tiny $70^\circ$};
@@ -2604,7 +2606,7 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 
 \ans{58}{方べきの定理}
 \begin{kai}
-\textbf{方針}\quad 円に内接する四角形では\point{1つの内角は，その対角の外角に等しい}．相似から比をつくると方べきの定理 $\mathrm{OA}\cdot\mathrm{OB}=\mathrm{OC}\cdot\mathrm{OD}$ が得られる．\\[2pt]
+\housin{円に内接する四角形では\point{1つの内角は，その対角の外角に等しい}．相似から比をつくると方べきの定理 $\mathrm{OA}\cdot\mathrm{OB}=\mathrm{OC}\cdot\mathrm{OD}$ が得られる．}
 (1)\ $\triangle\mathrm{OAC}$ と $\triangle\mathrm{ODB}$ において，$\angle\mathrm{AOC}=\angle\mathrm{DOB}$（共通）．\\
 \hspace*{1.5em}四角形 ABDC は円に内接しているので $\angle\mathrm{OAC}=180^\circ-\angle\mathrm{CAB}=\angle\mathrm{CDB}=\angle\mathrm{ODB}$．\\
 \hspace*{1.5em}2角がそれぞれ等しいので\quad $\triangle\mathrm{OAC}\backsim\triangle\mathrm{ODB}$\\[2pt]
@@ -2615,7 +2617,7 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 
 \ans{59}{2円の位置関係}
 \begin{kai}
-\textbf{方針}\quad 共通接線の長さは，\point{中心どうしを結び，直角三角形をつくって三平方の定理}．接点と中心を結ぶ半径は接線に垂直．\\[2pt]
+\housin{共通接線の長さは，\point{中心どうしを結び，直角三角形をつくって三平方の定理}．接点と中心を結ぶ半径は接線に垂直．}
 \point{接するときは中心と接点を結ぶ．円どうしなら中心どうしを結ぶ}\\
 (1)\ $\mathrm{AT}_1\perp\mathrm T_1\mathrm T_2$，$\mathrm{BT}_2\perp\mathrm T_1\mathrm T_2$ だから $\mathrm{AT}_1/\!/\mathrm{BT}_2$．\\
 \hspace*{1.5em}A を通り直線 $\mathrm T_1\mathrm T_2$ に平行な直線と線分 $\mathrm{BT}_2$ の交点を H とすると，四角形 $\mathrm{AT}_1\mathrm T_2\mathrm H$ は長方形．\\
@@ -2628,7 +2630,7 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 
 \ans{60}{平面幾何（Ⅰ）}
 \begin{kai}
-\textbf{方針}\quad (1)は $\triangle\mathrm{ABC}$ と直線 DEF に\point{メネラウスの定理}．(2)は\point{4点が同一円周上 → 方べきの定理}．\\[2pt]
+\housin{(1)は $\triangle\mathrm{ABC}$ と直線 DEF に\point{メネラウスの定理}．(2)は\point{4点が同一円周上 → 方べきの定理}．}
 \begin{center}
 \begin{tikzpicture}[scale=0.7]
 \draw[thick] (1.500,3.000)--(0.000,0.000)--(4.000,0.000)--cycle; \draw (-2.000,0.000)--(2.333,2.000); \draw (-2.000,0.000)--(0.000,0.000);\fill (0.600,1.200) circle (1.5pt);\fill (2.333,2.000) circle (1.5pt);\fill (-2.000,0.000) circle (1.5pt);\node[above] at (1.500,3.000){\scriptsize A};\node[below] at (0.000,0.000){\scriptsize B};\node[below right] at (4.000,0.000){\scriptsize C};\node[above left] at (0.600,1.200){\scriptsize D};\node[above right] at (2.333,2.000){\scriptsize E};\node[below] at (-2.000,0.000){\scriptsize F};\node[left] at (1.050,2.100){\scriptsize 3};\node[left] at (0.300,0.600){\scriptsize 2};\node[right] at (1.917,2.500){\scriptsize 1};\node[right] at (3.167,1.000){\scriptsize 2};
@@ -2646,7 +2648,7 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 
 \ans{61}{平面幾何（Ⅱ）}
 \begin{kai}
-\textbf{方針}\quad 直角三角形の斜辺への垂線は\point{面積を2通りに表す}か\point{相似}で求める．直角三角形の外心は斜辺の中点．\\[2pt]
+\housin{直角三角形の斜辺への垂線は\point{面積を2通りに表す}か\point{相似}で求める．直角三角形の外心は斜辺の中点．}
 \begin{center}
 \begin{tikzpicture}[scale=0.32]
 \fill[blue!10] (3.600,4.800)--(3.600,0.000)--(5.000,0.000)--cycle;\draw[thick] (3.600,4.800)--(0.000,0.000)--(10.000,0.000)--cycle; \draw (3.600,4.800)--(3.600,0.000); \draw (3.600,4.800)--(5.000,0.000); \draw[gray] (5,0) circle (5);\draw (3.6,0.35)--(3.95,0.35)--(3.95,0);\fill (3.600,0.000) circle (1.5pt);\fill (5.000,0.000) circle (1.5pt);\node[above] at (3.600,4.800){\scriptsize A};\node[below left] at (0.000,0.000){\scriptsize B};\node[below right] at (10.000,0.000){\scriptsize C};\node[below] at (3.600,0.000){\scriptsize H};\node[below] at (5.000,0.000){\scriptsize M};\node[above left] at (1.800,2.400){\scriptsize 6};\node[above right] at (6.800,2.400){\scriptsize 8};
@@ -2667,7 +2669,7 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 
 \ans{62}{四角形への応用（トレミーの定理）}
 \begin{kai}
-\textbf{方針}\quad \point{直径に対する円周角は $90^\circ$}．トレミーの定理は円に内接する四角形の「対辺の積の和 $=$ 対角線の積」．\\[2pt]
+\housin{\point{直径に対する円周角は $90^\circ$}．トレミーの定理は円に内接する四角形の「対辺の積の和 $=$ 対角線の積」．}
 \begin{center}
 \begin{tikzpicture}[scale=0.55]
 \draw (0,0) circle (2.5); \draw[thick] (-2.500,0.000)--(-0.700,2.400)--(2.500,0.000)--(-0.700,-2.400)--cycle; \draw (-2.500,0.000)--(2.500,0.000); \draw (-0.700,2.400)--(-0.700,-2.400);\fill (-0.700,0.000) circle (1.5pt);\node[left] at (-2.500,0.000){\scriptsize A};\node[above] at (-0.700,2.400){\scriptsize B};\node[right] at (2.500,0.000){\scriptsize C};\node[below] at (-0.700,-2.400){\scriptsize D};\node[below right] at (-0.700,0.000){\scriptsize K};\node[above left] at (-1.600,1.200){\scriptsize 3};\node[above right] at (0.900,1.200){\scriptsize 4};\node[below left] at (-1.600,-1.200){\scriptsize 3};\node[below right] at (0.900,-1.200){\scriptsize 4};\node[above] at (1.200,0.000){\scriptsize 5};
@@ -2686,7 +2688,7 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 
 \ans{63}{内接球・外接球}
 \begin{kai}
-\textbf{方針}\quad 立体は\point{球の中心と接点を含む平面で切って，平面図形の問題にする}．円錐の軸を含む平面で切ると，断面は二等辺三角形とその内接円になる．\\[2pt]
+\housin{立体は\point{球の中心と接点を含む平面で切って，平面図形の問題にする}．円錐の軸を含む平面で切ると，断面は二等辺三角形とその内接円になる．}
 断面の二等辺三角形を ABC（A が頂点），底面の中心を D，球の中心を O，AB と球の接点を E とする．$\mathrm{AD}=12$，$\mathrm{BD}=5$ より\quad $\mathrm{AB}=\sqrt{5^2+12^2}=13$．\\
 (1)\ O は AD 上にあり，$\mathrm{OD}=\mathrm{OE}=R$，$\mathrm{AO}=12-R$．また $\mathrm{OE}\perp\mathrm{AB}$．\\
 \hspace*{1.5em}$\triangle\mathrm{ABD}$ と $\triangle\mathrm{AOE}$ は，$\angle\mathrm A$ 共通，$\angle\mathrm{ADB}=\angle\mathrm{AEO}=90^\circ$ で相似．\\
@@ -2700,7 +2702,7 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 
 \ans{64}{特殊な四面体（Ⅰ）}
 \begin{kai}
-\textbf{方針}\quad \point{頂点から等距離にある点への垂線の足は外心}．底面の外接円の半径がわかれば，三平方の定理で高さが出る．\\[2pt]
+\housin{\point{頂点から等距離にある点への垂線の足は外心}．底面の外接円の半径がわかれば，三平方の定理で高さが出る．}
 \begin{center}
 \begin{tikzpicture}[scale=0.55]
 \draw[thick] (3.953,4.299)--(0.000,0.000)--(6.000,0.000)--cycle; \draw[thick] (3.953,4.299)--(5.858,2.078)--(6.000,0.000);\draw[dashed] (0.000,0.000)--(5.858,2.078); \draw[dashed] (3.953,4.299)--(3.953,0.693); \draw[dashed] (0.000,0.000)--(3.953,0.693);\fill (3.953,0.693) circle (1.5pt);\node[above] at (3.953,4.299){\scriptsize O};\node[below left] at (0.000,0.000){\scriptsize A};\node[below right] at (6.000,0.000){\scriptsize B};\node[right] at (5.858,2.078){\scriptsize C};\node[below] at (3.953,0.693){\scriptsize H};\node[left] at (1.500,1.800){\scriptsize 5};\node[below] at (3.000,0.000){\scriptsize 6};
@@ -2719,7 +2721,7 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 
 \ans{65}{特殊な四面体（Ⅱ）}
 \begin{kai}
-\textbf{方針}\quad (1)(2)は類題64と同じく，垂線の足が底面の外心になることを使う．(3)は\point{内接球の中心と4頂点を結んで4つの四面体に分け}，体積を2通りに表す．\\[2pt]
+\housin{(1)(2)は類題64と同じく，垂線の足が底面の外心になることを使う．(3)は\point{内接球の中心と4頂点を結んで4つの四面体に分け}，体積を2通りに表す．}
 \begin{center}
 \begin{tikzpicture}[scale=0.55]
 \draw[thick] (3.953,5.592)--(0.000,0.000)--(6.000,0.000)--cycle; \draw[thick] (3.953,5.592)--(5.858,2.078)--(6.000,0.000);\draw[dashed] (0.000,0.000)--(5.858,2.078); \draw[dashed] (3.953,5.592)--(3.953,0.693); \draw[dashed] (0.000,0.000)--(3.953,0.693);\fill (3.953,0.693) circle (1.5pt);\node[above] at (3.953,5.592){\scriptsize A};\node[below left] at (0.000,0.000){\scriptsize B};\node[below right] at (6.000,0.000){\scriptsize C};\node[right] at (5.858,2.078){\scriptsize D};\node[below] at (3.953,0.693){\scriptsize G};\node[right] at (3.953,3.093){\scriptsize $h$};
@@ -2740,7 +2742,7 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 \shouans{第5章}{図形と計量}
 \ans{66}{鋭角の三角比}
 \begin{kai}
-\textbf{方針}\quad \point{角 $\theta$ を左下，直角を右下に置いた図で}，$\sin\theta=\dfrac{\text{高さ}}{\text{斜辺}}$，$\cos\theta=\dfrac{\text{底辺}}{\text{斜辺}}$，$\tan\theta=\dfrac{\text{高さ}}{\text{底辺}}$．足りない辺は三平方の定理で求める．\\[2pt]
+\housin{\point{角 $\theta$ を左下，直角を右下に置いた図で}，$\sin\theta=\dfrac{\text{高さ}}{\text{斜辺}}$，$\cos\theta=\dfrac{\text{底辺}}{\text{斜辺}}$，$\tan\theta=\dfrac{\text{高さ}}{\text{底辺}}$．足りない辺は三平方の定理で求める．}
 (1)\ 底辺 15，高さ 8 だから，斜辺は\quad $\sqrt{15^2+8^2}=\sqrt{289}=17$\\
 \hspace*{1.5em}$\sin\theta=\dfrac8{17}$，\quad $\cos\theta=\dfrac{15}{17}$，\quad $\tan\theta=\dfrac8{15}$\\[2pt]
 (2)\ 斜辺 25，高さ 7 だから，底辺は\quad $\sqrt{25^2-7^2}=\sqrt{576}=24$\\
@@ -2750,7 +2752,7 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 
 \ans{67}{有名角の三角比}
 \begin{kai}
-\textbf{方針}\quad $30^\circ,\ 45^\circ,\ 60^\circ$ の三角比は，\point{$1:1:\sqrt2$ と $1:\sqrt3:2$ の直角三角形}から求める．\\[2pt]
+\housin{$30^\circ,\ 45^\circ,\ 60^\circ$ の三角比は，\point{$1:1:\sqrt2$ と $1:\sqrt3:2$ の直角三角形}から求める．}
 \begin{center}
 \begin{tikzpicture}[scale=0.7]
 \draw[thick] (0.000,0.000)--(2.000,0.000)--(2.000,2.000)--cycle;\node[below] at (1.000,0.000){\scriptsize 1};\node[right] at (2.000,1.000){\scriptsize 1};\node[above left] at (1.000,1.000){\scriptsize $\sqrt2$};\node at (0.5,0.18){\tiny $45^\circ$};
@@ -2769,7 +2771,7 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 
 \ans{68}{鈍角の三角比}
 \begin{kai}
-\textbf{方針}\quad \point{半径 $r$ の半円上で，$x$ 軸の正の向きから角 $\theta$ の点を $\mathrm P(x,\ y)$ とすると，$\sin\theta=\dfrac yr$，$\cos\theta=\dfrac xr$，$\tan\theta=\dfrac yx$}．半径は，座標がきれいになるように選ぶ．\\[2pt]
+\housin{\point{半径 $r$ の半円上で，$x$ 軸の正の向きから角 $\theta$ の点を $\mathrm P(x,\ y)$ とすると，$\sin\theta=\dfrac yr$，$\cos\theta=\dfrac xr$，$\tan\theta=\dfrac yx$}．半径は，座標がきれいになるように選ぶ．}
 \begin{center}
 \begin{tikzpicture}[scale=1,x=13mm,y=13mm]
 \draw[->] (-1.35,0)--(1.4,0) node[right]{\tiny $x$}; \draw[->] (0,-0.1)--(0,1.35) node[above]{\tiny $y$}; \draw[gray] (1,0) arc (0:180:1); \node[below left] at (0,0){\tiny O};\node[below] at (1,0){\tiny 1}; \node[below] at (-1,0){\tiny $-1$};\draw[] (0.000,0.000)--(-0.866,0.500);\fill (-0.866,0.500) circle (1.4pt);\node[above left] at (-0.866,0.500){\scriptsize $(-\frac{\sqrt3}2,\frac12)$};\draw[->,blue!60!black] (0.3,0) arc (0:150:0.3);\node[below] at (current bounding box.south){\scriptsize (1) $150^\circ$};
@@ -2793,7 +2795,7 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 
 \ans{69}{補角・余角の三角比}
 \begin{kai}
-\textbf{方針}\quad \point{$\sin(180^\circ-\theta)=\sin\theta$，\ $\cos(180^\circ-\theta)=-\cos\theta$，\ $\tan(180^\circ-\theta)=-\tan\theta$} を使って鋭角の三角比に直す．（半円上で $\theta$ と $180^\circ-\theta$ の点は $y$ 軸に関して対称．）\\[2pt]
+\housin{\point{$\sin(180^\circ-\theta)=\sin\theta$，\ $\cos(180^\circ-\theta)=-\cos\theta$，\ $\tan(180^\circ-\theta)=-\tan\theta$} を使って鋭角の三角比に直す．（半円上で $\theta$ と $180^\circ-\theta$ の点は $y$ 軸に関して対称．）}
 \begin{center}
 \begin{tikzpicture}[scale=1,x=13mm,y=13mm]
 \draw[->] (-1.35,0)--(1.4,0) node[right]{\tiny $x$}; \draw[->] (0,-0.1)--(0,1.35) node[above]{\tiny $y$}; \draw[gray] (1,0) arc (0:180:1); \node[below left] at (0,0){\tiny O};\node[below] at (1,0){\tiny 1}; \node[below] at (-1,0){\tiny $-1$};\draw[] (0.000,0.000)--(0.866,0.500);\fill (0.866,0.500) circle (1.4pt);\node[right] at (0.866,0.500){\scriptsize $\theta$};\draw[] (0.000,0.000)--(-0.866,0.500);\fill (-0.866,0.500) circle (1.4pt);\node[left] at (-0.866,0.500){\scriptsize $180^\circ-\theta$};\draw[dashed] (0.866,0.500)--(-0.866,0.500); \draw[dashed] (0.866,0.500)--(0.866,0); \draw[dashed] (-0.866,0.500)--(-0.866,0);\node[below] at (current bounding box.south){\scriptsize $y$ 座標は同じ，$x$ 座標は符号だけ逆};
@@ -2806,7 +2808,7 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 
 \ans{70}{三角比の相互関係}
 \begin{kai}
-\textbf{方針}\quad 相互関係 \point{$\sin^2\theta+\cos^2\theta=1$，\ $\tan\theta=\dfrac{\sin\theta}{\cos\theta}$，\ $1+\tan^2\theta=\dfrac1{\cos^2\theta}$} を使う．平方根をとるときは，\point{$\theta$ の範囲から符号を決める}（$0^\circ\leqq\theta\leqq180^\circ$ では $\sin\theta\geqq0$）．\\[2pt]
+\housin{相互関係 \point{$\sin^2\theta+\cos^2\theta=1$，\ $\tan\theta=\dfrac{\sin\theta}{\cos\theta}$，\ $1+\tan^2\theta=\dfrac1{\cos^2\theta}$} を使う．平方根をとるときは，\point{$\theta$ の範囲から符号を決める}（$0^\circ\leqq\theta\leqq180^\circ$ では $\sin\theta\geqq0$）．}
 (1)\ $\sin^2\theta=1-\cos^2\theta=1-\dfrac49=\dfrac59$．$0^\circ\leqq\theta\leqq180^\circ$ では $\sin\theta\geqq0$ だから\quad $\sin\theta=\dfrac{\sqrt5}3$\\[2pt]
 \hspace*{1.5em}$\tan\theta=\dfrac{\sin\theta}{\cos\theta}=\dfrac{\sqrt5}3\div\left(-\dfrac23\right)=-\dfrac{\sqrt5}{2}$\\[2pt]
 (2)\ $\dfrac1{\cos^2\theta}=1+\tan^2\theta=1+4=5$ より $\cos^2\theta=\dfrac15$．\\
@@ -2825,7 +2827,7 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 
 \ans{71}{三角比の計算（Ⅰ）}
 \begin{kai}
-\textbf{方針}\quad 展開・通分して，\point{$\sin^2\theta+\cos^2\theta=1$ が使える形}をつくる．$\tan\theta$ は $\dfrac{\sin\theta}{\cos\theta}$ に直す．\\[2pt]
+\housin{展開・通分して，\point{$\sin^2\theta+\cos^2\theta=1$ が使える形}をつくる．$\tan\theta$ は $\dfrac{\sin\theta}{\cos\theta}$ に直す．}
 (1)\ $(\sin\theta+\cos\theta)^2=\sin^2\theta+2\sin\theta\cos\theta+\cos^2\theta$\\
 \hspace*{1.5em}$(\sin\theta-\cos\theta)^2=\sin^2\theta-2\sin\theta\cos\theta+\cos^2\theta$\\
 \hspace*{1.5em}たすと $2\sin\theta\cos\theta$ の項は消えて\quad 与式 $=2(\sin^2\theta+\cos^2\theta)=2$\\[2pt]
@@ -2837,7 +2839,7 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 
 \ans{72}{三角比の計算（Ⅱ）}
 \begin{kai}
-\textbf{方針}\quad \point{$\sin\theta\pm\cos\theta$ が与えられたら2乗する}．$\sin^2\theta+\cos^2\theta=1$ から $\sin\theta\cos\theta$ が求まる．3乗の式は因数分解の公式で $\sin\theta-\cos\theta$ と $\sin\theta\cos\theta$ で表す．\\[2pt]
+\housin{\point{$\sin\theta\pm\cos\theta$ が与えられたら2乗する}．$\sin^2\theta+\cos^2\theta=1$ から $\sin\theta\cos\theta$ が求まる．3乗の式は因数分解の公式で $\sin\theta-\cos\theta$ と $\sin\theta\cos\theta$ で表す．}
 (1)\ $\sin\theta-\cos\theta=\dfrac12$ の両辺を2乗して\\
 \hspace*{1.5em}$\sin^2\theta-2\sin\theta\cos\theta+\cos^2\theta=\dfrac14$，\quad $1-2\sin\theta\cos\theta=\dfrac14$\\
 \hspace*{1.5em}よって\quad $\sin\theta\cos\theta=\dfrac38$\\[2pt]
@@ -2848,7 +2850,7 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 
 \ans{73}{三角方程式（Ⅰ）}
 \begin{kai}
-\textbf{方針}\quad $\sin\theta=k$ の形にして，\point{単位円（半径1の半円）で $y$ 座標が $k$ の点}を探す（$\cos$ なら $x$ 座標，$\tan$ なら直線 $x=1$ 上の点）．角が $2\theta$ のときは，$2\theta$ の範囲を先に求める．\\[2pt]
+\housin{$\sin\theta=k$ の形にして，\point{単位円（半径1の半円）で $y$ 座標が $k$ の点}を探す（$\cos$ なら $x$ 座標，$\tan$ なら直線 $x=1$ 上の点）．角が $2\theta$ のときは，$2\theta$ の範囲を先に求める．}
 (1)\ (i)\ $\cos\theta=\dfrac12$．$x$ 座標が $\dfrac12$ の点は1つで\quad $\theta=60^\circ$\\[2pt]
 \hspace*{1.5em}(ii)\ $\sin\theta=\dfrac1{\sqrt2}$．$y$ 座標が $\dfrac1{\sqrt2}$ の点は2つあり\quad $\theta=45^\circ,\ 135^\circ$\\
 \hspace*{1.5em}\point{$\sin\theta=k\ (0<k<1)$ の解は $\theta$ と $180^\circ-\theta$ の2つ}\\[2pt]
@@ -2872,7 +2874,7 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 
 \ans{74}{三角不等式（Ⅰ）}
 \begin{kai}
-\textbf{方針}\quad \point{まず等号の場合（方程式）を解いて境界の角を求め，単位円で不等号をみたす範囲を読む}．$2\theta$ のときは $2\theta$ の範囲で考えてから2で割る．\\[2pt]
+\housin{\point{まず等号の場合（方程式）を解いて境界の角を求め，単位円で不等号をみたす範囲を読む}．$2\theta$ のときは $2\theta$ の範囲で考えてから2で割る．}
 (1)\ (i)\ $\cos\theta\geqq\dfrac12$．$\cos\theta=\dfrac12$ となるのは $\theta=60^\circ$．\\
 \hspace*{3em}$x$ 座標が $\dfrac12$ 以上の部分を読んで\quad $0^\circ\leqq\theta\leqq60^\circ$\\[2pt]
 \hspace*{1.5em}(ii)\ $\sin\theta<\dfrac{\sqrt3}2$．$\sin\theta=\dfrac{\sqrt3}2$ となるのは $\theta=60^\circ,\ 120^\circ$．\\
@@ -2899,7 +2901,7 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 
 \ans{75}{三角方程式（Ⅱ）}
 \begin{kai}
-\textbf{方針}\quad $\cos^2x=1-\sin^2x$ で\point{$\sin x$ に統一}し，$\sin x=t$ の2次方程式にする．\point{$t$ の範囲}に注意．\\[2pt]
+\housin{$\cos^2x=1-\sin^2x$ で\point{$\sin x$ に統一}し，$\sin x=t$ の2次方程式にする．\point{$t$ の範囲}に注意．}
 (1)\ $\cos^2x=1-\sin^2x$ を代入して\quad $2(1-\sin^2x)-3\sin x=0$，\quad $2\sin^2x+3\sin x-2=0$\\
 \hspace*{1.5em}$\sin x=t$ とおくと，$0^\circ\leqq x\leqq180^\circ$ より $0\leqq t\leqq1$．\\
 \hspace*{1.5em}$2t^2+3t-2=0$，\quad $(2t-1)(t+2)=0$ より $t=\dfrac12,\ -2$．\\
@@ -2914,7 +2916,7 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 
 \ans{76}{三角不等式（Ⅱ）}
 \begin{kai}
-\textbf{方針}\quad $\sin^2x=1-\cos^2x$ で\point{$\cos x$ に統一}し，$\cos x=t$ の2次不等式にする．最後に単位円で $x$ の範囲を読む．\\[2pt]
+\housin{$\sin^2x=1-\cos^2x$ で\point{$\cos x$ に統一}し，$\cos x=t$ の2次不等式にする．最後に単位円で $x$ の範囲を読む．}
 (1)\ $\sin^2x=1-\cos^2x$ を代入して\quad $2(1-\cos^2x)+\cos x>2$，\quad $-2\cos^2x+\cos x>0$\\
 \hspace*{1.5em}$\cos x=t$ とおくと，$0^\circ\leqq x\leqq180^\circ$ より $-1\leqq t\leqq1$．\\
 \hspace*{1.5em}$2t^2-t<0$，\quad $t(2t-1)<0$ より $0<t<\dfrac12$．これは $-1\leqq t\leqq1$ をみたす．\\
@@ -2930,7 +2932,7 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 
 \ans{77}{最大値・最小値}
 \begin{kai}
-\textbf{方針}\quad $\sin x$ に統一して $t$ の2次関数にする．\point{$t$ の範囲で最大・最小を求め，それを与える $x$ に戻す}．\\[2pt]
+\housin{$\sin x$ に統一して $t$ の2次関数にする．\point{$t$ の範囲で最大・最小を求め，それを与える $x$ に戻す}．}
 (1)\ $\cos^2x=1-\sin^2x$ だから\quad $y=(1-\sin^2x)+\sin x=-t^2+t+1$\\[2pt]
 (2)\ $0^\circ\leqq x\leqq180^\circ$ では $0\leqq\sin x\leqq1$ だから\quad $0\leqq t\leqq1$\\[2pt]
 (3)\ $y=-(t^2-t)+1=-\left(t-\dfrac12\right)^2+\dfrac14+1=-\left(t-\dfrac12\right)^2+\dfrac54$\\
@@ -2959,7 +2961,7 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 
 \ans{78}{正弦定理}
 \begin{kai}
-\textbf{方針}\quad \point{1辺とその対角がわかっていれば正弦定理} $\dfrac a{\sin A}=\dfrac b{\sin B}=\dfrac c{\sin C}=2R$．まず残りの角を求める．\\[2pt]
+\housin{\point{1辺とその対角がわかっていれば正弦定理} $\dfrac a{\sin A}=\dfrac b{\sin B}=\dfrac c{\sin C}=2R$．まず残りの角を求める．}
 \begin{center}
 \begin{tikzpicture}[scale=0.6]
 \draw[thick] (2.598,2.598)--(0.000,0.000)--(4.098,0.000)--cycle;\node[above] at (2.598,2.598){\scriptsize A};\node[below left] at (0.000,0.000){\scriptsize B};\node[below right] at (4.098,0.000){\scriptsize C};\node[right] at (3.348,1.299){\scriptsize 3};\node at (0.6,0.22){\tiny $45^\circ$}; \node at (3.75,0.3){\tiny $60^\circ$}; \node at (2.6,2.05){\tiny $75^\circ$};\node[above left] at (1.299,1.299){\scriptsize ?};
@@ -2973,7 +2975,7 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 
 \ans{79}{余弦定理}
 \begin{kai}
-\textbf{方針}\quad \point{2辺とその間の角がわかっていれば余弦定理} $c^2=a^2+b^2-2ab\cos C$．\\[2pt]
+\housin{\point{2辺とその間の角がわかっていれば余弦定理} $c^2=a^2+b^2-2ab\cos C$．}
 \begin{center}
 \begin{tikzpicture}[scale=0.7]
 \draw[thick] (1.500,2.598)--(2.000,0.000)--(0.000,0.000)--cycle;\node[above] at (1.500,2.598){\scriptsize A};\node[below right] at (2.000,0.000){\scriptsize B};\node[below left] at (0.000,0.000){\scriptsize C};\node[below] at (1.000,0.000){\scriptsize 2};\node[left] at (0.750,1.299){\scriptsize 3};\node at (0.32,0.25){\tiny $60^\circ$};\node[right] at (1.750,1.299){\scriptsize ?};
@@ -2986,7 +2988,7 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 
 \ans{80}{正弦定理・余弦定理の使い分け}
 \begin{kai}
-\textbf{方針}\quad わかっているものと求めるものから定理を選ぶ．\point{2辺と，その間でない角 → 余弦定理で方程式}．辺と対角の組がそろえば正弦定理．\\[2pt]
+\housin{わかっているものと求めるものから定理を選ぶ．\point{2辺と，その間でない角 → 余弦定理で方程式}．辺と対角の組がそろえば正弦定理．}
 \begin{center}
 \begin{tikzpicture}[scale=0.4]
 \draw[thick] (2.500,4.330)--(0.000,0.000)--(8.000,0.000)--cycle;\node[above] at (2.500,4.330){\scriptsize A};\node[below left] at (0.000,0.000){\scriptsize B};\node[below right] at (8.000,0.000){\scriptsize C};\node[above left] at (1.250,2.165){\scriptsize 5};\node[above right] at (5.250,2.165){\scriptsize 7};\node[below] at (4.000,0.000){\scriptsize $x$};\node at (0.75,0.45){\tiny $60^\circ$};
@@ -3002,7 +3004,7 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 
 \ans{81}{中線定理}
 \begin{kai}
-\textbf{方針}\quad \point{$\angle\mathrm C$ は $\triangle\mathrm{ABC}$ と $\triangle\mathrm{AMC}$ の共通の内角}．$\triangle\mathrm{ABC}$ で $\cos C$ を求め，それを $\triangle\mathrm{AMC}$ の余弦定理に使う．\\[2pt]
+\housin{\point{$\angle\mathrm C$ は $\triangle\mathrm{ABC}$ と $\triangle\mathrm{AMC}$ の共通の内角}．$\triangle\mathrm{ABC}$ で $\cos C$ を求め，それを $\triangle\mathrm{AMC}$ の余弦定理に使う．}
 \begin{center}
 \begin{tikzpicture}[scale=0.8]
 \draw[thick] (1.200,2.600)--(0.000,0.000)--(4.000,0.000)--cycle;\node[above] at (1.200,2.600){\scriptsize A};\node[below left] at (0.000,0.000){\scriptsize B};\node[below right] at (4.000,0.000){\scriptsize C};\draw[blue!60!black] (1.200,2.600)--(2.000,0.000);\fill (2.000,0.000) circle (1.4pt);\node[below] at (2.000,0.000){\scriptsize M};\node[left] at (0.600,1.300){\scriptsize $c$};\node[above right] at (2.600,1.300){\scriptsize $b$};\node[below] at (1.000,0.000){\scriptsize $a$};\node[below] at (3.000,0.000){\scriptsize $a$};\node at (3.6,0.22){\tiny $C$};
@@ -3019,7 +3021,7 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 
 \ans{82}{三角形の重心}
 \begin{kai}
-\textbf{方針}\quad 中線の長さは\point{中線定理}．重心は\point{中線を頂点の側から $2:1$ に内分する}．\\[2pt]
+\housin{中線の長さは\point{中線定理}．重心は\point{中線を頂点の側から $2:1$ に内分する}．}
 \begin{center}
 \begin{tikzpicture}[scale=0.45]
 \draw[thick] (5.500,4.330)--(0.000,0.000)--(8.000,0.000)--cycle;\node[above] at (5.500,4.330){\scriptsize A};\node[below left] at (0.000,0.000){\scriptsize B};\node[below right] at (8.000,0.000){\scriptsize C};\draw[blue!60!black] (5.500,4.330)--(4.000,0.000);\fill (4.000,0.000) circle (1.4pt);\fill (4.500,1.443) circle (1.4pt);\node[below] at (4.000,0.000){\scriptsize M};\node[left] at (4.500,1.443){\scriptsize G};\node[above left] at (2.750,2.165){\scriptsize 7};\node[right] at (6.750,2.165){\scriptsize 5};\node[below] at (2.000,0.000){\scriptsize 4};\node[below] at (6.000,0.000){\scriptsize 4};
@@ -3034,7 +3036,7 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 
 \ans{83}{三角形の形状決定}
 \begin{kai}
-\textbf{方針}\quad \point{正弦定理・余弦定理で角を辺に直し，辺だけの関係式にする}．$\sin A=\dfrac a{2R}$，$\cos A=\dfrac{b^2+c^2-a^2}{2bc}$ など．\\[2pt]
+\housin{\point{正弦定理・余弦定理で角を辺に直し，辺だけの関係式にする}．$\sin A=\dfrac a{2R}$，$\cos A=\dfrac{b^2+c^2-a^2}{2bc}$ など．}
 (1)\ 外接円の半径を $R$ とすると，正弦定理より $\sin A=\dfrac a{2R}$，$\sin B=\dfrac b{2R}$，$\sin C=\dfrac c{2R}$．代入して\\
 \hspace*{1.5em}$\dfrac{a^2}{4R^2}=\dfrac{b^2}{4R^2}+\dfrac{c^2}{4R^2}$．両辺に $4R^2$ を掛けて\quad $a^2=b^2+c^2$\\
 \hspace*{1.5em}三平方の定理の逆より，$\angle\mathrm A=90^\circ$．\\
@@ -3048,7 +3050,7 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 
 \ans{84}{三角形の成立条件}
 \begin{kai}
-\textbf{方針}\quad 三角形の成立条件は\point{「2辺の差 $<$ 残りの辺 $<$ 2辺の和」}．鋭角・鈍角は\point{最大辺の対角}で決まる：最大辺を $l$，他の2辺を $m,\ n$ とすると，$l^2<m^2+n^2$ なら鋭角三角形，$l^2>m^2+n^2$ なら鈍角三角形．\\[2pt]
+\housin{三角形の成立条件は\point{「2辺の差 $<$ 残りの辺 $<$ 2辺の和」}．鋭角・鈍角は\point{最大辺の対角}で決まる：最大辺を $l$，他の2辺を $m,\ n$ とすると，$l^2<m^2+n^2$ なら鋭角三角形，$l^2>m^2+n^2$ なら鈍角三角形．}
 (1)\ $5-4<x<5+4$ より\quad $1<x<9$\\[2pt]
 (2)\ 最大辺がどれかで場合分けする．\\
 \hspace*{1.5em}(i)\ $1<x\leqq5$ のとき，最大辺は5．$5^2<4^2+x^2$ より $x^2>9$，$x>3$．よって $3<x\leqq5$\\
@@ -3060,7 +3062,7 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 
 \ans{85}{三角形の面積}
 \begin{kai}
-\textbf{方針}\quad \point{2辺とその間の角がわかれば $S=\dfrac12ab\sin C$}．\point{3辺がわかればヘロンの公式}（または余弦定理で $\cos$ → $\sin$ を求めて上の公式）．\\[2pt]
+\housin{\point{2辺とその間の角がわかれば $S=\dfrac12ab\sin C$}．\point{3辺がわかればヘロンの公式}（または余弦定理で $\cos$ → $\sin$ を求めて上の公式）．}
 \begin{center}
 \begin{tikzpicture}[scale=0.5]
 \draw[thick] (-2.000,3.464)--(0.000,0.000)--(5.000,0.000)--cycle;\node[above] at (-2.000,3.464){\scriptsize A};\node[below] at (0.000,0.000){\scriptsize B};\node[below right] at (5.000,0.000){\scriptsize C};\node[left] at (-1.000,1.732){\scriptsize 4};\node[below] at (2.500,0.000){\scriptsize 5};\node at (0.15,0.45){\tiny $120^\circ$};
@@ -3076,7 +3078,7 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 
 \ans{86}{角の2等分線の長さ}
 \begin{kai}
-\textbf{方針}\quad (1)は角の二等分線の性質．(2)は\point{面積を「分けた三角形の和」と「全体」の2通りに表して}方程式をつくる．\\[2pt]
+\housin{(1)は角の二等分線の性質．(2)は\point{面積を「分けた三角形の和」と「全体」の2通りに表して}方程式をつくる．}
 \begin{center}
 \begin{tikzpicture}[scale=0.55]
 \draw[thick] (0.000,0.000)--(0.000,3.000)--(6.000,0.000)--cycle;\node[below left] at (0.000,0.000){\scriptsize A};\node[above] at (0.000,3.000){\scriptsize B};\node[below right] at (6.000,0.000){\scriptsize C};\draw[blue!60!black] (0.000,0.000)--(2.000,2.000);\fill (2.000,2.000) circle (1.4pt);\node[above right] at (2.000,2.000){\scriptsize D};\node[left] at (0.000,1.500){\scriptsize 3};\node[below] at (3.000,0.000){\scriptsize 6};\node at (0.65,0.3){\tiny $45^\circ$}; \node at (0.3,0.7){\tiny $45^\circ$};
@@ -3093,7 +3095,7 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 
 \ans{87}{内接円の半径（Ⅰ）}
 \begin{kai}
-\textbf{方針}\quad 3辺から面積はヘロンの公式．内接円の半径は\point{内心と3頂点を結んで3つの三角形に分け，$S=\dfrac12(a+b+c)r$}．\\[2pt]
+\housin{3辺から面積はヘロンの公式．内接円の半径は\point{内心と3頂点を結んで3つの三角形に分け，$S=\dfrac12(a+b+c)r$}．}
 \begin{center}
 \begin{tikzpicture}[scale=0.4]
 \draw[thick] (2.000,6.708)--(0.000,0.000)--(8.000,0.000)--cycle;\node[above] at (2.000,6.708){\scriptsize A};\node[below left] at (0.000,0.000){\scriptsize B};\node[below right] at (8.000,0.000){\scriptsize C};\draw[gray] (3.000,2.236) circle (2.236);\fill (3.000,2.236) circle (1.4pt);\node[above] at (3.000,2.236){\scriptsize I};\draw[dashed] (3.000,2.236)--(3.000,0.000);\node[] at (3.300,1.100){\scriptsize $r$};\node[left] at (1.000,3.354){\scriptsize 7};\node[right] at (5.000,3.354){\scriptsize 9};\node[below] at (6.000,0.000){\scriptsize 8};\draw[dotted] (3.000,2.236)--(2.000,6.708);\draw[dotted] (3.000,2.236)--(0.000,0.000);\draw[dotted] (3.000,2.236)--(8.000,0.000);
@@ -3107,7 +3109,7 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 
 \ans{88}{内接円の半径（Ⅱ）}
 \begin{kai}
-\textbf{方針}\quad (1)は面積を2通りに表す．(2)は\point{円外の点から引いた2本の接線の長さは等しい}ことを使う．\\[2pt]
+\housin{(1)は面積を2通りに表す．(2)は\point{円外の点から引いた2本の接線の長さは等しい}ことを使う．}
 (1)\ $c=\sqrt{5^2+12^2}=\sqrt{169}=13$．面積は $\dfrac12\cdot5\cdot12=30$．\\
 \hspace*{1.5em}$S=\dfrac12r(a+b+c)$ より $30=\dfrac12r(5+12+13)=15r$．\quad $r=2$\\[2pt]
 (2)\ 内接円と BC，CA，AB の接点を D，E，F，内心を I とする．\\
@@ -3125,7 +3127,7 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 
 \ans{89}{円に内接する四角形}
 \begin{kai}
-\textbf{方針}\quad 対角線 AC で2つの三角形に分ける．\point{円に内接する四角形の対角の和は $180^\circ$}．外接円は四角形と $\triangle\mathrm{ABC}$ で共通．\\[2pt]
+\housin{対角線 AC で2つの三角形に分ける．\point{円に内接する四角形の対角の和は $180^\circ$}．外接円は四角形と $\triangle\mathrm{ABC}$ で共通．}
 \begin{center}
 \begin{tikzpicture}[scale=0.4]
 \draw (0,0) circle (4.041);\draw[thick] (-3.500,-2.021)--(-2.787,2.926)--(3.500,-2.021)--(-0.000,-4.041)--cycle;\draw[blue!60!black] (-3.500,-2.021)--(3.500,-2.021);\node[left] at (-3.500,-2.021){\scriptsize A};\node[above left] at (-2.787,2.926){\scriptsize B};\node[right] at (3.500,-2.021){\scriptsize C};\node[below] at (-0.000,-4.041){\scriptsize D};\node[left] at (-3.143,0.453){\scriptsize 5};\node[above right] at (0.356,0.453){\scriptsize 8};\node[below right] at (1.750,-3.031){\scriptsize $x$};\node[below left] at (-1.750,-3.031){\scriptsize $x$};\node[above] at (-0.000,-2.021){\scriptsize 7};\node at (-2.313,2.085){\tiny $60^\circ$}; \node at (-0.000,-3.435){\tiny $120^\circ$};
@@ -3148,7 +3150,7 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 \shouans{第6章}{順列・組合せ}
 \ans{90}{場合の数（Ⅰ）}
 \begin{kai}
-\textbf{方針}\quad 硬貨の枚数の組み合わせを数える．ただし\point{枚数の組が違っても金額が同じになることがないか}を必ず確かめる．\\[2pt]
+\housin{硬貨の枚数の組み合わせを数える．ただし\point{枚数の組が違っても金額が同じになることがないか}を必ず確かめる．}
 10円玉の使い方は 0〜4枚の5通り，100円玉は 0〜2枚の3通り，500円玉は 0〜2枚の3通り．\\[2pt]
 金額が重ならないことの確認：\\
 \hspace*{1.5em}10円玉だけでは最大40円で，100円玉1枚の代わりにはならない．\\
@@ -3161,7 +3163,7 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 
 \ans{91}{場合の数（Ⅱ）}
 \begin{kai}
-\textbf{方針}\quad 同じ数字のカードは2枚ずつしかないので，公式に頼らず\point{規則的に書き並べて数える}．\point{0は百の位にこない}．\\[2pt]
+\housin{同じ数字のカードは2枚ずつしかないので，公式に頼らず\point{規則的に書き並べて数える}．\point{0は百の位にこない}．}
 (1)\ 1，2 の2種類（各2枚）で3桁をつくる．\\
 \hspace*{1.5em}各位に1か2を入れると $2^3=8$ 通りだが，同じ数字は2枚までなので 111，222 は不可．\\
 \hspace*{1.5em}$8-2=6$ 個（112，121，122，211，212，221）\\[2pt]
@@ -3174,7 +3176,7 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 
 \ans{92}{場合の数（Ⅲ）}
 \begin{kai}
-\textbf{方針}\quad 同じ数字を何度使ってもよい（重複順列）．各位の選び方を順に数えて\point{積の法則}．\point{百の位に0はこない}．\\[2pt]
+\housin{同じ数字を何度使ってもよい（重複順列）．各位の選び方を順に数えて\point{積の法則}．\point{百の位に0はこない}．}
 百の位：1〜4 の4通り\\
 十の位：0〜4 の5通り（くりかえし使えるので百の位と同じ数字でもよい）\\
 一の位：0〜4 の5通り\\[2pt]
@@ -3183,7 +3185,7 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 
 \ans{93}{約数の個数・総和}
 \begin{kai}
-\textbf{方針}\quad \point{素因数分解して，各素数の指数の選び方を数える}．$N=p^aq^b$ の約数は $p^iq^j$（$0\leqq i\leqq a$，$0\leqq j\leqq b$）．\\[2pt]
+\housin{\point{素因数分解して，各素数の指数の選び方を数える}．$N=p^aq^b$ の約数は $p^iq^j$（$0\leqq i\leqq a$，$0\leqq j\leqq b$）．}
 $108=2^2\times3^3$\\[2pt]
 (1)\ 108 の正の約数は $2^i\times3^j$（$i=0,1,2$；$j=0,1,2,3$）の形．\\
 \hspace*{1.5em}$i$ の選び方3通り，$j$ の選び方4通りだから\quad $3\times4=12$（個）\\[2pt]
@@ -3193,7 +3195,7 @@ $108=2^2\times3^3$\\[2pt]
 
 \ans{94}{階乗，${}_n\mathrm P_r$，${}_n\mathrm C_r$ の計算}
 \begin{kai}
-\textbf{方針}\quad 定義 \point{${}_n\mathrm P_r=\dfrac{n!}{(n-r)!}$，\ ${}_n\mathrm C_r=\dfrac{n!}{r!(n-r)!}$} を使う．${}_n\mathrm C_r={}_n\mathrm C_{n-r}$ で計算を楽にする．\\[2pt]
+\housin{定義 \point{${}_n\mathrm P_r=\dfrac{n!}{(n-r)!}$，\ ${}_n\mathrm C_r=\dfrac{n!}{r!(n-r)!}$} を使う．${}_n\mathrm C_r={}_n\mathrm C_{n-r}$ で計算を楽にする．}
 (1)\ (i)\ $7!=7\cdot6\cdot5!$ だから\quad $7!-5!=5!(7\cdot6-1)=120\times41=4920$\\[2pt]
 \hspace*{1.5em}(ii)\ $\dfrac{12!}{10!}=\dfrac{12\cdot11\cdot10!}{10!}=12\times11=132$\\[2pt]
 \hspace*{1.5em}(iii)\ ${}_8\mathrm P_3=8\cdot7\cdot6=336$\quad （8から1ずつ減らして3個掛ける）\\[2pt]
@@ -3209,7 +3211,7 @@ ${}_{n-1}\mathrm C_r=\dfrac{(n-1)!}{r!(n-r-1)!}=\dfrac{(n-1)!\cdot(n-r)}{r!(n-r)
 
 \ans{95}{順列（Ⅰ）（場所指定）}
 \begin{kai}
-\textbf{方針}\quad 条件のある部分から先に決める．\point{となりあう → ひとまとめ}，\point{となりあわない → 他を並べて間に入れる}，\point{順序が決まっている → 場所だけ選ぶ}．\\[2pt]
+\housin{条件のある部分から先に決める．\point{となりあう → ひとまとめ}，\point{となりあわない → 他を並べて間に入れる}，\point{順序が決まっている → 場所だけ選ぶ}．}
 (1)\ \point{条件のある両端から}．両端に男子を並べる：${}_4\mathrm P_2=4\cdot3=12$ 通り．\\
 \hspace*{1.5em}残り5人（男子2人，女子3人）を間に並べる：$5!=120$ 通り．\\
 \hspace*{1.5em}$12\times120=1440$（通り）\\[2pt]
@@ -3227,7 +3229,7 @@ ${}_{n-1}\mathrm C_r=\dfrac{(n-1)!}{r!(n-r-1)!}=\dfrac{(n-1)!\cdot(n-r)}{r!(n-r)
 
 \ans{96}{倍数の規則}
 \begin{kai}
-\textbf{方針}\quad \point{0は百の位にこない}ことに注意し，各倍数の判定法を使う．5の倍数：一の位が0か5．3の倍数：各位の数の和が3の倍数．4の倍数：下2桁が4の倍数．\\[2pt]
+\housin{\point{0は百の位にこない}ことに注意し，各倍数の判定法を使う．5の倍数：一の位が0か5．3の倍数：各位の数の和が3の倍数．4の倍数：下2桁が4の倍数．}
 (1)\ 百の位は0以外の5通り．十・一の位は残り5個から2個を並べて ${}_5\mathrm P_2=20$ 通り．\\
 \hspace*{1.5em}$5\times20=100$（個）\\[2pt]
 (2)\ 一の位が0のとき：百・十の位は残り5個から並べて ${}_5\mathrm P_2=20$ 個．\\
@@ -3252,7 +3254,7 @@ ${}_{n-1}\mathrm C_r=\dfrac{(n-1)!}{r!(n-r-1)!}=\dfrac{(n-1)!\cdot(n-r)}{r!(n-r)
 
 \ans{97}{順列（Ⅱ）（同じものを含む順列）}
 \begin{kai}
-\textbf{方針}\quad \point{同じものを含む順列}：$n$ 個のうち同じものが $p$ 個，$q$ 個，… あるとき $\dfrac{n!}{p!\,q!\cdots}$．\\[2pt]
+\housin{\point{同じものを含む順列}：$n$ 個のうち同じものが $p$ 個，$q$ 個，… あるとき $\dfrac{n!}{p!\,q!\cdots}$．}
 committee の文字は c，o，m，m，i，t，t，e，e の9個．\\
 このうち m，t，e が2個ずつ，c，o，i が1個ずつ．\\[2pt]
 9個がすべて異なると考えた並べ方 $9!$ 通りのうち，m どうし，t どうし，e どうしを入れかえたものは同じ並びになる．よって\\
@@ -3261,7 +3263,7 @@ committee の文字は c，o，m，m，i，t，t，e，e の9個．\\
 
 \ans{98}{順列（Ⅲ）（円順列）}
 \begin{kai}
-\textbf{方針}\quad 円順列は回転して同じものを1通りとみる．\point{1人（A）の席を固定して，残りを並べる}．\\[2pt]
+\housin{円順列は回転して同じものを1通りとみる．\point{1人（A）の席を固定して，残りを並べる}．}
 (1)\ A の席を固定すると，残り5人の並べ方は\quad $5!=120$（通り）\\
 \hspace*{1.5em}（$n$ 人の円順列は $(n-1)!$）\\[2pt]
 (2)\ A の席を固定すると，B は A の右どなりか左どなりの2通り．\\
@@ -3273,7 +3275,7 @@ committee の文字は c，o，m，m，i，t，t，e，e の9個．\\
 
 \ans{99}{組合せ（Ⅰ）}
 \begin{kai}
-\textbf{方針}\quad 入れる人・入れない人が決まっているときは，\point{本当に選ぶ必要があるのは何人か，どこから選ぶか}を考える．\\[2pt]
+\housin{入れる人・入れない人が決まっているときは，\point{本当に選ぶ必要があるのは何人か，どこから選ぶか}を考える．}
 (1)\ C，D は必ず選ばれるので，あと2人を選べばよい．\\
 \hspace*{1.5em}C，D を除いた10人から2人を選ぶ．\quad ${}_{10}\mathrm C_2=\dfrac{10\cdot9}{2\cdot1}=45$（通り）\\[2pt]
 (2)\ C は選ばれ，D は選ばれないので，C 以外の3人を，C，D を除いた10人から選ぶ．\\
@@ -3282,7 +3284,7 @@ committee の文字は c，o，m，m，i，t，t，e，e の9個．\\
 
 \ans{100}{組合せ（Ⅱ）}
 \begin{kai}
-\textbf{方針}\quad 図形を作る点の選び方は組合せ．条件つきの図形は\point{形を決める部分（頂角の頂点，共有する辺）を固定して数える}か，全体から余事象を引く．\\[2pt]
+\housin{図形を作る点の選び方は組合せ．条件つきの図形は\point{形を決める部分（頂角の頂点，共有する辺）を固定して数える}か，全体から余事象を引く．}
 (1)\ 8頂点から2頂点を選んで結ぶ線分は ${}_8\mathrm C_2=28$ 本．このうち8本は辺だから\\
 \hspace*{1.5em}対角線は\quad $28-8=20$（本）\\[2pt]
 (2)\ 8頂点のどの3点も一直線上にないので，3点を選べば三角形が1つできる．\\
@@ -3299,7 +3301,7 @@ committee の文字は c，o，m，m，i，t，t，e，e の9個．\\
 
 \ans{101}{組合せ（Ⅲ）}
 \begin{kai}
-\textbf{方針}\quad 「最小値が3以上」は\point{選ぶ範囲を制限する}．「ちょうど3」は\point{「3以上」から「4以上」を引く}か，3を必ず選ぶと考える．\\[2pt]
+\housin{「最小値が3以上」は\point{選ぶ範囲を制限する}．「ちょうど3」は\point{「3以上」から「4以上」を引く}か，3を必ず選ぶと考える．}
 (1)\ 最小値が3以上 ⇔ 4個すべてが 3〜10 の中から選ばれる．\\
 \hspace*{1.5em}3〜10 の8個から4個選んで\quad ${}_8\mathrm C_4=\dfrac{8\cdot7\cdot6\cdot5}{4\cdot3\cdot2\cdot1}=70$（通り）\\[2pt]
 (2)\ \point{「最小値 $\geqq3$」$-$「最小値 $\geqq4$」}\\
@@ -3313,7 +3315,7 @@ committee の文字は c，o，m，m，i，t，t，e，e の9個．\\
 
 \ans{102}{組分け（Ⅰ）}
 \begin{kai}
-\textbf{方針}\quad 人は区別がある，部屋も区別がある → \point{1人ずつ部屋を選ぶ重複順列}．「どの部屋にも1人以上」は，全体から空き部屋がある場合を引く．\\[2pt]
+\housin{人は区別がある，部屋も区別がある → \point{1人ずつ部屋を選ぶ重複順列}．「どの部屋にも1人以上」は，全体から空き部屋がある場合を引く．}
 (1)\ 6人それぞれが A，B，C の3通りから部屋を選ぶので\quad $3^6=729$（通り）\\[2pt]
 (2)\ 使う2部屋の選び方は ${}_3\mathrm C_2=3$ 通り．\\
 \hspace*{1.5em}その2部屋への入れ方は $2^6=64$ 通りだが，このうち全員が一方の部屋に入る2通りは「1部屋だけ」なので除く．\\
@@ -3325,7 +3327,7 @@ committee の文字は c，o，m，m，i，t，t，e，e の9個．\\
 
 \ans{103}{組分け（Ⅱ）}
 \begin{kai}
-\textbf{方針}\quad まず\point{組に名前（A，B，…）がついているとして数え，名前がなければ同じ人数の組の数の階乗で割る}．\\[2pt]
+\housin{まず\point{組に名前（A，B，…）がついているとして数え，名前がなければ同じ人数の組の数の階乗で割る}．}
 (1)\ A に入る3人を選べば，残りは B に決まる．\quad ${}_6\mathrm C_3=20$（通り）\\[2pt]
 (2)\ (1)で A，B の名前を外すと，A と B を入れかえたものが同じ分け方になる（2!通りずつ重複）．\\
 \hspace*{1.5em}$\dfrac{20}{2!}=10$（通り）\\[2pt]
@@ -3340,7 +3342,7 @@ committee の文字は c，o，m，m，i，t，t，e，e の9個．\\
 
 \ans{104}{道の数え方}
 \begin{kai}
-\textbf{方針}\quad \point{最短経路は「→」と「↑」の並べかえ}．ある点を通る経路は「そこまで」×「そこから」．通れない区間は，全体からその区間を通る経路を引く（両方を通る経路の重複に注意）．\\[2pt]
+\housin{\point{最短経路は「→」と「↑」の並べかえ}．ある点を通る経路は「そこまで」×「そこから」．通れない区間は，全体からその区間を通る経路を引く（両方を通る経路の重複に注意）．}
 (1)\ (i)\ 右へ4区画，上へ4区画進む．→4個と↑4個の並べかえだから\quad $\dfrac{8!}{4!\,4!}=70$（通り）\\[2pt]
 \hspace*{1.5em}(ii)\ A→C は右2・上2で $\dfrac{4!}{2!\,2!}=6$，C→B も6．\quad $6\times6=36$（通り）\\[2pt]
 (2)\ 全体は右4・上3で $\dfrac{7!}{4!\,3!}=35$（通り）．\\
@@ -3353,7 +3355,7 @@ committee の文字は c，o，m，m，i，t，t，e，e の9個．\\
 
 \ans{105}{重複組合せ}
 \begin{kai}
-\textbf{方針}\quad 区別のつかない球を箱に分ける問題は，\point{球「●」と仕切り「｜」の並べ方}に言いかえる．1個以上入る条件があれば，●の間に仕切りを入れる．\\[2pt]
+\housin{区別のつかない球を箱に分ける問題は，\point{球「●」と仕切り「｜」の並べ方}に言いかえる．1個以上入る条件があれば，●の間に仕切りを入れる．}
 A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x+y+z=6$．この解の個数を数える．\\[2pt]
 (1)\ $x,\ y,\ z\geqq1$ のとき．6個の●を一列に並べ，●と●の間の5か所から2か所を選んで仕切りを入れる．\\
 \hspace*{1.5em}（例：●●｜●｜●●● は $x=2,\ y=1,\ z=3$）\\
@@ -3367,7 +3369,7 @@ A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x
 \shouans{第7章}{確率}
 \ans{106}{同様な確からしさ（Ⅰ）}
 \begin{kai}
-\textbf{方針}\quad 確率 $=\dfrac{\text{起こる場合の数}}{\text{全体の場合の数}}$ が使えるのは，\point{全体の1つ1つが同様に確からしいとき}だけ．サイコロが同じ形でも\point{区別して}数える．\\[2pt]
+\housin{確率 $=\dfrac{\text{起こる場合の数}}{\text{全体の場合の数}}$ が使えるのは，\point{全体の1つ1つが同様に確からしいとき}だけ．サイコロが同じ形でも\point{区別して}数える．}
 (1)\ 和が2から12までの11通りは\textbf{同様に確からしくない}．\\
 \hspace*{1.5em}たとえば和が2になるのは $(1,\ 1)$ の1通りだけだが，和が7になるのは6通りある．\\
 \hspace*{1.5em}起こりやすさの違う11通りを1つずつ同じ重みで数えているところが誤りである．\\[2pt]
@@ -3378,7 +3380,7 @@ A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x
 
 \ans{107}{同様な確からしさ（Ⅱ）}
 \begin{kai}
-\textbf{方針}\quad 同時に2枚取り出すので全体は組合せ．\point{分母が組合せなら分子も組合せ（小さい方，大きい方の順で数える）}．\\[2pt]
+\housin{同時に2枚取り出すので全体は組合せ．\point{分母が組合せなら分子も組合せ（小さい方，大きい方の順で数える）}．}
 全体は\quad ${}_{12}\mathrm C_2=\dfrac{12\cdot11}{2}=66$ 通り\\[2pt]
 (1)\ 小さい方を $a$ とすると大きい方は $a+3$．$a+3\leqq12$ より $a=1,\ 2,\ \cdots,\ 9$ の9通り．\\
 \hspace*{1.5em}（$(1,4)$，$(2,5)$，…，$(9,12)$）\quad 求める確率は\quad $\dfrac{9}{66}=\dfrac{3}{22}$\\[2pt]
@@ -3392,7 +3394,7 @@ A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x
 
 \ans{108}{同様な確からしさ（Ⅲ）}
 \begin{kai}
-\textbf{方針}\quad 並べるので全体は順列．大小の条件は\point{上の位から順に固定して数える}．\\[2pt]
+\housin{並べるので全体は順列．大小の条件は\point{上の位から順に固定して数える}．}
 (1)\ 6枚から3枚を選んで並べるので\quad ${}_6\mathrm P_3=6\cdot5\cdot4=120$（個）\\[2pt]
 (2)\ 350以上の数を数える．\\
 \hspace*{1.5em}百の位が4，5，6 のとき：どれも350以上．下2桁は残り5枚から並べて ${}_5\mathrm P_2=20$ 通り．\\
@@ -3405,7 +3407,7 @@ A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x
 
 \ans{109}{排反事象}
 \begin{kai}
-\textbf{方針}\quad 「同じ色」を色ごとの場合に分ける．\point{同時に起こらない（排反な）事象の確率は和}．\\[2pt]
+\housin{「同じ色」を色ごとの場合に分ける．\point{同時に起こらない（排反な）事象の確率は和}．}
 球は全部で9個．取り出し方の全体は\quad ${}_9\mathrm C_2=36$ 通り\\[2pt]
 2個とも赤：${}_4\mathrm C_2=6$ 通り，\quad 2個とも白：${}_3\mathrm C_2=3$ 通り，\quad 2個とも青：${}_2\mathrm C_2=1$ 通り\\
 これらは互いに排反だから\\
@@ -3414,7 +3416,7 @@ A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x
 
 \ans{110}{余事象}
 \begin{kai}
-\textbf{方針}\quad \point{「少なくとも1人」→ 余事象「1人もいない」}を考えると計算が少ない．$P(A)=1-P(\overline A)$．\\[2pt]
+\housin{\point{「少なくとも1人」→ 余事象「1人もいない」}を考えると計算が少ない．$P(A)=1-P(\overline A)$．}
 10人から3人を選ぶ方法は\quad ${}_{10}\mathrm C_3=\dfrac{10\cdot9\cdot8}{3\cdot2\cdot1}=120$ 通り\\
 余事象は「3人とも眼鏡をかけていない」で，眼鏡をかけていない6人から3人を選ぶ：${}_6\mathrm C_3=20$ 通り．\\
 その確率は\quad $\dfrac{20}{120}=\dfrac16$\\[2pt]
@@ -3424,7 +3426,7 @@ A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x
 
 \ans{111}{独立試行}
 \begin{kai}
-\textbf{方針}\quad 1回の試行で事象が起こる確率を求める．\point{独立な試行がすべて起こる確率は，それぞれの確率の積}．\\[2pt]
+\housin{1回の試行で事象が起こる確率を求める．\point{独立な試行がすべて起こる確率は，それぞれの確率の積}．}
 硬貨が表になる確率は $\dfrac12$，サイコロの目が3の倍数（3か6）になる確率は $\dfrac26=\dfrac13$．\\
 硬貨とサイコロは互いに影響しないので，1回の試行で「表かつ3の倍数」となる確率は\\
 \hspace*{1.5em}$\dfrac12\times\dfrac13=\dfrac16$．\quad 起こらない確率は $1-\dfrac16=\dfrac56$\\[2pt]
@@ -3436,7 +3438,7 @@ A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x
 
 \ans{112}{反復試行}
 \begin{kai}
-\textbf{方針}\quad \point{反復試行の確率}：1回で起こる確率が $p$ の試行を $n$ 回行い，ちょうど $r$ 回起こる確率は ${}_n\mathrm C_rp^r(1-p)^{n-r}$．\\[2pt]
+\housin{\point{反復試行の確率}：1回で起こる確率が $p$ の試行を $n$ 回行い，ちょうど $r$ 回起こる確率は ${}_n\mathrm C_rp^r(1-p)^{n-r}$．}
 (1)\ 命中する3回の選び方が ${}_4\mathrm C_3=4$ 通り．どの場合も確率は $\left(\dfrac23\right)^3\left(\dfrac13\right)^1$ で，これらは排反．\\
 \hspace*{1.5em}${}_4\mathrm C_3\left(\dfrac23\right)^3\left(\dfrac13\right)=4\cdot\dfrac{8}{27}\cdot\dfrac13=\dfrac{32}{81}$\\[2pt]
 (2)\ 「3回以上」は「ちょうど3回」と「ちょうど4回」で，互いに排反．\\
@@ -3446,7 +3448,7 @@ A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x
 
 \ans{113}{非復元抽出}
 \begin{kai}
-\textbf{方針}\quad 取り出した玉はもどさないので，\point{B の確率は A の結果で場合分け}する．\\[2pt]
+\housin{取り出した玉はもどさないので，\point{B の確率は A の結果で場合分け}する．}
 (1)\ 8個のうち赤玉は3個だから\quad $\dfrac38$\\[2pt]
 (2)\ A の結果で場合分けする．\\
 \hspace*{1.5em}A が赤，B が赤：A のあと箱には赤2個，白5個の7個が残る．\quad $\dfrac38\times\dfrac27=\dfrac{6}{56}$\\[2pt]
@@ -3457,7 +3459,7 @@ A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x
 
 \ans{114}{最大数・最小数の確率}
 \begin{kai}
-\textbf{方針}\quad 「最小値 $\geqq k$」は\point{全部が $k$ 以上}と言いかえられる．「最小値 $=k$」は\point{「最小値 $\geqq k$」から「最小値 $\geqq k+1$」を引く}．\\[2pt]
+\housin{「最小値 $\geqq k$」は\point{全部が $k$ 以上}と言いかえられる．「最小値 $=k$」は\point{「最小値 $\geqq k$」から「最小値 $\geqq k+1$」を引く}．}
 (1)\ $Y\geqq3$ ⇔ 3回とも 3，4，5 のどれかを引く．1回あたりの確率は $\dfrac35$ だから\\
 \hspace*{1.5em}$P(Y\geqq3)=\left(\dfrac35\right)^3=\dfrac{27}{125}$\\[2pt]
 (2)\ 「$Y\geqq3$」の中には $Y=3$，$Y=4$，$Y=5$ が含まれる．このうち $Y\geqq4$ を除けば $Y=3$ が残る．\\
@@ -3468,7 +3470,7 @@ A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x
 
 \ans{115}{点の移動}
 \begin{kai}
-\textbf{方針}\quad P の位置は\point{どちら向きに何回動いたか}で決まる．位置の条件を回数の条件に直し，反復試行の確率を使う．\\[2pt]
+\housin{P の位置は\point{どちら向きに何回動いたか}で決まる．位置の条件を回数の条件に直し，反復試行の確率を使う．}
 (1)\ 2以下の目が $k$ 回出ると，$x$ 軸方向に $k$ 回，$y$ 軸方向に $6-k$ 回動くので\quad $(k,\ 6-k)$\\[2pt]
 (2)\ $(k,\ 6-k)=(2,\ 4)$ より $k=2$．つまり6回中ちょうど2回，2以下の目が出ればよい．\\
 \hspace*{1.5em}2以下の目が出る確率は $\dfrac26=\dfrac13$，3以上の目が出る確率は $\dfrac23$．\\
@@ -3477,7 +3479,7 @@ A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x
 
 \ans{116}{カードの確率}
 \begin{kai}
-\textbf{方針}\quad 8枚はすべて区別して組合せで数える．条件のある部分（同じ数字のペア，色）から先に選ぶ．\\[2pt]
+\housin{8枚はすべて区別して組合せで数える．条件のある部分（同じ数字のペア，色）から先に選ぶ．}
 (1)\ 8枚から3枚を選ぶので\quad ${}_8\mathrm C_3=\dfrac{8\cdot7\cdot6}{3\cdot2\cdot1}=56$（通り）\\[2pt]
 (2)\ 同じ数字は赤と白の2枚しかないので，3枚の中に同じ数字があるとき，そのペアはちょうど1組．\\
 \hspace*{1.5em}ペアになる数字の選び方：4通り（その数字の赤と白を取る）．\\
@@ -3489,7 +3491,7 @@ A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x
 
 \ans{117}{一般の加法定理}
 \begin{kai}
-\textbf{方針}\quad \point{和事象の確率：$P(A\cup B)=P(A)+P(B)-P(A\cap B)$}．$A\cap B$ は4と6の公倍数，つまり12の倍数．\\[2pt]
+\housin{\point{和事象の確率：$P(A\cup B)=P(A)+P(B)-P(A\cap B)$}．$A\cap B$ は4と6の公倍数，つまり12の倍数．}
 (1)\ 1〜30 で，4の倍数は $30\div4=7$ 余り2 より7個．6の倍数は $30\div6=5$ より5個．\\
 \hspace*{1.5em}$A\cap B$ は4と6の最小公倍数12の倍数で，$30\div12=2$ 余り6 より2個（12，24）．\\[2pt]
 \hspace*{1.5em}$P(A)=\dfrac{7}{30}$，\quad $P(B)=\dfrac{5}{30}=\dfrac16$，\quad $P(A\cap B)=\dfrac{2}{30}=\dfrac1{15}$\\[2pt]
@@ -3501,7 +3503,7 @@ A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x
 
 \ans{118}{道の確率}
 \begin{kai}
-\textbf{方針}\quad \point{何を「同様に確からしい」とするか}で確率が変わる．(1)は経路の数の比．(2)は経路ごとに確率が違いうるので，\point{各交差点での選択の確率を掛けて}足し合わせる．\\[2pt]
+\housin{\point{何を「同様に確からしい」とするか}で確率が変わる．(1)は経路の数の比．(2)は経路ごとに確率が違いうるので，\point{各交差点での選択の確率を掛けて}足し合わせる．}
 (1)\ P から Q へは右3・上2．最短経路は $\dfrac{5!}{3!\,2!}=10$ 通りで，これらが同様に確からしい．\\
 \hspace*{1.5em}P→R は $\dfrac{3!}{2!\,1!}=3$ 通り，R→Q は $\dfrac{2!}{1!\,1!}=2$ 通り．\\
 \hspace*{1.5em}$\dfrac{3\times2}{10}=\dfrac35$\\[2pt]
@@ -3514,7 +3516,7 @@ A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x
 
 \ans{119}{確率の最大値}
 \begin{kai}
-\textbf{方針}\quad 確率 $p_n$ が $n$ の複雑な式のときは，\point{となりどうしの比 $\dfrac{p_{n+1}}{p_n}$ と1の大小を比べて}，増加から減少に変わるところを探す．\\[2pt]
+\housin{確率 $p_n$ が $n$ の複雑な式のときは，\point{となりどうしの比 $\dfrac{p_{n+1}}{p_n}$ と1の大小を比べて}，増加から減少に変わるところを探す．}
 (1)\ 全体は $n+3$ 個から3個で ${}_{n+3}\mathrm C_3$ 通り．赤1個・白2個は ${}_3\mathrm C_1\cdot{}_n\mathrm C_2$ 通り．\\[2pt]
 \hspace*{1.5em}$p_n=\dfrac{{}_3\mathrm C_1\cdot{}_n\mathrm C_2}{{}_{n+3}\mathrm C_3}=\dfrac{3\cdot\dfrac{n(n-1)}{2}}{\dfrac{(n+3)(n+2)(n+1)}{6}}=\dfrac{9n(n-1)}{(n+1)(n+2)(n+3)}$\\[2pt]
 (2)\ $p_1=0$ だから，$n\geqq2$ で考える（このとき $p_n>0$）．\\[2pt]
@@ -3529,7 +3531,7 @@ A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x
 
 \ans{120}{条件付確率（Ⅰ）}
 \begin{kai}
-\textbf{方針}\quad \point{条件付確率 $P_A(B)=\dfrac{P(A\cap B)}{P(A)}$ は，全体を「$A$ が起きた場合」に制限したときの $B$ の割合}．表から直接読む．\\[2pt]
+\housin{\point{条件付確率 $P_A(B)=\dfrac{P(A\cap B)}{P(A)}$ は，全体を「$A$ が起きた場合」に制限したときの $B$ の割合}．表から直接読む．}
 (1)\ 運動部で自転車通学の生徒は48人．200人から1人を選ぶので\quad $\dfrac{48}{200}=\dfrac{6}{25}$\\[2pt]
 (2)\ \point{全体を「自転車通学の80人」に制限する}．そのうち運動部は48人だから\quad $\dfrac{48}{80}=\dfrac35$\\[2pt]
 \hspace*{1.5em}（式で書くと，自転車通学を $A$，運動部を $B$ として\quad $P_A(B)=\dfrac{P(A\cap B)}{P(A)}=\dfrac{48/200}{80/200}=\dfrac{48}{80}$）\\
@@ -3538,7 +3540,7 @@ A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x
 
 \ans{121}{条件付確率（Ⅱ）}
 \begin{kai}
-\textbf{方針}\quad 「どの工場の製品か」で場合分けし，\point{乗法定理 $P(A\cap B)=P(A)P_A(B)$} で各場合の確率を出す．(2)は「不良品だった」という結果から原因を考える条件付確率．\\[2pt]
+\housin{「どの工場の製品か」で場合分けし，\point{乗法定理 $P(A\cap B)=P(A)P_A(B)$} で各場合の確率を出す．(2)は「不良品だった」という結果から原因を考える条件付確率．}
 (1)\ X の製品でかつ不良品：$P(\mathrm X)\times P_{\mathrm X}(\text{不良})=\dfrac{60}{100}\times\dfrac{2}{100}=\dfrac{12}{1000}$\\[2pt]
 \hspace*{1.5em}Y の製品でかつ不良品：$P(\mathrm Y)\times P_{\mathrm Y}(\text{不良})=\dfrac{40}{100}\times\dfrac{5}{100}=\dfrac{20}{1000}$\\[2pt]
 \hspace*{1.5em}これらは排反だから\quad $P(\text{不良})=\dfrac{12+20}{1000}=\dfrac{32}{1000}=\dfrac{4}{125}$\\[2pt]
@@ -3549,7 +3551,7 @@ A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x
 
 \ans{122}{期待値（Ⅰ）}
 \begin{kai}
-\textbf{方針}\quad 赤玉の個数のとりうる値ごとに確率を求め，\point{期待値 $=\sum(\text{値})\times(\text{確率})$}．\\[2pt]
+\housin{赤玉の個数のとりうる値ごとに確率を求め，\point{期待値 $=\sum(\text{値})\times(\text{確率})$}．}
 全体は\quad ${}_{10}\mathrm C_3=120$ 通り．赤玉が $k$ 個のとき，赤4個から $k$ 個，白6個から $3-k$ 個選ぶので ${}_4\mathrm C_k\cdot{}_6\mathrm C_{3-k}$ 通り．\\[2pt]
 \hspace*{1.5em}$k=0$：${}_6\mathrm C_3=20$，\quad $k=1$：${}_4\mathrm C_1\cdot{}_6\mathrm C_2=4\cdot15=60$\\
 \hspace*{1.5em}$k=2$：${}_4\mathrm C_2\cdot{}_6\mathrm C_1=6\cdot6=36$，\quad $k=3$：${}_4\mathrm C_3=4$\\
@@ -3560,7 +3562,7 @@ A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x
 
 \ans{123}{期待値（Ⅱ）}
 \begin{kai}
-\textbf{方針}\quad $X$ のとりうる値ごとに確率を求めて\point{確率分布の表}をつくり，期待値を計算する．\\[2pt]
+\housin{$X$ のとりうる値ごとに確率を求めて\point{確率分布の表}をつくり，期待値を計算する．}
 全体は\quad ${}_6\mathrm C_2=15$ 通り．\\
 $X=k$ となるのは，$k$ と，$k$ より大きい $k+1$〜6 のどれか1枚を取り出すときで $6-k$ 通り．\\[2pt]
 (1)\ $X=2$ となるのは，2 と 3〜6 のどれかを取り出すときで4通り．\quad $P(X=2)=\dfrac{4}{15}$\\[2pt]
@@ -3572,7 +3574,7 @@ $X=k$ となるのは，$k$ と，$k$ より大きい $k+1$〜6 のどれか1枚
 \shouans{第8章}{データの分析}
 \ans{124}{度数分布表とヒストグラム}
 \begin{kai}
-\textbf{方針}\quad 各データがどの階級に入るかを数える．\point{「以上」と「未満」の境目}（例：70点は70〜80の階級）に注意し，最後に度数の合計がデータの個数と一致するか確かめる．\\[2pt]
+\housin{各データがどの階級に入るかを数える．\point{「以上」と「未満」の境目}（例：70点は70〜80の階級）に注意し，最後に度数の合計がデータの個数と一致するか確かめる．}
 各階級に入るデータ：\\
 \hspace*{1.5em}30〜40：38\quad 40〜50：45，49\quad 50〜60：52，59，57，55\\
 \hspace*{1.5em}60〜70：67，63，66，64，68\quad 70〜80：71，74，70，76，73\quad 80〜90：88，81\quad 90〜100：92\\[4pt]
@@ -3598,7 +3600,7 @@ $X=k$ となるのは，$k$ と，$k$ より大きい $k+1$〜6 のどれか1枚
 
 \ans{125}{データの代表値（平均値・メジアン・モード）}
 \begin{kai}
-\textbf{方針}\quad 平均値は合計÷個数．中央値は\point{小さい順に並べて}真ん中の値（\point{偶数個なら中央の2つの平均}）．最頻値は最も多く現れる値．\\[2pt]
+\housin{平均値は合計÷個数．中央値は\point{小さい順に並べて}真ん中の値（\point{偶数個なら中央の2つの平均}）．最頻値は最も多く現れる値．}
 平均値：$\dfrac{3+7+5+8+5+6+9+5+4+8}{10}=\dfrac{60}{10}=6$（冊）\\[2pt]
 中央値：小さい順に並べると\quad $3,\ 4,\ 5,\ 5,\ 5,\ 6,\ 7,\ 8,\ 8,\ 9$\\
 \hspace*{1.5em}データは10個（偶数個）なので，5番目と6番目の値 5 と 6 の平均．\quad $\dfrac{5+6}2=5.5$（冊）\\[2pt]
@@ -3608,7 +3610,7 @@ $X=k$ となるのは，$k$ と，$k$ より大きい $k+1$〜6 のどれか1枚
 
 \ans{126}{四分位数}
 \begin{kai}
-\textbf{方針}\quad 小さい順に並べて中央値 $Q_2$ を求め，\point{中央値を除いた下半分・上半分のそれぞれの中央値}が $Q_1$，$Q_3$．四分位範囲は $Q_3-Q_1$．\\[2pt]
+\housin{小さい順に並べて中央値 $Q_2$ を求め，\point{中央値を除いた下半分・上半分のそれぞれの中央値}が $Q_1$，$Q_3$．四分位範囲は $Q_3-Q_1$．}
 小さい順に並べると\quad $12,\ 15,\ 16,\ 18,\ 20,\ \underline{22},\ 24,\ 25,\ 27,\ 30,\ 33$\\
 データは11個（奇数個）なので，6番目が中央値．\quad $Q_2=22$\\[2pt]
 下半分（中央値より前の5個）：$12,\ 15,\ \underline{16},\ 18,\ 20$\quad の中央値より\quad $Q_1=16$\\
@@ -3618,7 +3620,7 @@ $X=k$ となるのは，$k$ と，$k$ より大きい $k+1$〜6 のどれか1枚
 
 \ans{127}{ヒストグラムと四分位数}
 \begin{kai}
-\textbf{方針}\quad \point{累積度数}（小さい方からの度数の合計）をつくり，四分位数が何番目のデータかを調べて，その番号が入る階級を探す．\\[2pt]
+\housin{\point{累積度数}（小さい方からの度数の合計）をつくり，四分位数が何番目のデータかを調べて，その番号が入る階級を探す．}
 累積度数は，各階級の上端まででそれぞれ\quad 4，12，24，34，40\\
 （0〜10分に1〜4番目，10〜20分に5〜12番目，20〜30分に13〜24番目，30〜40分に25〜34番目，40〜50分に35〜40番目．）\\[2pt]
 データは40個．下半分は1〜20番目，上半分は21〜40番目．\\
@@ -3629,7 +3631,7 @@ $Q_3$：上半分20個の中央値なので，30番目と31番目の平均．と
 
 \ans{128}{箱ひげ図}
 \begin{kai}
-\textbf{方針}\quad 箱ひげ図は\point{最小値，$Q_1$，中央値，$Q_3$，最大値}の5つの値でかく．箱は $Q_1$ から $Q_3$，箱の中の線が中央値，ひげは最小値・最大値まで．\\[2pt]
+\housin{箱ひげ図は\point{最小値，$Q_1$，中央値，$Q_3$，最大値}の5つの値でかく．箱は $Q_1$ から $Q_3$，箱の中の線が中央値，ひげは最小値・最大値まで．}
 類題126より，最小値12，$Q_1=16$，中央値22，$Q_3=27$，最大値33．これをもとにかくと\\[4pt]
 \begin{tikzpicture}[x=3mm]
 \draw[->] (9,0)--(36,0); \foreach \t in {10,15,...,35} {\draw (\t,0.08)--(\t,-0.08); \node[below] at (\t,0){\tiny \t};}
@@ -3640,7 +3642,7 @@ $Q_3$：上半分20個の中央値なので，30番目と31番目の平均．と
 
 \ans{129}{ヒストグラムと箱ひげ図}
 \begin{kai}
-\textbf{方針}\quad 度数分布表から，\point{各四分位数が入る階級}がわかる（類題127）．箱ひげ図の値がその階級に入っているかどうかで判定する．\\[2pt]
+\housin{度数分布表から，\point{各四分位数が入る階級}がわかる（類題127）．箱ひげ図の値がその階級に入っているかどうかで判定する．}
 類題127より，$Q_1$ は10〜20分，中央値は20〜30分，$Q_3$ は30〜40分の階級に含まれる．\\[2pt]
 ①：$Q_1=8$ は0〜10分の階級にあり，条件に合わない．\\
 ②：$Q_1=15$（10〜20），中央値 $=27$（20〜30），$Q_3=35$（30〜40）で，すべて条件に合う．\\
@@ -3650,7 +3652,7 @@ $Q_3$：上半分20個の中央値なので，30番目と31番目の平均．と
 
 \ans{130}{箱ひげ図の比較}
 \begin{kai}
-\textbf{方針}\quad 箱ひげ図（5数要約）から\point{わかること}は，範囲・四分位範囲と，各四分位数より上（下）に何人いるか．\point{平均値はわからない}．\\[2pt]
+\housin{箱ひげ図（5数要約）から\point{わかること}は，範囲・四分位範囲と，各四分位数より上（下）に何人いるか．\point{平均値はわからない}．}
 (1)\ 範囲 $=$ 最大値 $-$ 最小値．A 組 $95-22=73$，B 組 $88-30=58$．A 組の方が大きい．\quad 正しい．\\[2pt]
 (2)\ 四分位範囲 $=Q_3-Q_1$．A 組 $70-45=25$，B 組 $66-52=14$．B 組の方が小さい．\quad 正しい．\\[2pt]
 (3)\ 40人なので，中央値は小さい方から20番目と21番目の平均．\\
@@ -3662,7 +3664,7 @@ $Q_3$：上半分20個の中央値なので，30番目と31番目の平均．と
 
 \ans{131}{外れ値}
 \begin{kai}
-\textbf{方針}\quad 四分位数と四分位範囲を求め，\point{外れ値の基準となる2つの値}を計算して，それ以下・以上のデータを探す．\\[2pt]
+\housin{四分位数と四分位範囲を求め，\point{外れ値の基準となる2つの値}を計算して，それ以下・以上のデータを探す．}
 データは10個（偶数個）．すでに小さい順に並んでいる．\\
 下半分 $5,\ 8,\ 9,\ 10,\ 11$ の中央値より\quad $Q_1=9$\\
 上半分 $12,\ 13,\ 14,\ 15,\ 26$ の中央値より\quad $Q_3=14$\\
@@ -3674,7 +3676,7 @@ $Q_3$：上半分20個の中央値なので，30番目と31番目の平均．と
 
 \ans{132}{分散・標準偏差}
 \begin{kai}
-\textbf{方針}\quad \point{分散は偏差（各値 $-$ 平均値）の2乗の平均}，標準偏差はその正の平方根．\\[2pt]
+\housin{\point{分散は偏差（各値 $-$ 平均値）の2乗の平均}，標準偏差はその正の平方根．}
 平均値は\quad $\dfrac{4+8+6+5+7}{5}=\dfrac{30}5=6$\\
 偏差は\quad $4-6=-2$，\ $8-6=2$，\ $6-6=0$，\ $5-6=-1$，\ $7-6=1$\\
 （偏差の和は0になる．検算に使える．）\\[2pt]
@@ -3684,7 +3686,7 @@ $Q_3$：上半分20個の中央値なので，30番目と31番目の平均．と
 
 \ans{133}{計算の工夫}
 \begin{kai}
-\textbf{方針}\quad 大きな数はそのまま計算せず，\point{仮平均を引いて小さな数に変換}する．$y=x-c$ なら平均は $c$ だけずれ，分散は変わらない（散らばり方は同じ）．\\[2pt]
+\housin{大きな数はそのまま計算せず，\point{仮平均を引いて小さな数に変換}する．$y=x-c$ なら平均は $c$ だけずれ，分散は変わらない（散らばり方は同じ）．}
 $y=x-1005$ の値は\quad $-2,\ 1,\ -4,\ 3,\ 2$\\
 $\overline y=\dfrac{-2+1-4+3+2}{5}=0$，\quad $s_y^2=\dfrac{4+1+16+9+4}{5}=\dfrac{34}{5}$\quad （$\overline y=0$ なので偏差は $y$ そのもの）\\[2pt]
 \point{$x=y+1005$：平均は1005増え，分散は変わらない}\\
@@ -3693,7 +3695,7 @@ $\overline y=\dfrac{-2+1-4+3+2}{5}=0$，\quad $s_y^2=\dfrac{4+1+16+9+4}{5}=\dfra
 
 \ans{134}{もう1つの分散の求め方}
 \begin{kai}
-\textbf{方針}\quad 分散の2つの求め方：\point{偏差の2乗の平均}と\point{$(\text{2乗の平均})-(\text{平均})^2$}．平均値が整数でないときは後者が便利．\\[2pt]
+\housin{分散の2つの求め方：\point{偏差の2乗の平均}と\point{$(\text{2乗の平均})-(\text{平均})^2$}．平均値が整数でないときは後者が便利．}
 平均値は\quad $\dfrac{2+4+4+5+10}{5}=\dfrac{25}{5}=5$\\[2pt]
 (1)\ 偏差は\quad $-3,\ -1,\ -1,\ 0,\ 5$\\
 \hspace*{1.5em}$s^2=\dfrac{9+1+1+0+25}{5}=\dfrac{36}{5}$\\[2pt]
@@ -3703,7 +3705,7 @@ $\overline y=\dfrac{-2+1-4+3+2}{5}=0$，\quad $s_y^2=\dfrac{4+1+16+9+4}{5}=\dfra
 
 \ans{135}{代表値の変化（データの合算）}
 \begin{kai}
-\textbf{方針}\quad 合わせた平均は\point{合計をもとに}求める．分散は平均どうしでは計算できないので，\point{$(\text{2乗の平均})=(\text{分散})+(\text{平均})^2$ から2乗の和を出して}合わせる．\\[2pt]
+\housin{合わせた平均は\point{合計をもとに}求める．分散は平均どうしでは計算できないので，\point{$(\text{2乗の平均})=(\text{分散})+(\text{平均})^2$ から2乗の和を出して}合わせる．}
 平均値：A の合計は $50\times6=300$，B の合計は $60\times4=240$．\\
 \hspace*{1.5em}$\dfrac{300+240}{10}=54$\\[2pt]
 分散：$s^2=\overline{x^2}-\overline x^2$ より $\overline{x^2}=s^2+\overline x^2$．これに人数を掛けて2乗の和を出す．\\
@@ -3716,7 +3718,7 @@ $\overline y=\dfrac{-2+1-4+3+2}{5}=0$，\quad $s_y^2=\dfrac{4+1+16+9+4}{5}=\dfra
 
 \ans{136}{代表値の変化（データの追加）}
 \begin{kai}
-\textbf{方針}\quad 類題135と同じく，\point{合計と2乗の和}にもどしてからデータを追加する．\\[2pt]
+\housin{類題135と同じく，\point{合計と2乗の和}にもどしてからデータを追加する．}
 もとの9個の和：$9\times10=90$\\
 もとの9個の2乗の和：$(\text{2乗の平均})=(\text{分散})+(\text{平均})^2=4+100=104$ より\quad $9\times104=936$\\[2pt]
 20を追加すると，和は $90+20=110$，2乗の和は $936+20^2=1336$．\\
@@ -3727,7 +3729,7 @@ $\overline y=\dfrac{-2+1-4+3+2}{5}=0$，\quad $s_y^2=\dfrac{4+1+16+9+4}{5}=\dfra
 
 \ans{137}{代表値の変化（変量変換）}
 \begin{kai}
-\textbf{方針}\quad \point{$y=ax+b$ のとき\quad $\overline y=a\overline x+b$，\ $s_y^2=a^2s_x^2$，\ $s_y=|a|s_x$}．$b$ を加えても散らばりは変わらず，$a$ 倍すると散らばりは $|a|$ 倍．\\[2pt]
+\housin{\point{$y=ax+b$ のとき\quad $\overline y=a\overline x+b$，\ $s_y^2=a^2s_x^2$，\ $s_y=|a|s_x$}．$b$ を加えても散らばりは変わらず，$a$ 倍すると散らばりは $|a|$ 倍．}
 $\overline x=20$，$s_x^2=9$，$s_x=3$．\\[2pt]
 (1)\ $a=2$，$b=-5$ だから\\
 \hspace*{1.5em}平均値\quad $\overline y=2\cdot20-5=35$，\quad 分散\quad $s_y^2=2^2\times9=36$，\quad 標準偏差\quad $s_y=2\times3=6$\\[2pt]
@@ -3738,7 +3740,7 @@ $\overline x=20$，$s_x^2=9$，$s_x=3$．\\[2pt]
 
 \ans{138}{偏差値}
 \begin{kai}
-\textbf{方針}\quad 与えられた式に値を代入する．偏差値は\point{平均から標準偏差何個分離れているか}を10倍して50を足したもの．\\[2pt]
+\housin{与えられた式に値を代入する．偏差値は\point{平均から標準偏差何個分離れているか}を10倍して50を足したもの．}
 (1)\ $\overline x=58$，$s=12$，$x=76$ を代入して\\
 \hspace*{1.5em}$50+10\times\dfrac{76-58}{12}=50+10\times\dfrac{18}{12}=50+15=65$\\[2pt]
 (2)\ 得点を $x$ とすると\quad $50+10\times\dfrac{x-58}{12}=40$\\
@@ -3748,7 +3750,7 @@ $\overline x=20$，$s_x^2=9$，$s_x=3$．\\[2pt]
 
 \ans{139}{散布図と相関}
 \begin{kai}
-\textbf{方針}\quad 点の並び方を見る．\point{右上がり → 正の相関，右下がり → 負の相関，全体に散らばる → 相関はほとんどない}．直線に近いほど相関が強い．\\[2pt]
+\housin{点の並び方を見る．\point{右上がり → 正の相関，右下がり → 負の相関，全体に散らばる → 相関はほとんどない}．直線に近いほど相関が強い．}
 ① 一方が大きいほど他方が小さい，右下がりの分布なので\quad \textbf{負の相関}\\
 ② 特定の傾向がなく全体に散らばっているので\quad \textbf{相関はほとんどない}\\
 ③ 一方が大きいほど他方も大きい，右上がりの直線的な分布なので\quad \textbf{正の相関}
@@ -3756,7 +3758,7 @@ $\overline x=20$，$s_x^2=9$，$s_x=3$．\\[2pt]
 
 \ans{140}{散布図（読みとり）}
 \begin{kai}
-\textbf{方針}\quad 「数学の得点 $>$ 英語の得点」は\point{直線（数学）$=$（英語）より下（右）側にある点}．条件を直線や領域に置きかえて点を数える．\\[2pt]
+\housin{「数学の得点 $>$ 英語の得点」は\point{直線（数学）$=$（英語）より下（右）側にある点}．条件を直線や領域に置きかえて点を数える．}
 散布図の10人の（数学，英語）は\\
 \hspace*{1.5em}(40,55)，(50,45)，(55,60)，(60,65)，(65,55)，(70,75)，(75,70)，(80,85)，(85,75)，(90,80)\\[2pt]
 (1)\ 数学が英語より高いのは，(50,45)，(65,55)，(75,70)，(85,75)，(90,80) の\quad 5人\\
@@ -3767,7 +3769,7 @@ $\overline x=20$，$s_x^2=9$，$s_x=3$．\\[2pt]
 
 \ans{141}{共分散・相関係数}
 \begin{kai}
-\textbf{方針}\quad 平均値 → 偏差 → \point{偏差の積の平均（共分散）と偏差の2乗の平均（分散）}の順に計算する．$r=\dfrac{s_{xy}}{s_xs_y}$．表にまとめると間違えにくい．\\[2pt]
+\housin{平均値 → 偏差 → \point{偏差の積の平均（共分散）と偏差の2乗の平均（分散）}の順に計算する．$r=\dfrac{s_{xy}}{s_xs_y}$．表にまとめると間違えにくい．}
 $\overline x=\dfrac{1+3+5+7+9}{5}=5$，\quad $\overline y=\dfrac{1+2+3+5+4}{5}=3$\\[2pt]
 \[\begin{array}{c|ccccc|c}
 x-\overline x & -4 & -2 & 0 & 2 & 4 & \\
@@ -3783,7 +3785,7 @@ y-\overline y & -2 & -1 & 0 & 2 & 1 & \\ \hline
 
 \ans{142}{仮説検定の考え方}
 \begin{kai}
-\textbf{方針}\quad 仮説が正しいとして，\point{実際に起きたこと（またはそれ以上に極端なこと）が起こる確率}を求める．それが基準（5\,\%）より小さければ，仮説は正しくなかったと判断する．\\[2pt]
+\housin{仮説が正しいとして，\point{実際に起きたこと（またはそれ以上に極端なこと）が起こる確率}を求める．それが基準（5\,\%）より小さければ，仮説は正しくなかったと判断する．}
 仮説「表と裏の出やすさは同じ」のもとでは，1回で表が出る確率は $\dfrac12$．\\
 10回中，表が9回以上出る（9回または10回）確率は，反復試行の確率より\\
 \hspace*{1.5em}${}_{10}\mathrm C_9\left(\dfrac12\right)^{10}+{}_{10}\mathrm C_{10}\left(\dfrac12\right)^{10}=\dfrac{10+1}{1024}=\dfrac{11}{1024}\fallingdotseq0.011$\\[2pt]
@@ -3796,7 +3798,7 @@ y-\overline y & -2 & -1 & 0 & 2 & 1 & \\ \hline
 \shouans{第9章}{整数の性質}
 \ans{143}{最大公約数・最小公倍数}
 \begin{kai}
-\textbf{方針}\quad 最大公約数を $g$ とすると，\point{$a=ga'$，$b=gb'$（$a'$ と $b'$ は互いに素）}と表せて，最小公倍数は $ga'b'$．\\[2pt]
+\housin{最大公約数を $g$ とすると，\point{$a=ga'$，$b=gb'$（$a'$ と $b'$ は互いに素）}と表せて，最小公倍数は $ga'b'$．}
 最大公約数が12だから，$a=12a'$，$b=12b'$（$a',\ b'$ は互いに素な自然数，$a'<b'$）とおける．\\
 最小公倍数は $12a'b'$ だから\quad $12a'b'=360$，\quad $a'b'=30$\\[2pt]
 積が30で $a'<b'$ となる組は\quad $(1,30)$，$(2,15)$，$(3,10)$，$(5,6)$\\
@@ -3807,7 +3809,7 @@ y-\overline y & -2 & -1 & 0 & 2 & 1 & \\ \hline
 
 \ans{144}{倍数の証明}
 \begin{kai}
-\textbf{方針}\quad \point{連続する整数の積の形をつくる}．連続する2整数の積は2の倍数，連続する3整数の積は6の倍数．\\[2pt]
+\housin{\point{連続する整数の積の形をつくる}．連続する2整数の積は2の倍数，連続する3整数の積は6の倍数．}
 $n^3+5n=(n^3-n)+6n=n(n^2-1)+6n=(n-1)n(n+1)+6n$\\[2pt]
 $(n-1)n(n+1)$ は連続する3つの整数の積．\\
 \hspace*{1.5em}連続する3整数の中には，2の倍数が少なくとも1つ，3の倍数がちょうど1つ含まれる．\\
@@ -3819,7 +3821,7 @@ $(n-1)n(n+1)$ は連続する3つの整数の積．\\
 
 \ans{145}{整数の余りによる分類}
 \begin{kai}
-\textbf{方針}\quad 整数を\point{割る数（ここでは4）の余りや偶奇で分類}して調べる．(2)は両辺を4で割った余りを比べる．\\[2pt]
+\housin{整数を\point{割る数（ここでは4）の余りや偶奇で分類}して調べる．(2)は両辺を4で割った余りを比べる．}
 (1)\ 整数 $n$ を偶数と奇数に分ける（$k$ は整数）．\\
 \hspace*{1.5em}$n=2k$ のとき\quad $n^2=4k^2$\quad で，4で割った余りは0．\\
 \hspace*{1.5em}$n=2k+1$ のとき\quad $n^2=4k^2+4k+1=4(k^2+k)+1$\quad で，4で割った余りは1．\\
@@ -3832,7 +3834,7 @@ $(n-1)n(n+1)$ は連続する3つの整数の積．\\
 
 \ans{146}{ユークリッドの互除法}
 \begin{kai}
-\textbf{方針}\quad \point{$a=bq+r$ のとき，$a$ と $b$ の最大公約数は $b$ と $r$ の最大公約数に等しい}．余りが0になるまで割り算をくりかえし，最後の割る数が最大公約数．\\[2pt]
+\housin{\point{$a=bq+r$ のとき，$a$ と $b$ の最大公約数は $b$ と $r$ の最大公約数に等しい}．余りが0になるまで割り算をくりかえし，最後の割る数が最大公約数．}
 $1547=1183\times1+364$\quad → $(1547,\ 1183)$ の最大公約数は $(1183,\ 364)$ の最大公約数\\
 $1183=364\times3+91$\quad → $(364,\ 91)$ の最大公約数に等しい\\
 $364=91\times4$\quad → 割り切れたので，最大公約数は91\\[2pt]
@@ -3842,7 +3844,7 @@ $364=91\times4$\quad → 割り切れたので，最大公約数は91\\[2pt]
 
 \ans{147}{不定方程式 $ax+by=c$ の解}
 \begin{kai}
-\textbf{方針}\quad (1)は\point{互除法の割り算を逆にたどって}，13と8の1次結合で1を表す．(2)は特殊解を使って\point{$13(\cdots)=8(\cdots)$ の形}にし，13と8が互いに素であることを使う．\\[2pt]
+\housin{(1)は\point{互除法の割り算を逆にたどって}，13と8の1次結合で1を表す．(2)は特殊解を使って\point{$13(\cdots)=8(\cdots)$ の形}にし，13と8が互いに素であることを使う．}
 (1)\ 13と8に互除法を行うと\\
 \hspace*{1.5em}$13=8\cdot1+5$，\quad $8=5\cdot1+3$，\quad $5=3\cdot1+2$，\quad $3=2\cdot1+1$\\
 \hspace*{1.5em}余りを $5=13-8$，$3=8-5$，$2=5-3$，$1=3-2$ と表して，下から代入していく．\\
@@ -3863,7 +3865,7 @@ $364=91\times4$\quad → 割り切れたので，最大公約数は91\\[2pt]
 
 \ans{148}{2進法}
 \begin{kai}
-\textbf{方針}\quad 10進法 → 2進法は\point{2で割った余りを下から読む}（または2の累乗の和に分解する）．2進法 → 10進法は\point{各位の数に $2^k$ を掛けて足す}．\\[2pt]
+\housin{10進法 → 2進法は\point{2で割った余りを下から読む}（または2の累乗の和に分解する）．2進法 → 10進法は\point{各位の数に $2^k$ を掛けて足す}．}
 (1)\ 2で割り続けると\\
 \hspace*{1.5em}$45\div2=22$ 余り1，\ $22\div2=11$ 余り0，\ $11\div2=5$ 余り1，\\
 \hspace*{1.5em}$5\div2=2$ 余り1，\ $2\div2=1$ 余り0，\ $1\div2=0$ 余り1\\
@@ -3875,7 +3877,7 @@ $364=91\times4$\quad → 割り切れたので，最大公約数は91\\[2pt]
 
 \ans{149}{2進法の計算}
 \begin{kai}
-\textbf{方針}\quad 10進法と同じように筆算する．2進法では\point{$1+1=10_{(2)}$ で繰り上がる}．10進法に直して検算する．\\[2pt]
+\housin{10進法と同じように筆算する．2進法では\point{$1+1=10_{(2)}$ で繰り上がる}．10進法に直して検算する．}
 (1)\ 一の位から：$1+1=10$ で0を書いて1繰り上げ，$1+1+1=11$ で1を書いて1繰り上げ，\\
 \hspace*{1.5em}$0+1+1=10$ で0を書いて1繰り上げ，$1+1=10$．\\
 \hspace*{1.5em}$1011_{(2)}+111_{(2)}=10010_{(2)}$\quad（10進法で $11+7=18$ と一致）\\[2pt]
@@ -3886,7 +3888,7 @@ $364=91\times4$\quad → 割り切れたので，最大公約数は91\\[2pt]
 
 \ans{150}{整数問題（Ⅰ）}
 \begin{kai}
-\textbf{方針}\quad \point{(1次式)(1次式)$=$(整数) の形にして，約数の組を調べる}．文字の範囲から因数の符号や大きさをしぼる．\\[2pt]
+\housin{\point{(1次式)(1次式)$=$(整数) の形にして，約数の組を調べる}．文字の範囲から因数の符号や大きさをしぼる．}
 $xy-2x-3y=0$ の両辺に6を加えて\quad $xy-2x-3y+6=6$，\quad $(x-3)(y-2)=6$\\[2pt]
 $x\geqq1$，$y\geqq1$ より\quad $x-3\geqq-2$，\quad $y-2\geqq-1$\\
 両方とも負になるのは $x-3\in\{-2,\ -1\}$，$y-2=-1$ のときで，積は2以下となり6にならない．\\
@@ -3897,7 +3899,7 @@ $x\geqq1$，$y\geqq1$ より\quad $x-3\geqq-2$，\quad $y-2\geqq-1$\\
 
 \ans{151}{整数問題（Ⅱ）}
 \begin{kai}
-\textbf{方針}\quad 対称な式は\point{大小関係 $x\leqq y\leqq z$ を利用して，最小の文字の範囲をしぼる}．$x$ を決めたら同様に $y$ をしぼる．\\[2pt]
+\housin{対称な式は\point{大小関係 $x\leqq y\leqq z$ を利用して，最小の文字の範囲をしぼる}．$x$ を決めたら同様に $y$ をしぼる．}
 $x\leqq y\leqq z$ より $\dfrac1x\geqq\dfrac1y\geqq\dfrac1z$ だから\quad $1=\dfrac1x+\dfrac1y+\dfrac1z\leqq\dfrac3x$，\quad よって $x\leqq3$\\
 また $x=1$ だと $\dfrac1y+\dfrac1z=0$ となり不適．よって $x=2,\ 3$．\\[2pt]
 (i)\ $x=2$ のとき\quad $\dfrac1y+\dfrac1z=\dfrac12$\\
@@ -3910,7 +3912,7 @@ $x\leqq y\leqq z$ より $\dfrac1x\geqq\dfrac1y\geqq\dfrac1z$ だから\quad $1=
 
 \ans{152}{整数問題（Ⅲ）}
 \begin{kai}
-\textbf{方針}\quad 左辺を因数分解して\point{積が24になる組}を調べる．2つの因数の\point{大小と偶奇}で候補をしぼる．\\[2pt]
+\housin{左辺を因数分解して\point{積が24になる組}を調べる．2つの因数の\point{大小と偶奇}で候補をしぼる．}
 $(x+y)(x-y)=24$\\
 $x,\ y$ は自然数で $x+y>0$ だから $x-y>0$．よって $x+y>x-y>0$．\\
 また，$(x+y)+(x-y)=2x$ は偶数なので，$x+y$ と $x-y$ の偶奇は一致する．\\[2pt]
@@ -3923,7 +3925,7 @@ $x+y=6$，$x-y=4$ のとき $x=5$，$y=1$\\
 
 \ans{153}{ガウス記号（Ⅰ）}
 \begin{kai}
-\textbf{方針}\quad \point{$[x]=n\iff n\leqq x<n+1$（$n$ は整数）} を使って不等式に直す．$[x]$ を1つの文字と見て方程式を解く．\\[2pt]
+\housin{\point{$[x]=n\iff n\leqq x<n+1$（$n$ は整数）} を使って不等式に直す．$[x]$ を1つの文字と見て方程式を解く．}
 (1)\ $[2x-1]=3$ だから\quad $3\leqq2x-1<4$\\
 \hspace*{1.5em}各辺に1を足して $4\leqq2x<5$，2で割って\quad $2\leqq x<\dfrac52$\\[2pt]
 (2)\ $[x]=t$ とおくと $t^2-t-2=0$，\quad $(t-2)(t+1)=0$ より $t=2,\ -1$．\\
@@ -3934,7 +3936,7 @@ $x+y=6$，$x-y=4$ のとき $x=5$，$y=1$\\
 
 \ans{154}{ガウス記号（Ⅱ）}
 \begin{kai}
-\textbf{方針}\quad 1〜50 に含まれる素因数2の個数は，\point{2の倍数の個数，4の倍数の個数，8の倍数の個数，…を順に加える}（4の倍数は2を2個以上含むので，2回目に数える）．\\[2pt]
+\housin{1〜50 に含まれる素因数2の個数は，\point{2の倍数の個数，4の倍数の個数，8の倍数の個数，…を順に加える}（4の倍数は2を2個以上含むので，2回目に数える）．}
 (1)\ 1〜50 のうち\\
 \hspace*{1.5em}2の倍数：$\left[\dfrac{50}{2}\right]=25$ 個，\quad 4の倍数：$\left[\dfrac{50}{4}\right]=12$ 個，\quad 8の倍数：$\left[\dfrac{50}{8}\right]=6$ 個，\\
 \hspace*{1.5em}16の倍数：$\left[\dfrac{50}{16}\right]=3$ 個，\quad 32の倍数：$\left[\dfrac{50}{32}\right]=1$ 個，\quad 64以上の2の累乗の倍数：0個\\

@@ -94,6 +94,16 @@ header.top button{background:rgba(255,255,255,.15);border:0;border-radius:8px;pa
   .body .mp{display:block;width:100%}
   .body .mc2{grid-template-columns:1fr}
 }
+.btnrow{display:flex;gap:10px;margin-top:14px}
+.btnrow button{flex:1;border-radius:12px;padding:16px 8px;font-size:16px;font-weight:700;border:2px solid}
+.hbtn{background:#fdf8f1;color:#8a4b00;border-color:#d9b98f}
+.hbtn.on{background:#8a4b00;color:#fff;border-color:#8a4b00}
+.abtn{background:#f7fafd;color:var(--acc);border-color:#9fb3c8}
+.abtn.on{background:var(--acc);color:#fff;border-color:var(--acc);opacity:1}
+.hinbox{margin-top:12px;border-left:3px solid #8a4b00;background:#fdf8f1;padding:6px 12px;border-radius:0 8px 8px 0}
+.hlabel{font-size:12px;font-weight:700;color:#8a4b00;letter-spacing:.1em;margin-bottom:2px}
+.body .stepbox{border:1px solid #7fa889;background:#f3f9f4;border-radius:8px;padding:6px 10px 6px 10px;margin:2px 0 10px}
+.body .stepbox .slab{display:inline-block;background:#2e6b3a;color:#fff;font-size:11px;font-weight:700;border-radius:4px;padding:0 8px;margin-bottom:2px}
 .reveal{display:block;width:100%;margin-top:14px;border:2px dashed #9fb3c8;background:#f7fafd;color:var(--acc);
   border-radius:12px;padding:22px 10px;font-size:15px;font-weight:700}
 .ansbox{margin-top:16px;border-left:3px solid var(--acc);padding:2px 0 2px 12px}
@@ -319,19 +329,27 @@ function study(){
     <div class="meta"><span>${esc(b.label)}　${esc(c.name)} ${esc(c.title)}</span>${badge}</div>
     <div class="qtitle body">類題 ${p.no}　${p.title}</div>
     <div class="body" id="q">${p.q}</div>
-    <button class="reveal" id="rv">タップして解答を見る</button>
+    <div class="btnrow">
+      ${p.h ? '<button class="hbtn" id="hb">方針</button>' : ''}
+      <button class="abtn" id="rv">解答</button>
+    </div>
+    <div id="hbox" class="hidden"><div class="hinbox"><div class="hlabel">方針</div><div class="body">${p.h}</div></div></div>
     <div id="ans"></div>
   </div>
   <div class="nav"><button id="prev" ${ses.i?'':'disabled style="visibility:hidden"'}>← 前の問題</button><button id="skip">とばす →</button></div>`;
   renderBody($('#card'));
   $('#rv').onclick = reveal;
+  if($('#hb')) $('#hb').onclick = () => {
+    const hb = $('#hbox'), open = hb.classList.toggle('hidden') === false;
+    $('#hb').classList.toggle('on', open);
+  };
   $('#prev').onclick = () => { ses.i = Math.max(0, ses.i-1); save(); study(); };
   $('#skip').onclick = () => { ses.i++; save(); study(); };
 }
 function reveal(){
   if(shown) return; shown = true;
   const ses = S.session, p = BYID[ses.q[ses.i]];
-  $('#rv').remove();
+  $('#rv').classList.add('on'); $('#rv').disabled = true;
   const a = $('#ans');
   a.innerHTML = `<div class="ansbox"><div class="anslabel">解答</div><div class="body">${p.a}</div></div>`;
   renderBody(a);

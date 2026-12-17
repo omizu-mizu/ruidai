@@ -186,8 +186,10 @@ class Conv:
                 i = end_e
                 out.append(self.env(env, body, s[s.rfind('\\begin', 0, start):end_e]))
             elif name == 'kousiki':
-                lb = opt() or '公式'
+                lb = opt() or '定理'
                 out.append(f'<div class="kousiki"><span class="klab">{esc(lb)}</span>{self.conv(arg())}</div>')
+            elif name == 'housin':
+                out.append(f'<div class="housin-src">{self.conv(arg())}</div>')
             elif name == 'point':
                 out.append(f'<span class="pt">▶ {self.conv(arg())}</span>')
             elif name in ('textbf',):
@@ -262,6 +264,8 @@ class Conv:
             return f'<div class="{cls}" style="--w:{pct:.0f}%">{self.conv(b)}</div>'
         if env == 'tabular':
             return self.tabular(body)
+        if env == 'steps':
+            return f'<div class="stepbox"><span class="slab">STEP</span><div>{self.conv(body.strip())}</div></div>'
         if env in ('kakunin', 'steps'):
             label = '確認' if env == 'kakunin' else 'STEP'
             return f'<details class="{env}"><summary>{label}</summary><div class="dbody">{self.conv(body.strip())}</div></details>'

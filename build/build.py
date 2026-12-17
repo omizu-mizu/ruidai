@@ -34,17 +34,11 @@ for b in books:
                            lambda m: f'{m.group(1)}{m.group(2)}<div class="ind" style="padding-left:{m.group(3)}">{m.group(4)}</div>', s)
             s = s.replace('<span class="hsi"', '<span class="hs"')
             # 確認・STEP のボタンを1行にまとめ，本文はその下から始める
-            # 方針はタップで開く（問題を見て方針を自分で考えてから確かめる）
-            s = re.sub(r'<b>方針</b><span class="hs" style="width:1em"></span>(.*?)<br>(?:\s*)', r'<details class="housin"><summary>方針</summary><div class="dbody">\1</div></details>\n', s, count=1, flags=re.S)
-            # 方針・STEP・確認のボタンを1行にまとめ，本文はその下から始める
-            order = {'housin': 0, 'steps': 1, 'kakunin': 2}
-            def group(m):
-                ds = re.findall(r'<details class="(\w+)">.*?</details>', m.group(0), flags=re.S)
-                items = re.findall(r'(<details class="(\w+)">.*?</details>)', m.group(0), flags=re.S)
-                items.sort(key=lambda t: order.get(t[1], 9))
-                return '<div class="kst">' + ''.join(t[0] for t in items) + '</div>'
-            s = re.sub(r'(?:<details class="(?:housin|kakunin|steps)">.*?</details>\s*)+', group, s, flags=re.S)
             p[k] = s
+        # 方針を解答から取り出して，別のボタンで見せる
+        m = re.search(r'<div class="housin-src">(.*?)</div>\s*', p['a'], flags=re.S)
+        p['h'] = m.group(1) if m else ''
+        if m: p['a'] = p['a'][:m.start()] + p['a'][m.end():]
 
 figs = {}
 for f in sorted((B / 'figs').glob('*.svg')):
