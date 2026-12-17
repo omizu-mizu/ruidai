@@ -2773,8 +2773,13 @@ $f(x)=x^2+2ax+2a+8=(x+a)^2-a^2+2a+8$\\
 \ans{52}{三角形の重心，外心，内心，垂心}
 \begin{kai}
 \housin{三角形の五心のうち4つの定義を整理する．\point{何の交点か}と，\point{どの円の中心か}をセットで覚える．}
+\begin{steps}
+\textbf{1}\ それぞれ何の交点かを確認する\\
+\textbf{2}\ その点がどの円の中心になるかを考える
+\end{steps}
 (1)\ 3辺の垂直二等分線の交点は\quad \textbf{外心}\\
 \hspace*{1.5em}垂直二等分線上の点は両端から等距離なので，交点は3頂点から等距離 → 外接円の中心．\\[2pt]
+\kousiki[性質]{垂直二等分線上の点は線分の両端から等距離，角の二等分線上の点は角の2辺から等距離}
 (2)\ 3つの内角の二等分線の交点は\quad \textbf{内心}\\
 \hspace*{1.5em}角の二等分線上の点は2辺から等距離なので，交点は3辺から等距離 → 内接円の中心．\\[2pt]
 (3)\ 3本の中線の交点は\quad \textbf{重心}\quad （各中線を頂点の側から $2:1$ に内分する）\\[2pt]
@@ -2786,12 +2791,18 @@ $f(x)=x^2+2ax+2a+8=(x+a)^2-a^2+2a+8$\\
 \ans{53}{角の2等分線の性質}
 \begin{kai}
 \housin{\point{角の二等分線は，対辺をはさむ2辺の比に内分する}：$\angle\mathrm A$ の二等分線と BC の交点 D について $\mathrm{BD}:\mathrm{DC}=\mathrm{AB}:\mathrm{AC}$．どの三角形のどの角の二等分線かをはっきりさせて使う．}
+\begin{steps}
+\textbf{1}\ どの三角形のどの角の二等分線かを決める\\
+\textbf{2}\ 角の二等分線の性質で辺の比を求める\\
+\textbf{3}\ 比から長さを出し，別の三角形でもう一度使う
+\end{steps}
 \begin{center}
 \begin{tikzpicture}[scale=0.6]
 \draw[thick] (4.500,3.969)--(0.000,0.000)--(5.000,0.000)--cycle; \draw (4.500,3.969)--(3.000,0.000); \draw (0.000,0.000)--(4.773,1.804);\fill (3.000,0.000) circle (1.5pt);\fill (4.773,1.804) circle (1.5pt);\fill (3.500,1.323) circle (1.5pt);\node[above] at (4.500,3.969){\scriptsize A};\node[below left] at (0.000,0.000){\scriptsize B};\node[below right] at (5.000,0.000){\scriptsize C};\node[below] at (3.000,0.000){\scriptsize D};\node[right] at (4.773,1.804){\scriptsize E};\node[above left] at (3.500,1.323){\scriptsize I};\node[above left] at (2.250,1.984){\scriptsize 6};\node[right] at (4.625,2.976){\scriptsize 4};\node[below] at (1.500,0.000){\scriptsize 3};\node[below] at (4.000,0.000){\scriptsize 2};
 \end{tikzpicture}
 \end{center}
 (1)\ AD は $\angle\mathrm{BAC}$ の二等分線だから\quad $\mathrm{BD}:\mathrm{DC}=\mathrm{AB}:\mathrm{AC}=6:4=3:2$\\[2pt]
+\kousiki[定理]{$\angle\mathrm A$ の二等分線と BC の交点を D とすると\quad $\mathrm{BD}:\mathrm{DC}=\mathrm{AB}:\mathrm{AC}$}
 (2)\ (1)より\quad $\mathrm{BD}=\mathrm{BC}\times\dfrac{3}{3+2}=5\times\dfrac35=3$\\
 \hspace*{1.5em}$\triangle\mathrm{ABD}$ に注目すると，BI は $\angle\mathrm{ABD}$ の二等分線で，対辺 AD と I で交わる．よって\\
 \hspace*{1.5em}$\mathrm{AI}:\mathrm{ID}=\mathrm{BA}:\mathrm{BD}=6:3=2:1$\\[2pt]
@@ -2804,9 +2815,15 @@ $f(x)=x^2+2ax+2a+8=(x+a)^2-a^2+2a+8$\\
 \ans{54}{チェバの定理}
 \begin{kai}
 \housin{三角形の3頂点から引いた3直線が1点で交わるときは\point{チェバの定理}．頂点 → 分点 → 頂点 → … と三角形を1周するように比を並べる．}
+\begin{steps}
+\textbf{1}\ 3直線が1点で交わることを確認する\\
+\textbf{2}\ 頂点 → 分点 → 頂点 … と1周するように比を並べる\\
+\textbf{3}\ チェバの定理の式に代入する
+\end{steps}
 条件より $\mathrm{BD}:\mathrm{DC}=2:3$，\quad $\mathrm{CE}:\mathrm{EA}=4:3$．\\
 3直線 AD，BE，CF は1点 P で交わるから，\\
 チェバの定理より\quad $\dfrac{\mathrm{AF}}{\mathrm{FB}}\cdot\dfrac{\mathrm{BD}}{\mathrm{DC}}\cdot\dfrac{\mathrm{CE}}{\mathrm{EA}}=1$，\quad
+\kousiki[定理]{チェバの定理\quad $\dfrac{\mathrm{AF}}{\mathrm{FB}}\cdot\dfrac{\mathrm{BD}}{\mathrm{DC}}\cdot\dfrac{\mathrm{CE}}{\mathrm{EA}}=1$}
 $\dfrac{\mathrm{AF}}{\mathrm{FB}}\cdot\dfrac23\cdot\dfrac43=1$，\quad $\dfrac{\mathrm{AF}}{\mathrm{FB}}\cdot\dfrac89=1$，\quad $\dfrac{\mathrm{AF}}{\mathrm{FB}}=\dfrac98$\\
 よって\quad $\mathrm{AF}:\mathrm{FB}=9:8$
 \end{kai}
@@ -2814,13 +2831,20 @@ $\dfrac{\mathrm{AF}}{\mathrm{FB}}\cdot\dfrac23\cdot\dfrac43=1$，\quad $\dfrac{\
 \ans{55}{メネラウスの定理}
 \begin{kai}
 \housin{三角形と，その辺（の延長）を横切る1本の直線があるときは\point{メネラウスの定理}．どの三角形とどの直線に使うかを決め，頂点 → 分点 → 頂点 → … と1周する．}
+\begin{steps}
+\textbf{1}\ 求める比を含む三角形と，それを横切る直線を選ぶ\\
+\textbf{2}\ 頂点 → 分点 → 頂点 … と1周してメネラウスの定理\\
+\textbf{3}\ 面積比は「高さ共通なら底辺の比」で順につなぐ
+\end{steps}
 (1)\ AP:PD を求めたいので，AD を辺にもつ $\triangle\mathrm{ABD}$ と，それを横切る直線 EC を考える．\\
+\kousiki[定理]{メネラウスの定理\quad $\triangle\mathrm{ABD}$ と直線 EC について $\dfrac{\mathrm{AE}}{\mathrm{EB}}\cdot\dfrac{\mathrm{BC}}{\mathrm{CD}}\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$}
 \hspace*{1.5em}$\mathrm{BD}:\mathrm{DC}=2:1$ より $\mathrm{BC}:\mathrm{CD}=3:1$．メネラウスの定理より\\
 \hspace*{1.5em}
 $\dfrac{\mathrm{AE}}{\mathrm{EB}}\cdot\dfrac{\mathrm{BC}}{\mathrm{CD}}\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$，\quad
 $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 \hspace*{1.5em}$\dfrac{\mathrm{DP}}{\mathrm{PA}}=\dfrac23$．\quad よって\quad $\mathrm{AP}:\mathrm{PD}=3:2$\\[2pt]
 (2)\ \point{高さが共通な三角形の面積比は底辺の比}\\
+\kousiki[性質]{高さが共通な三角形の面積比は，底辺の比に等しい}
 \hspace*{1.5em}$\triangle\mathrm{ADC}$ と $\triangle\mathrm{ABC}$ は頂点 A を共有し，底辺の比は $\mathrm{DC}:\mathrm{BC}=1:3$ だから\quad $\triangle\mathrm{ADC}=\dfrac13\triangle\mathrm{ABC}$\\
 \hspace*{1.5em}$\triangle\mathrm{PDC}$ と $\triangle\mathrm{ADC}$ は頂点 C を共有し，底辺の比は $\mathrm{PD}:\mathrm{AD}=2:5$ だから\\
 \hspace*{1.5em}\quad $\triangle\mathrm{PDC}=\dfrac25\triangle\mathrm{ADC}=\dfrac25\cdot\dfrac13\triangle\mathrm{ABC}=\dfrac{2}{15}\triangle\mathrm{ABC}$\\
@@ -2830,6 +2854,11 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 \ans{56}{円周角}
 \begin{kai}
 \housin{\point{同じ弧に対する円周角は等しい}，\point{中心角は円周角の2倍}．どの弧に対する角かを確かめてから使う．}
+\begin{steps}
+\textbf{1}\ 角がどの弧に対する円周角かを確かめる\\
+\textbf{2}\ 同じ弧の円周角は等しい，中心角は円周角の2倍\\
+\textbf{3}\ 相似は2組の角で示す
+\end{steps}
 \begin{center}
 \begin{tikzpicture}[scale=1.1]
 \draw (0,0) circle (1.6);
@@ -2853,6 +2882,7 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 \end{tikzpicture}
 \end{center}
 \hspace*{1.5em}同じ印の角は，同じ弧に対する円周角．$40^\circ$ は弧 AD，$25^\circ$ は弧 BC に対する角．\\[2pt]
+\kousiki[定理]{円周角の定理：同じ弧に対する円周角は等しく，中心角の半分}
 (1)\ $\angle\mathrm{ACD}$ と $\angle\mathrm{ABD}$ はともに弧 AD に対する円周角だから\quad $\angle\mathrm{ACD}=\angle\mathrm{ABD}=40^\circ$\\
 \hspace*{1.5em}$\angle\mathrm{BAC}$ と $\angle\mathrm{BDC}$ はともに弧 BC に対する円周角だから\quad $\angle\mathrm{BAC}=\angle\mathrm{BDC}=25^\circ$\\[2pt]
 (2)\ $\angle\mathrm{AOD}$ は弧 AD に対する中心角で，同じ弧に対する円周角は $\angle\mathrm{ABD}=40^\circ$．\\
@@ -2869,12 +2899,18 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 \ans{57}{接弦定理}
 \begin{kai}
 \housin{\point{接弦定理：接線と弦のつくる角は，その角の内部にある弧に対する円周角に等しい}．}
+\begin{steps}
+\textbf{1}\ 接線と弦のつくる角を見つける\\
+\textbf{2}\ 接弦定理でその内部の弧に対する円周角におきかえる\\
+\textbf{3}\ 内角の和で残りの角を求める
+\end{steps}
 \begin{center}
 \begin{tikzpicture}[scale=0.9]
 \draw (0,0) circle (1.5); \draw (-2,-1.5)--(2.6,-1.5); \draw[thick] (-0.000,-1.500)--(1.410,0.513)--(-0.964,1.149)--cycle;\node[below] at (-0.000,-1.500){\scriptsize A};\node[right] at (1.410,0.513){\scriptsize B};\node[above left] at (-0.964,1.149){\scriptsize C};\node[below] at (2.400,-1.500){\scriptsize T};\draw[blue!70!black] (0.55,-1.5) arc (0:55:0.55); \node[blue!70!black] at (0.95,-1.25){\tiny $55^\circ$};\node[blue!70!black] at (-0.597,0.788){\tiny $55^\circ$};\node at (1.031,0.375){\tiny $70^\circ$};
 \end{tikzpicture}
 \end{center}
 \hspace*{1.5em}接線と弦 AB のなす角（青）と，弧 AB に対する円周角 $\angle\mathrm{ACB}$（青）が等しい．\\
+\kousiki[定理]{接弦定理：接線と弦のつくる角は，その角の内部にある弧に対する円周角に等しい}
 (1)\ $\angle\mathrm{TAB}$ は接線 AT と弦 AB のつくる角．その内部にある弧 AB（C を含まない方）に対する円周角は $\angle\mathrm{ACB}$．\\
 \hspace*{1.5em}接弦定理より\quad $\angle\mathrm{ACB}=\angle\mathrm{TAB}=55^\circ$\\[2pt]
 (2)\ $\triangle\mathrm{ABC}$ の内角の和は $180^\circ$ だから\\
@@ -2886,22 +2922,35 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 \ans{58}{方べきの定理}
 \begin{kai}
 \housin{円に内接する四角形では\point{1つの内角は，その対角の外角に等しい}．相似から比をつくると方べきの定理 $\mathrm{OA}\cdot\mathrm{OB}=\mathrm{OC}\cdot\mathrm{OD}$ が得られる．}
+\begin{steps}
+\textbf{1}\ 円に内接する四角形の性質で等しい角を見つける\\
+\textbf{2}\ 2角相等で相似を示す\\
+\textbf{3}\ 相似比から方べきの定理を導き，長さを求める
+\end{steps}
 (1)\ $\triangle\mathrm{OAC}$ と $\triangle\mathrm{ODB}$ において，$\angle\mathrm{AOC}=\angle\mathrm{DOB}$（共通）．\\
 \hspace*{1.5em}四角形 ABDC は円に内接しているので $\angle\mathrm{OAC}=180^\circ-\angle\mathrm{CAB}=\angle\mathrm{CDB}=\angle\mathrm{ODB}$．\\
+\kousiki[性質]{円に内接する四角形では，1つの内角はその対角の外角に等しい}
 \hspace*{1.5em}2角がそれぞれ等しいので\quad $\triangle\mathrm{OAC}\backsim\triangle\mathrm{ODB}$\\[2pt]
 (2)\ (1)の相似で対応する辺の比は等しいから $\mathrm{OA}:\mathrm{OD}=\mathrm{OC}:\mathrm{OB}$．\\
 \hspace*{1.5em}よって\quad $\mathrm{OA}\cdot\mathrm{OB}=\mathrm{OC}\cdot\mathrm{OD}$\quad （方べきの定理）\\
+\kousiki[定理]{方べきの定理\quad $\mathrm{OA}\cdot\mathrm{OB}=\mathrm{OC}\cdot\mathrm{OD}$}
 \hspace*{1.5em}$\mathrm{CD}=x$ とおくと $\mathrm{OD}=4+x$．$3\cdot8=4(4+x)$，\quad $24=16+4x$ より $x=2$．\quad $\mathrm{CD}=2$
 \end{kai}
 
 \ans{59}{2円の位置関係}
 \begin{kai}
 \housin{共通接線の長さは，\point{中心どうしを結び，直角三角形をつくって三平方の定理}．接点と中心を結ぶ半径は接線に垂直．}
+\begin{steps}
+\textbf{1}\ 中心と接点を結ぶ（接線に垂直）\\
+\textbf{2}\ 中心どうしを結び，平行線を引いて直角三角形をつくる\\
+\textbf{3}\ 三平方の定理で共通接線の長さを求める
+\end{steps}
 \point{接するときは中心と接点を結ぶ．円どうしなら中心どうしを結ぶ}\\
 (1)\ $\mathrm{AT}_1\perp\mathrm T_1\mathrm T_2$，$\mathrm{BT}_2\perp\mathrm T_1\mathrm T_2$ だから $\mathrm{AT}_1/\!/\mathrm{BT}_2$．\\
 \hspace*{1.5em}A を通り直線 $\mathrm T_1\mathrm T_2$ に平行な直線と線分 $\mathrm{BT}_2$ の交点を H とすると，四角形 $\mathrm{AT}_1\mathrm T_2\mathrm H$ は長方形．\\
 \hspace*{1.5em}よって $\mathrm{AH}=\mathrm T_1\mathrm T_2$，\quad $\mathrm{HT}_2=\mathrm{AT}_1=4$ より $\mathrm{BH}=9-4=5$．\\
 \hspace*{1.5em}外接しているので，中心間の距離は半径の和で $\mathrm{AB}=4+9=13$．\\
+\kousiki[性質]{2円が外接 ⇔ 中心間の距離 $=$ 半径の和}
 \hspace*{1.5em}直角三角形 ABH に三平方の定理を用いて\quad $\mathrm T_1\mathrm T_2=\mathrm{AH}=\sqrt{13^2-5^2}=\sqrt{144}=12$\\[2pt]
 (2)\ 同様に $\mathrm{BH}=b-a$，$\mathrm{AB}=a+b$ だから\\
 \hspace*{1.5em}$\mathrm T_1\mathrm T_2{}^2=\mathrm{AB}^2-\mathrm{BH}^2=(a+b)^2-(b-a)^2=4ab$．\quad $\mathrm T_1\mathrm T_2=2\sqrt{ab}$
@@ -2910,6 +2959,11 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 \ans{60}{平面幾何（Ⅰ）}
 \begin{kai}
 \housin{(1)は $\triangle\mathrm{ABC}$ と直線 DEF に\point{メネラウスの定理}．(2)は\point{4点が同一円周上 → 方べきの定理}．}
+\begin{steps}
+\textbf{1}\ (1)は三角形と横切る直線を決めてメネラウスの定理\\
+\textbf{2}\ (2)は4点が同一円周上 → 方べきの定理\\
+\textbf{3}\ 比から長さを求める
+\end{steps}
 \begin{center}
 \begin{tikzpicture}[scale=0.7]
 \draw[thick] (1.500,3.000)--(0.000,0.000)--(4.000,0.000)--cycle; \draw (-2.000,0.000)--(2.333,2.000); \draw (-2.000,0.000)--(0.000,0.000);\fill (0.600,1.200) circle (1.5pt);\fill (2.333,2.000) circle (1.5pt);\fill (-2.000,0.000) circle (1.5pt);\node[above] at (1.500,3.000){\scriptsize A};\node[below] at (0.000,0.000){\scriptsize B};\node[below right] at (4.000,0.000){\scriptsize C};\node[above left] at (0.600,1.200){\scriptsize D};\node[above right] at (2.333,2.000){\scriptsize E};\node[below] at (-2.000,0.000){\scriptsize F};\node[left] at (1.050,2.100){\scriptsize 3};\node[left] at (0.300,0.600){\scriptsize 2};\node[right] at (1.917,2.500){\scriptsize 1};\node[right] at (3.167,1.000){\scriptsize 2};
@@ -2922,12 +2976,18 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 (2)\ $\mathrm{AD}=10\times\dfrac35=6$，\quad $\mathrm{AE}=\dfrac13\mathrm{AC}$．\\
 \hspace*{1.5em}4点 B，C，E，D が同一円周上にあり，点 A を通る2直線 AB，AC がこの円とそれぞれ D，B および E，C で交わる．\\
 \hspace*{1.5em}方べきの定理より\quad $\mathrm{AD}\cdot\mathrm{AB}=\mathrm{AE}\cdot\mathrm{AC}$\\
+\kousiki[定理]{方べきの定理\quad $\mathrm{AD}\cdot\mathrm{AB}=\mathrm{AE}\cdot\mathrm{AC}$}
 \hspace*{1.5em}$6\cdot10=\dfrac13\mathrm{AC}\cdot\mathrm{AC}$，\quad $\mathrm{AC}^2=180$．$\mathrm{AC}>0$ より\quad $\mathrm{AC}=6\sqrt5$
 \end{kai}
 
 \ans{61}{平面幾何（Ⅱ）}
 \begin{kai}
 \housin{直角三角形の斜辺への垂線は\point{面積を2通りに表す}か\point{相似}で求める．直角三角形の外心は斜辺の中点．}
+\begin{steps}
+\textbf{1}\ 三平方の定理で斜辺を求める\\
+\textbf{2}\ 斜辺への垂線は面積を2通りに表す（または相似）\\
+\textbf{3}\ 直角三角形の外心は斜辺の中点
+\end{steps}
 \begin{center}
 \begin{tikzpicture}[scale=0.32]
 \fill[blue!10] (3.600,4.800)--(3.600,0.000)--(5.000,0.000)--cycle;\draw[thick] (3.600,4.800)--(0.000,0.000)--(10.000,0.000)--cycle; \draw (3.600,4.800)--(3.600,0.000); \draw (3.600,4.800)--(5.000,0.000); \draw[gray] (5,0) circle (5);\draw (3.6,0.35)--(3.95,0.35)--(3.95,0);\fill (3.600,0.000) circle (1.5pt);\fill (5.000,0.000) circle (1.5pt);\node[above] at (3.600,4.800){\scriptsize A};\node[below left] at (0.000,0.000){\scriptsize B};\node[below right] at (10.000,0.000){\scriptsize C};\node[below] at (3.600,0.000){\scriptsize H};\node[below] at (5.000,0.000){\scriptsize M};\node[above left] at (1.800,2.400){\scriptsize 6};\node[above right] at (6.800,2.400){\scriptsize 8};
@@ -2939,6 +2999,7 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 \hspace*{1.5em}$\mathrm{BH}:\mathrm{BA}=\mathrm{BA}:\mathrm{BC}$ より\quad $\mathrm{BH}=\dfrac{\mathrm{AB}^2}{\mathrm{BC}}=\dfrac{36}{10}=\dfrac{18}{5}$\\
 \hspace*{1.5em}（三平方の定理で $\mathrm{BH}=\sqrt{6^2-\left(\dfrac{24}5\right)^2}=\sqrt{\dfrac{324}{25}}=\dfrac{18}5$ としてもよい．）\\[2pt]
 (2)\ $\angle\mathrm{BAC}=90^\circ$ だから，円周角の定理の逆より，A は BC を直径とする円周上にある．\\
+\kousiki[性質]{$\angle\mathrm A=90^\circ$ ⇔ A は BC を直径とする円周上にある}
 \hspace*{1.5em}この円は3頂点 A，B，C を通り，その中心は BC の中点 M．よって M は $\triangle\mathrm{ABC}$ の外心．\\
 \hspace*{1.5em}AM は外接円の半径だから\quad $\mathrm{AM}=\mathrm{BM}=\dfrac12\mathrm{BC}=5$\\[2pt]
 (3)\ $\mathrm{BH}=\dfrac{18}5<5=\mathrm{BM}$ だから，H は B と M の間にある．\\
@@ -2949,6 +3010,11 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 \ans{62}{四角形への応用（トレミーの定理）}
 \begin{kai}
 \housin{\point{直径に対する円周角は $90^\circ$}．トレミーの定理は円に内接する四角形の「対辺の積の和 $=$ 対角線の積」．}
+\begin{steps}
+\textbf{1}\ 直径に対する円周角が $90^\circ$ であることを使う\\
+\textbf{2}\ 三平方の定理で辺を求める\\
+\textbf{3}\ トレミーの定理に代入し，別の方法でも確かめる
+\end{steps}
 \begin{center}
 \begin{tikzpicture}[scale=0.55]
 \draw (0,0) circle (2.5); \draw[thick] (-2.500,0.000)--(-0.700,2.400)--(2.500,0.000)--(-0.700,-2.400)--cycle; \draw (-2.500,0.000)--(2.500,0.000); \draw (-0.700,2.400)--(-0.700,-2.400);\fill (-0.700,0.000) circle (1.5pt);\node[left] at (-2.500,0.000){\scriptsize A};\node[above] at (-0.700,2.400){\scriptsize B};\node[right] at (2.500,0.000){\scriptsize C};\node[below] at (-0.700,-2.400){\scriptsize D};\node[below right] at (-0.700,0.000){\scriptsize K};\node[above left] at (-1.600,1.200){\scriptsize 3};\node[above right] at (0.900,1.200){\scriptsize 4};\node[below left] at (-1.600,-1.200){\scriptsize 3};\node[below right] at (0.900,-1.200){\scriptsize 4};\node[above] at (1.200,0.000){\scriptsize 5};
@@ -2958,6 +3024,7 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 \hspace*{1.5em}直角三角形 ABC，ADC に三平方の定理を用いて\\
 \hspace*{1.5em}$\mathrm{BC}=\sqrt{\mathrm{AC}^2-\mathrm{AB}^2}=\sqrt{25-9}=4$，\quad 同様に\quad $\mathrm{CD}=4$\\[2pt]
 (2)\ トレミーの定理より\quad $\mathrm{AB}\cdot\mathrm{CD}+\mathrm{BC}\cdot\mathrm{DA}=\mathrm{AC}\cdot\mathrm{BD}$\\
+\kousiki[定理]{トレミーの定理：円に内接する四角形 ABCD で\quad $\mathrm{AB}\cdot\mathrm{CD}+\mathrm{BC}\cdot\mathrm{DA}=\mathrm{AC}\cdot\mathrm{BD}$}
 \hspace*{1.5em}$3\cdot4+4\cdot3=5\cdot\mathrm{BD}$，\quad $24=5\,\mathrm{BD}$ より\quad $\mathrm{BD}=\dfrac{24}{5}$\\[2pt]
 (3)\ $\mathrm{AB}=\mathrm{AD}$ より A は BD の垂直二等分線上，$\mathrm{CB}=\mathrm{CD}$ より C も BD の垂直二等分線上にある．\\
 \hspace*{1.5em}よって AC は BD の垂直二等分線．AC と BD の交点を K とすると，$\mathrm{BK}\perp\mathrm{AC}$，$\mathrm{BD}=2\mathrm{BK}$．\\
@@ -2968,6 +3035,11 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 \ans{63}{内接球・外接球}
 \begin{kai}
 \housin{立体は\point{球の中心と接点を含む平面で切って，平面図形の問題にする}．円錐の軸を含む平面で切ると，断面は二等辺三角形とその内接円になる．}
+\begin{steps}
+\textbf{1}\ 球の中心と接点を含む断面（二等辺三角形と円）で考える\\
+\textbf{2}\ 相似で半径 $R$ の方程式をつくる\\
+\textbf{3}\ 接点を結ぶ円は断面で平行な線分として相似比で求める
+\end{steps}
 断面の二等辺三角形を ABC（A が頂点），底面の中心を D，球の中心を O，AB と球の接点を E とする．$\mathrm{AD}=12$，$\mathrm{BD}=5$ より\quad $\mathrm{AB}=\sqrt{5^2+12^2}=13$．\\
 (1)\ O は AD 上にあり，$\mathrm{OD}=\mathrm{OE}=R$，$\mathrm{AO}=12-R$．また $\mathrm{OE}\perp\mathrm{AB}$．\\
 \hspace*{1.5em}$\triangle\mathrm{ABD}$ と $\triangle\mathrm{AOE}$ は，$\angle\mathrm A$ 共通，$\angle\mathrm{ADB}=\angle\mathrm{AEO}=90^\circ$ で相似．\\
@@ -2982,6 +3054,11 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 \ans{64}{特殊な四面体（Ⅰ）}
 \begin{kai}
 \housin{\point{頂点から等距離にある点への垂線の足は外心}．底面の外接円の半径がわかれば，三平方の定理で高さが出る．}
+\begin{steps}
+\textbf{1}\ 垂線の足 H が外心であることを合同で示す\\
+\textbf{2}\ 外接円の半径を正弦定理で求める\\
+\textbf{3}\ 三平方の定理で高さ，体積を求める
+\end{steps}
 \begin{center}
 \begin{tikzpicture}[scale=0.55]
 \draw[thick] (3.953,4.299)--(0.000,0.000)--(6.000,0.000)--cycle; \draw[thick] (3.953,4.299)--(5.858,2.078)--(6.000,0.000);\draw[dashed] (0.000,0.000)--(5.858,2.078); \draw[dashed] (3.953,4.299)--(3.953,0.693); \draw[dashed] (0.000,0.000)--(3.953,0.693);\fill (3.953,0.693) circle (1.5pt);\node[above] at (3.953,4.299){\scriptsize O};\node[below left] at (0.000,0.000){\scriptsize A};\node[below right] at (6.000,0.000){\scriptsize B};\node[right] at (5.858,2.078){\scriptsize C};\node[below] at (3.953,0.693){\scriptsize H};\node[left] at (1.500,1.800){\scriptsize 5};\node[below] at (3.000,0.000){\scriptsize 6};
@@ -2993,6 +3070,7 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 \hspace*{1.5em}よって $\mathrm{HA}=\mathrm{HB}=\mathrm{HC}$ となり，H は3頂点から等距離．H は $\triangle\mathrm{ABC}$ の外心である．\\[2pt]
 (2)\ AH は正三角形 ABC の外接円の半径．正弦定理より\\
 \hspace*{1.5em}$2\mathrm{AH}=\dfrac{\mathrm{BC}}{\sin\mathrm A}=\dfrac{6}{\sin60^\circ}=\dfrac{6}{\frac{\sqrt3}2}=4\sqrt3$，\quad $\mathrm{AH}=2\sqrt3$\\
+\kousiki[定理]{正弦定理\quad $\dfrac{a}{\sin A}=2R$}
 \hspace*{1.5em}直角三角形 OAH に三平方の定理を用いて\quad $\mathrm{OH}=\sqrt{\mathrm{OA}^2-\mathrm{AH}^2}=\sqrt{25-12}=\sqrt{13}$\\[2pt]
 (3)\ 底面積は\quad $\triangle\mathrm{ABC}=\dfrac12\cdot6\cdot6\cdot\sin60^\circ=\dfrac{\sqrt3}4\cdot6^2=9\sqrt3$\\
 \hspace*{1.5em}$V=\dfrac13\times(\text{底面積})\times(\text{高さ})=\dfrac13\cdot9\sqrt3\cdot\sqrt{13}=3\sqrt{39}$
@@ -3001,6 +3079,11 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 \ans{65}{特殊な四面体（Ⅱ）}
 \begin{kai}
 \housin{(1)(2)は類題64と同じく，垂線の足が底面の外心になることを使う．(3)は\point{内接球の中心と4頂点を結んで4つの四面体に分け}，体積を2通りに表す．}
+\begin{steps}
+\textbf{1}\ 垂線の足が底面の外心であることから高さを求める\\
+\textbf{2}\ 体積を求める\\
+\textbf{3}\ 内接球の中心と4頂点を結んで体積を2通りに表す
+\end{steps}
 \begin{center}
 \begin{tikzpicture}[scale=0.55]
 \draw[thick] (3.953,5.592)--(0.000,0.000)--(6.000,0.000)--cycle; \draw[thick] (3.953,5.592)--(5.858,2.078)--(6.000,0.000);\draw[dashed] (0.000,0.000)--(5.858,2.078); \draw[dashed] (3.953,5.592)--(3.953,0.693); \draw[dashed] (0.000,0.000)--(3.953,0.693);\fill (3.953,0.693) circle (1.5pt);\node[above] at (3.953,5.592){\scriptsize A};\node[below left] at (0.000,0.000){\scriptsize B};\node[below right] at (6.000,0.000){\scriptsize C};\node[right] at (5.858,2.078){\scriptsize D};\node[below] at (3.953,0.693){\scriptsize G};\node[right] at (3.953,3.093){\scriptsize $h$};
@@ -3013,6 +3096,7 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 (3)\ \point{内接球の中心 I と4頂点を結んで4つの四面体に分ける}\\
 \hspace*{1.5em}I から各面までの距離はすべて $r$ で，4つの面の面積はすべて $9\sqrt3$．よって\\
 \hspace*{1.5em}$V=\dfrac13\cdot9\sqrt3\cdot r\times4=12\sqrt3\,r$\\
+\kousiki[性質]{内接球の半径を $r$，表面積を $S$ とすると\quad $V=\dfrac13Sr$}
 \hspace*{1.5em}$12\sqrt3\,r=18\sqrt2$ より\quad $r=\dfrac{18\sqrt2}{12\sqrt3}=\dfrac{3\sqrt2}{2\sqrt3}=\dfrac{3\sqrt6}{6}=\dfrac{\sqrt6}{2}$\\
 \hspace*{1.5em}（$r=\dfrac14h$ になっている．正四面体の内接球の半径は高さの $\dfrac14$．）
 \end{kai}
@@ -3022,7 +3106,13 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 \ans{66}{鋭角の三角比}
 \begin{kai}
 \housin{\point{角 $\theta$ を左下，直角を右下に置いた図で}，$\sin\theta=\dfrac{\text{高さ}}{\text{斜辺}}$，$\cos\theta=\dfrac{\text{底辺}}{\text{斜辺}}$，$\tan\theta=\dfrac{\text{高さ}}{\text{底辺}}$．足りない辺は三平方の定理で求める．}
+\begin{steps}
+\textbf{1}\ $\theta$ が左下，直角が右下になるように見る\\
+\textbf{2}\ 三平方の定理で足りない辺を求める\\
+\textbf{3}\ 定義どおりに比をとる
+\end{steps}
 (1)\ 底辺 15，高さ 8 だから，斜辺は\quad $\sqrt{15^2+8^2}=\sqrt{289}=17$\\
+\kousiki[定義]{$\sin\theta=\dfrac{\text{高さ}}{\text{斜辺}}$，\quad $\cos\theta=\dfrac{\text{底辺}}{\text{斜辺}}$，\quad $\tan\theta=\dfrac{\text{高さ}}{\text{底辺}}$}
 \hspace*{1.5em}$\sin\theta=\dfrac8{17}$，\quad $\cos\theta=\dfrac{15}{17}$，\quad $\tan\theta=\dfrac8{15}$\\[2pt]
 (2)\ 斜辺 25，高さ 7 だから，底辺は\quad $\sqrt{25^2-7^2}=\sqrt{576}=24$\\
 \hspace*{1.5em}$\sin\theta=\dfrac7{25}$，\quad $\cos\theta=\dfrac{24}{25}$，\quad $\tan\theta=\dfrac7{24}$\\
@@ -3032,6 +3122,10 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 \ans{67}{有名角の三角比}
 \begin{kai}
 \housin{$30^\circ,\ 45^\circ,\ 60^\circ$ の三角比は，\point{$1:1:\sqrt2$ と $1:\sqrt3:2$ の直角三角形}から求める．}
+\begin{steps}
+\textbf{1}\ 有名角の三角比を2種類の直角三角形から求める\\
+\textbf{2}\ 式に代入して計算する
+\end{steps}
 \begin{center}
 \begin{tikzpicture}[scale=0.7]
 \draw[thick] (0.000,0.000)--(2.000,0.000)--(2.000,2.000)--cycle;\node[below] at (1.000,0.000){\scriptsize 1};\node[right] at (2.000,1.000){\scriptsize 1};\node[above left] at (1.000,1.000){\scriptsize $\sqrt2$};\node at (0.5,0.18){\tiny $45^\circ$};
@@ -3051,6 +3145,11 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 \ans{68}{鈍角の三角比}
 \begin{kai}
 \housin{\point{半径 $r$ の半円上で，$x$ 軸の正の向きから角 $\theta$ の点を $\mathrm P(x,\ y)$ とすると，$\sin\theta=\dfrac yr$，$\cos\theta=\dfrac xr$，$\tan\theta=\dfrac yx$}．半径は，座標がきれいになるように選ぶ．}
+\begin{steps}
+\textbf{1}\ 半円上に角 $\theta$ の点 P をとる\\
+\textbf{2}\ 有名角の三角形を使って P の座標を求める\\
+\textbf{3}\ 定義に当てはめる
+\end{steps}
 \begin{center}
 \begin{tikzpicture}[scale=1,x=13mm,y=13mm]
 \draw[->] (-1.35,0)--(1.4,0) node[right]{\tiny $x$}; \draw[->] (0,-0.1)--(0,1.35) node[above]{\tiny $y$}; \draw[gray] (1,0) arc (0:180:1); \node[below left] at (0,0){\tiny O};\node[below] at (1,0){\tiny 1}; \node[below] at (-1,0){\tiny $-1$};\draw[] (0.000,0.000)--(-0.866,0.500);\fill (-0.866,0.500) circle (1.4pt);\node[above left] at (-0.866,0.500){\scriptsize $(-\frac{\sqrt3}2,\frac12)$};\draw[->,blue!60!black] (0.3,0) arc (0:150:0.3);\node[below] at (current bounding box.south){\scriptsize (1) $150^\circ$};
@@ -3064,6 +3163,7 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 \end{center}
 \hspace*{1.5em}（半径1の半円で描いた．半径を $r$ にすると座標は $r$ 倍になるが，三角比の値は同じ．）\\
 (1)\ $150^\circ$ は $x$ 軸の負の向きと $30^\circ$ をなす．$1:\sqrt3:2$ の三角形が使えるので半径2の半円をとると\\
+\kousiki[定義]{半径 $r$ の半円上の点 $\mathrm P(x,y)$ について\quad $\sin\theta=\dfrac yr$，\ $\cos\theta=\dfrac xr$，\ $\tan\theta=\dfrac yx$}
 \hspace*{1.5em}点は $\mathrm P(-\sqrt3,\ 1)$．\quad $\cos150^\circ=\dfrac{-\sqrt3}{2}=-\dfrac{\sqrt3}2$\\[2pt]
 (2)\ $135^\circ$ は $x$ 軸の負の向きと $45^\circ$ をなす．$1:1:\sqrt2$ の三角形が使えるので半径 $\sqrt2$ の半円をとると\\
 \hspace*{1.5em}点は $\mathrm P(-1,\ 1)$．\quad $\sin135^\circ=\dfrac1{\sqrt2}=\dfrac{\sqrt2}{2}$\\[2pt]
@@ -3075,12 +3175,17 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 \ans{69}{補角・余角の三角比}
 \begin{kai}
 \housin{\point{$\sin(180^\circ-\theta)=\sin\theta$，\ $\cos(180^\circ-\theta)=-\cos\theta$，\ $\tan(180^\circ-\theta)=-\tan\theta$} を使って鋭角の三角比に直す．（半円上で $\theta$ と $180^\circ-\theta$ の点は $y$ 軸に関して対称．）}
+\begin{steps}
+\textbf{1}\ $180^\circ-\theta$ の形にする\\
+\textbf{2}\ 補角の公式で鋭角の三角比に直す
+\end{steps}
 \begin{center}
 \begin{tikzpicture}[scale=1,x=13mm,y=13mm]
 \draw[->] (-1.35,0)--(1.4,0) node[right]{\tiny $x$}; \draw[->] (0,-0.1)--(0,1.35) node[above]{\tiny $y$}; \draw[gray] (1,0) arc (0:180:1); \node[below left] at (0,0){\tiny O};\node[below] at (1,0){\tiny 1}; \node[below] at (-1,0){\tiny $-1$};\draw[] (0.000,0.000)--(0.866,0.500);\fill (0.866,0.500) circle (1.4pt);\node[right] at (0.866,0.500){\scriptsize $\theta$};\draw[] (0.000,0.000)--(-0.866,0.500);\fill (-0.866,0.500) circle (1.4pt);\node[left] at (-0.866,0.500){\scriptsize $180^\circ-\theta$};\draw[dashed] (0.866,0.500)--(-0.866,0.500); \draw[dashed] (0.866,0.500)--(0.866,0); \draw[dashed] (-0.866,0.500)--(-0.866,0);\node[below] at (current bounding box.south){\scriptsize $y$ 座標は同じ，$x$ 座標は符号だけ逆};
 \end{tikzpicture}
 \end{center}
 (1)\ $\sin150^\circ=\sin(180^\circ-30^\circ)=\sin30^\circ=\dfrac12$\\[2pt]
+\kousiki[定理]{$\sin(180^\circ-\theta)=\sin\theta$，\quad $\cos(180^\circ-\theta)=-\cos\theta$，\quad $\tan(180^\circ-\theta)=-\tan\theta$}
 (2)\ $\cos120^\circ=\cos(180^\circ-60^\circ)=-\cos60^\circ=-\dfrac12$\\[2pt]
 (3)\ $\tan135^\circ=\tan(180^\circ-45^\circ)=-\tan45^\circ=-1$
 \end{kai}
@@ -3088,7 +3193,13 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 \ans{70}{三角比の相互関係}
 \begin{kai}
 \housin{相互関係 \point{$\sin^2\theta+\cos^2\theta=1$，\ $\tan\theta=\dfrac{\sin\theta}{\cos\theta}$，\ $1+\tan^2\theta=\dfrac1{\cos^2\theta}$} を使う．平方根をとるときは，\point{$\theta$ の範囲から符号を決める}（$0^\circ\leqq\theta\leqq180^\circ$ では $\sin\theta\geqq0$）．}
+\begin{steps}
+\textbf{1}\ 相互関係で残りの三角比の2乗を求める\\
+\textbf{2}\ $\theta$ の範囲から符号を決める\\
+\textbf{3}\ $\tan\theta=\dfrac{\sin\theta}{\cos\theta}$ で残りを求める
+\end{steps}
 (1)\ $\sin^2\theta=1-\cos^2\theta=1-\dfrac49=\dfrac59$．$0^\circ\leqq\theta\leqq180^\circ$ では $\sin\theta\geqq0$ だから\quad $\sin\theta=\dfrac{\sqrt5}3$\\[2pt]
+\kousiki[定理]{$\sin^2\theta+\cos^2\theta=1$，\quad $\tan\theta=\dfrac{\sin\theta}{\cos\theta}$，\quad $1+\tan^2\theta=\dfrac1{\cos^2\theta}$}
 \hspace*{1.5em}$\tan\theta=\dfrac{\sin\theta}{\cos\theta}=\dfrac{\sqrt5}3\div\left(-\dfrac23\right)=-\dfrac{\sqrt5}{2}$\\[2pt]
 (2)\ $\dfrac1{\cos^2\theta}=1+\tan^2\theta=1+4=5$ より $\cos^2\theta=\dfrac15$．\\
 \hspace*{1.5em}\point{$\tan\theta<0$ だから $\theta$ は鈍角で，$\cos\theta<0$}．よって\quad $\cos\theta=-\dfrac1{\sqrt5}=-\dfrac{\sqrt5}5$\\[2pt]
@@ -3107,6 +3218,11 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 \ans{71}{三角比の計算（Ⅰ）}
 \begin{kai}
 \housin{展開・通分して，\point{$\sin^2\theta+\cos^2\theta=1$ が使える形}をつくる．$\tan\theta$ は $\dfrac{\sin\theta}{\cos\theta}$ に直す．}
+\begin{steps}
+\textbf{1}\ 展開・通分する\\
+\textbf{2}\ $\tan\theta$ は $\dfrac{\sin\theta}{\cos\theta}$ に直す\\
+\textbf{3}\ $\sin^2\theta+\cos^2\theta=1$ でまとめる
+\end{steps}
 (1)\ $(\sin\theta+\cos\theta)^2=\sin^2\theta+2\sin\theta\cos\theta+\cos^2\theta$\\
 \hspace*{1.5em}$(\sin\theta-\cos\theta)^2=\sin^2\theta-2\sin\theta\cos\theta+\cos^2\theta$\\
 \hspace*{1.5em}たすと $2\sin\theta\cos\theta$ の項は消えて\quad 与式 $=2(\sin^2\theta+\cos^2\theta)=2$\\[2pt]
@@ -3119,10 +3235,16 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 \ans{72}{三角比の計算（Ⅱ）}
 \begin{kai}
 \housin{\point{$\sin\theta\pm\cos\theta$ が与えられたら2乗する}．$\sin^2\theta+\cos^2\theta=1$ から $\sin\theta\cos\theta$ が求まる．3乗の式は因数分解の公式で $\sin\theta-\cos\theta$ と $\sin\theta\cos\theta$ で表す．}
+\begin{steps}
+\textbf{1}\ 与えられた式を2乗して $\sin\theta\cos\theta$ を求める\\
+\textbf{2}\ 3乗の式は因数分解の公式で和・積の形に\\
+\textbf{3}\ 値を代入する
+\end{steps}
 (1)\ $\sin\theta-\cos\theta=\dfrac12$ の両辺を2乗して\\
 \hspace*{1.5em}$\sin^2\theta-2\sin\theta\cos\theta+\cos^2\theta=\dfrac14$，\quad $1-2\sin\theta\cos\theta=\dfrac14$\\
 \hspace*{1.5em}よって\quad $\sin\theta\cos\theta=\dfrac38$\\[2pt]
 (2)\ $a^3-b^3=(a-b)(a^2+ab+b^2)$ を使って\\
+\kousiki[定理]{$a^3-b^3=(a-b)(a^2+ab+b^2)$}
 \hspace*{1.5em}$\sin^3\theta-\cos^3\theta=(\sin\theta-\cos\theta)(\sin^2\theta+\sin\theta\cos\theta+\cos^2\theta)$\\
 \hspace*{1.5em}$=(\sin\theta-\cos\theta)(1+\sin\theta\cos\theta)=\dfrac12\left(1+\dfrac38\right)=\dfrac12\cdot\dfrac{11}8=\dfrac{11}{16}$
 \end{kai}
@@ -3130,6 +3252,11 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 \ans{73}{三角方程式（Ⅰ）}
 \begin{kai}
 \housin{$\sin\theta=k$ の形にして，\point{単位円（半径1の半円）で $y$ 座標が $k$ の点}を探す（$\cos$ なら $x$ 座標，$\tan$ なら直線 $x=1$ 上の点）．角が $2\theta$ のときは，$2\theta$ の範囲を先に求める．}
+\begin{steps}
+\textbf{1}\ $\sin\theta=k$ などの形にする\\
+\textbf{2}\ 単位円で該当する点を探す（$\sin$ は $y$ 座標，$\cos$ は $x$ 座標）\\
+\textbf{3}\ $2\theta$ のときは $2\theta$ の範囲で求めてから2で割る
+\end{steps}
 (1)\ (i)\ $\cos\theta=\dfrac12$．$x$ 座標が $\dfrac12$ の点は1つで\quad $\theta=60^\circ$\\[2pt]
 \hspace*{1.5em}(ii)\ $\sin\theta=\dfrac1{\sqrt2}$．$y$ 座標が $\dfrac1{\sqrt2}$ の点は2つあり\quad $\theta=45^\circ,\ 135^\circ$\\
 \hspace*{1.5em}\point{$\sin\theta=k\ (0<k<1)$ の解は $\theta$ と $180^\circ-\theta$ の2つ}\\[2pt]
@@ -3154,6 +3281,11 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 \ans{74}{三角不等式（Ⅰ）}
 \begin{kai}
 \housin{\point{まず等号の場合（方程式）を解いて境界の角を求め，単位円で不等号をみたす範囲を読む}．$2\theta$ のときは $2\theta$ の範囲で考えてから2で割る．}
+\begin{steps}
+\textbf{1}\ 等号の場合を解いて境界の角を求める\\
+\textbf{2}\ 単位円で不等号をみたす範囲を読む\\
+\textbf{3}\ $2\theta$ のときは $2\theta$ の範囲で考えてから2で割る
+\end{steps}
 (1)\ (i)\ $\cos\theta\geqq\dfrac12$．$\cos\theta=\dfrac12$ となるのは $\theta=60^\circ$．\\
 \hspace*{3em}$x$ 座標が $\dfrac12$ 以上の部分を読んで\quad $0^\circ\leqq\theta\leqq60^\circ$\\[2pt]
 \hspace*{1.5em}(ii)\ $\sin\theta<\dfrac{\sqrt3}2$．$\sin\theta=\dfrac{\sqrt3}2$ となるのは $\theta=60^\circ,\ 120^\circ$．\\
@@ -3181,7 +3313,13 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 \ans{75}{三角方程式（Ⅱ）}
 \begin{kai}
 \housin{$\cos^2x=1-\sin^2x$ で\point{$\sin x$ に統一}し，$\sin x=t$ の2次方程式にする．\point{$t$ の範囲}に注意．}
+\begin{steps}
+\textbf{1}\ $\cos^2x=1-\sin^2x$ で $\sin x$ に統一する\\
+\textbf{2}\ $\sin x=t$ とおき，$t$ の範囲に注意して解く\\
+\textbf{3}\ $\sin x$ の値から $x$ を求める
+\end{steps}
 (1)\ $\cos^2x=1-\sin^2x$ を代入して\quad $2(1-\sin^2x)-3\sin x=0$，\quad $2\sin^2x+3\sin x-2=0$\\
+\kousiki[定理]{$\sin^2x+\cos^2x=1$}
 \hspace*{1.5em}$\sin x=t$ とおくと，$0^\circ\leqq x\leqq180^\circ$ より $0\leqq t\leqq1$．\\
 \hspace*{1.5em}$2t^2+3t-2=0$，\quad $(2t-1)(t+2)=0$ より $t=\dfrac12,\ -2$．\\
 \hspace*{1.5em}$0\leqq t\leqq1$ より $t=\dfrac12$．\quad よって\quad $\sin x=\dfrac12$\\[2pt]
@@ -3196,6 +3334,11 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 \ans{76}{三角不等式（Ⅱ）}
 \begin{kai}
 \housin{$\sin^2x=1-\cos^2x$ で\point{$\cos x$ に統一}し，$\cos x=t$ の2次不等式にする．最後に単位円で $x$ の範囲を読む．}
+\begin{steps}
+\textbf{1}\ $\sin^2x=1-\cos^2x$ で $\cos x$ に統一する\\
+\textbf{2}\ $\cos x=t$ の2次不等式を解く\\
+\textbf{3}\ 単位円で $x$ の範囲を読む
+\end{steps}
 (1)\ $\sin^2x=1-\cos^2x$ を代入して\quad $2(1-\cos^2x)+\cos x>2$，\quad $-2\cos^2x+\cos x>0$\\
 \hspace*{1.5em}$\cos x=t$ とおくと，$0^\circ\leqq x\leqq180^\circ$ より $-1\leqq t\leqq1$．\\
 \hspace*{1.5em}$2t^2-t<0$，\quad $t(2t-1)<0$ より $0<t<\dfrac12$．これは $-1\leqq t\leqq1$ をみたす．\\
@@ -3212,6 +3355,11 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 \ans{77}{最大値・最小値}
 \begin{kai}
 \housin{$\sin x$ に統一して $t$ の2次関数にする．\point{$t$ の範囲で最大・最小を求め，それを与える $x$ に戻す}．}
+\begin{steps}
+\textbf{1}\ $\sin x=t$ とおいて $t$ の2次関数にする\\
+\textbf{2}\ $t$ の範囲を求める\\
+\textbf{3}\ 最大・最小を求め，$x$ にもどす
+\end{steps}
 (1)\ $\cos^2x=1-\sin^2x$ だから\quad $y=(1-\sin^2x)+\sin x=-t^2+t+1$\\[2pt]
 (2)\ $0^\circ\leqq x\leqq180^\circ$ では $0\leqq\sin x\leqq1$ だから\quad $0\leqq t\leqq1$\\[2pt]
 (3)\ $y=-(t^2-t)+1=-\left(t-\dfrac12\right)^2+\dfrac14+1=-\left(t-\dfrac12\right)^2+\dfrac54$\\
@@ -3241,12 +3389,18 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 \ans{78}{正弦定理}
 \begin{kai}
 \housin{\point{1辺とその対角がわかっていれば正弦定理} $\dfrac a{\sin A}=\dfrac b{\sin B}=\dfrac c{\sin C}=2R$．まず残りの角を求める．}
+\begin{steps}
+\textbf{1}\ 内角の和で残りの角を求める\\
+\textbf{2}\ 辺と対角の組から正弦定理\\
+\textbf{3}\ 外接円の半径も正弦定理で求める
+\end{steps}
 \begin{center}
 \begin{tikzpicture}[scale=0.6]
 \draw[thick] (2.598,2.598)--(0.000,0.000)--(4.098,0.000)--cycle;\node[above] at (2.598,2.598){\scriptsize A};\node[below left] at (0.000,0.000){\scriptsize B};\node[below right] at (4.098,0.000){\scriptsize C};\node[right] at (3.348,1.299){\scriptsize 3};\node at (0.6,0.22){\tiny $45^\circ$}; \node at (3.75,0.3){\tiny $60^\circ$}; \node at (2.6,2.05){\tiny $75^\circ$};\node[above left] at (1.299,1.299){\scriptsize ?};
 \end{tikzpicture}
 \end{center}
 (1)\ 内角の和より\quad $\angle\mathrm B=180^\circ-(75^\circ+60^\circ)=45^\circ$\\
+\kousiki[定理]{正弦定理\quad $\dfrac{a}{\sin A}=\dfrac{b}{\sin B}=\dfrac{c}{\sin C}=2R$}
 \hspace*{1.5em}CA は $\angle\mathrm B$ の対辺，AB は $\angle\mathrm C$ の対辺．正弦定理より\quad $\dfrac{\mathrm{AB}}{\sin60^\circ}=\dfrac{3}{\sin45^\circ}$\\[2pt]
 \hspace*{1.5em}$\mathrm{AB}=\dfrac{3\sin60^\circ}{\sin45^\circ}=3\cdot\dfrac{\sqrt3}2\div\dfrac1{\sqrt2}=\dfrac{3\sqrt3\cdot\sqrt2}2=\dfrac{3\sqrt6}2$\\[2pt]
 (2)\ 正弦定理より\quad $2R=\dfrac{\mathrm{CA}}{\sin B}=\dfrac3{\sin45^\circ}=3\sqrt2$．\quad $R=\dfrac{3\sqrt2}{2}$
@@ -3255,12 +3409,17 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 \ans{79}{余弦定理}
 \begin{kai}
 \housin{\point{2辺とその間の角がわかっていれば余弦定理} $c^2=a^2+b^2-2ab\cos C$．}
+\begin{steps}
+\textbf{1}\ 2辺とその間の角から余弦定理\\
+\textbf{2}\ 値を代入して計算する
+\end{steps}
 \begin{center}
 \begin{tikzpicture}[scale=0.7]
 \draw[thick] (1.500,2.598)--(2.000,0.000)--(0.000,0.000)--cycle;\node[above] at (1.500,2.598){\scriptsize A};\node[below right] at (2.000,0.000){\scriptsize B};\node[below left] at (0.000,0.000){\scriptsize C};\node[below] at (1.000,0.000){\scriptsize 2};\node[left] at (0.750,1.299){\scriptsize 3};\node at (0.32,0.25){\tiny $60^\circ$};\node[right] at (1.750,1.299){\scriptsize ?};
 \end{tikzpicture}
 \end{center}
 AB は $\angle\mathrm C$ の対辺だから，余弦定理より\\
+\kousiki[定理]{余弦定理\quad $c^2=a^2+b^2-2ab\cos C$}
 \hspace*{1.5em}$\mathrm{AB}^2=\mathrm{BC}^2+\mathrm{CA}^2-2\cdot\mathrm{BC}\cdot\mathrm{CA}\cos60^\circ=2^2+3^2-2\cdot2\cdot3\cdot\dfrac12=4+9-6=7$\\
 $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 \end{kai}
@@ -3268,6 +3427,11 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 \ans{80}{正弦定理・余弦定理の使い分け}
 \begin{kai}
 \housin{わかっているものと求めるものから定理を選ぶ．\point{2辺と，その間でない角 → 余弦定理で方程式}．辺と対角の組がそろえば正弦定理．}
+\begin{steps}
+\textbf{1}\ わかっているものと求めるものから定理を選ぶ\\
+\textbf{2}\ 2辺と間でない角 → 余弦定理で方程式\\
+\textbf{3}\ 辺と対角の組がそろえば正弦定理
+\end{steps}
 \begin{center}
 \begin{tikzpicture}[scale=0.4]
 \draw[thick] (2.500,4.330)--(0.000,0.000)--(8.000,0.000)--cycle;\node[above] at (2.500,4.330){\scriptsize A};\node[below left] at (0.000,0.000){\scriptsize B};\node[below right] at (8.000,0.000){\scriptsize C};\node[above left] at (1.250,2.165){\scriptsize 5};\node[above right] at (5.250,2.165){\scriptsize 7};\node[below] at (4.000,0.000){\scriptsize $x$};\node at (0.75,0.45){\tiny $60^\circ$};
@@ -3284,6 +3448,11 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 \ans{81}{中線定理}
 \begin{kai}
 \housin{\point{$\angle\mathrm C$ は $\triangle\mathrm{ABC}$ と $\triangle\mathrm{AMC}$ の共通の内角}．$\triangle\mathrm{ABC}$ で $\cos C$ を求め，それを $\triangle\mathrm{AMC}$ の余弦定理に使う．}
+\begin{steps}
+\textbf{1}\ $\triangle\mathrm{ABC}$ で余弦定理を使い $\cos C$ を求める\\
+\textbf{2}\ 同じ $\angle\mathrm C$ を $\triangle\mathrm{AMC}$ で余弦定理に使う\\
+\textbf{3}\ 式を整理して中線定理を導く
+\end{steps}
 \begin{center}
 \begin{tikzpicture}[scale=0.8]
 \draw[thick] (1.200,2.600)--(0.000,0.000)--(4.000,0.000)--cycle;\node[above] at (1.200,2.600){\scriptsize A};\node[below left] at (0.000,0.000){\scriptsize B};\node[below right] at (4.000,0.000){\scriptsize C};\draw[blue!60!black] (1.200,2.600)--(2.000,0.000);\fill (2.000,0.000) circle (1.4pt);\node[below] at (2.000,0.000){\scriptsize M};\node[left] at (0.600,1.300){\scriptsize $c$};\node[above right] at (2.600,1.300){\scriptsize $b$};\node[below] at (1.000,0.000){\scriptsize $a$};\node[below] at (3.000,0.000){\scriptsize $a$};\node at (3.6,0.22){\tiny $C$};
@@ -3295,12 +3464,17 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 \hspace*{1.5em}$\mathrm{AM}^2=a^2+b^2-2ab\cos C=a^2+b^2-2ab\cdot\dfrac{4a^2+b^2-c^2}{4ab}$\\
 \hspace*{1.5em}$=a^2+b^2-\dfrac{4a^2+b^2-c^2}{2}=\dfrac{2a^2+2b^2-4a^2-b^2+c^2}{2}=\dfrac{b^2+c^2-2a^2}{2}$\\[2pt]
 (3)\ (2)より $2\mathrm{AM}^2=b^2+c^2-2a^2$，すなわち $b^2+c^2=2\mathrm{AM}^2+2a^2$．\\
+\kousiki[定理]{中線定理\quad $\mathrm{AB}^2+\mathrm{AC}^2=2(\mathrm{AM}^2+\mathrm{BM}^2)$}
 \hspace*{1.5em}$a=\mathrm{BM}$，$b=\mathrm{AC}$，$c=\mathrm{AB}$ だから\quad $\mathrm{AB}^2+\mathrm{AC}^2=2(\mathrm{AM}^2+\mathrm{BM}^2)$\quad （中線定理）
 \end{kai}
 
 \ans{82}{三角形の重心}
 \begin{kai}
 \housin{中線の長さは\point{中線定理}．重心は\point{中線を頂点の側から $2:1$ に内分する}．}
+\begin{steps}
+\textbf{1}\ 中線定理で中線の長さを求める\\
+\textbf{2}\ 重心は中線を $2:1$ に内分することを使う
+\end{steps}
 \begin{center}
 \begin{tikzpicture}[scale=0.45]
 \draw[thick] (5.500,4.330)--(0.000,0.000)--(8.000,0.000)--cycle;\node[above] at (5.500,4.330){\scriptsize A};\node[below left] at (0.000,0.000){\scriptsize B};\node[below right] at (8.000,0.000){\scriptsize C};\draw[blue!60!black] (5.500,4.330)--(4.000,0.000);\fill (4.000,0.000) circle (1.4pt);\fill (4.500,1.443) circle (1.4pt);\node[below] at (4.000,0.000){\scriptsize M};\node[left] at (4.500,1.443){\scriptsize G};\node[above left] at (2.750,2.165){\scriptsize 7};\node[right] at (6.750,2.165){\scriptsize 5};\node[below] at (2.000,0.000){\scriptsize 4};\node[below] at (6.000,0.000){\scriptsize 4};
@@ -3310,13 +3484,20 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 \hspace*{1.5em}$\mathrm{AB}^2+\mathrm{AC}^2=2(\mathrm{AM}^2+\mathrm{BM}^2)$，\quad $49+25=2(\mathrm{AM}^2+16)$\\
 \hspace*{1.5em}$74=2\mathrm{AM}^2+32$，\quad $\mathrm{AM}^2=21$．$\mathrm{AM}>0$ より\quad $\mathrm{AM}=\sqrt{21}$\\[2pt]
 (2)\ G は中線 AM を $2:1$ に内分するから\\
+\kousiki[性質]{重心は各中線を頂点の側から $2:1$ に内分する}
 \hspace*{1.5em}$\mathrm{AG}=\dfrac23\mathrm{AM}=\dfrac{2\sqrt{21}}3$，\quad $\mathrm{GM}=\dfrac13\mathrm{AM}=\dfrac{\sqrt{21}}3$
 \end{kai}
 
 \ans{83}{三角形の形状決定}
 \begin{kai}
 \housin{\point{正弦定理・余弦定理で角を辺に直し，辺だけの関係式にする}．$\sin A=\dfrac a{2R}$，$\cos A=\dfrac{b^2+c^2-a^2}{2bc}$ など．}
+\begin{steps}
+\textbf{1}\ 正弦定理・余弦定理で角を辺に直す\\
+\textbf{2}\ 辺だけの関係式に整理する\\
+\textbf{3}\ どんな三角形か（どの辺が等しいか，どこが直角か）を答える
+\end{steps}
 (1)\ 外接円の半径を $R$ とすると，正弦定理より $\sin A=\dfrac a{2R}$，$\sin B=\dfrac b{2R}$，$\sin C=\dfrac c{2R}$．代入して\\
+\kousiki[定理]{$\sin A=\dfrac a{2R}$，\quad $\cos A=\dfrac{b^2+c^2-a^2}{2bc}$}
 \hspace*{1.5em}$\dfrac{a^2}{4R^2}=\dfrac{b^2}{4R^2}+\dfrac{c^2}{4R^2}$．両辺に $4R^2$ を掛けて\quad $a^2=b^2+c^2$\\
 \hspace*{1.5em}三平方の定理の逆より，$\angle\mathrm A=90^\circ$．\\
 \hspace*{1.5em}よって\quad \textbf{$\angle\mathrm A=90^\circ$ の直角三角形}（BC が斜辺）\\[2pt]
@@ -3330,8 +3511,15 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 \ans{84}{三角形の成立条件}
 \begin{kai}
 \housin{三角形の成立条件は\point{「2辺の差 $<$ 残りの辺 $<$ 2辺の和」}．鋭角・鈍角は\point{最大辺の対角}で決まる：最大辺を $l$，他の2辺を $m,\ n$ とすると，$l^2<m^2+n^2$ なら鋭角三角形，$l^2>m^2+n^2$ なら鈍角三角形．}
+\begin{steps}
+\textbf{1}\ 三角形の成立条件を立てる\\
+\textbf{2}\ 最大辺がどれかで場合分けする\\
+\textbf{3}\ 最大辺の対角が鋭角・鈍角になる条件を立てる
+\end{steps}
 (1)\ $5-4<x<5+4$ より\quad $1<x<9$\\[2pt]
+\kousiki[性質]{3辺 $a,\ b,\ c$ の三角形が存在 ⇔ $|b-c|<a<b+c$}
 (2)\ 最大辺がどれかで場合分けする．\\
+\kousiki[性質]{最大辺を $l$，他の2辺を $m,\ n$ とすると\quad $l^2<m^2+n^2$ ⇔ 鋭角三角形，\quad $l^2>m^2+n^2$ ⇔ 鈍角三角形}
 \hspace*{1.5em}(i)\ $1<x\leqq5$ のとき，最大辺は5．$5^2<4^2+x^2$ より $x^2>9$，$x>3$．よって $3<x\leqq5$\\
 \hspace*{1.5em}(ii)\ $5\leqq x<9$ のとき，最大辺は $x$．$x^2<4^2+5^2=41$ より $x<\sqrt{41}$．よって $5\leqq x<\sqrt{41}$\\
 \hspace*{1.5em}（$\sqrt{41}=6.4\cdots<9$）．(i)，(ii)をあわせて\quad $3<x<\sqrt{41}$\\[2pt]
@@ -3342,14 +3530,20 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 \ans{85}{三角形の面積}
 \begin{kai}
 \housin{\point{2辺とその間の角がわかれば $S=\dfrac12ab\sin C$}．\point{3辺がわかればヘロンの公式}（または余弦定理で $\cos$ → $\sin$ を求めて上の公式）．}
+\begin{steps}
+\textbf{1}\ 2辺とその間の角 → $S=\dfrac12ab\sin C$\\
+\textbf{2}\ 3辺 → ヘロンの公式（または余弦定理で角を出す）
+\end{steps}
 \begin{center}
 \begin{tikzpicture}[scale=0.5]
 \draw[thick] (-2.000,3.464)--(0.000,0.000)--(5.000,0.000)--cycle;\node[above] at (-2.000,3.464){\scriptsize A};\node[below] at (0.000,0.000){\scriptsize B};\node[below right] at (5.000,0.000){\scriptsize C};\node[left] at (-1.000,1.732){\scriptsize 4};\node[below] at (2.500,0.000){\scriptsize 5};\node at (0.15,0.45){\tiny $120^\circ$};
 \end{tikzpicture}
 \end{center}
 (1)\ $\angle\mathrm B$ をはさむ2辺は AB と BC だから\\
+\kousiki[定理]{$S=\dfrac12ab\sin C$}
 \hspace*{1.5em}$S=\dfrac12\cdot\mathrm{AB}\cdot\mathrm{BC}\sin120^\circ=\dfrac12\cdot4\cdot5\cdot\dfrac{\sqrt3}2=5\sqrt3$\\[2pt]
 (2)\ ヘロンの公式 $S=\sqrt{s(s-a)(s-b)(s-c)}$\quad （$s=\dfrac{a+b+c}2$）を使う．\\
+\kousiki[定理]{ヘロンの公式\quad $S=\sqrt{s(s-a)(s-b)(s-c)}$\quad（$s=\dfrac{a+b+c}2$）}
 \hspace*{1.5em}$s=\dfrac{4+13+15}2=16$．\quad $S=\sqrt{16(16-4)(16-13)(16-15)}=\sqrt{16\cdot12\cdot3\cdot1}=\sqrt{576}=24$\\[2pt]
 \hspace*{1.5em}（別解：余弦定理より $\cos B=\dfrac{4^2+13^2-15^2}{2\cdot4\cdot13}=-\dfrac{40}{104}=-\dfrac5{13}$，$\sin B=\dfrac{12}{13}$．\\
 \hspace*{1.5em}$S=\dfrac12\cdot4\cdot13\cdot\dfrac{12}{13}=24$）
@@ -3358,6 +3552,11 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 \ans{86}{角の2等分線の長さ}
 \begin{kai}
 \housin{(1)は角の二等分線の性質．(2)は\point{面積を「分けた三角形の和」と「全体」の2通りに表して}方程式をつくる．}
+\begin{steps}
+\textbf{1}\ 角の二等分線の性質で分ける比を求める\\
+\textbf{2}\ 分けた2つの三角形の面積の和＝全体の面積\\
+\textbf{3}\ $x$ の方程式を解く
+\end{steps}
 \begin{center}
 \begin{tikzpicture}[scale=0.55]
 \draw[thick] (0.000,0.000)--(0.000,3.000)--(6.000,0.000)--cycle;\node[below left] at (0.000,0.000){\scriptsize A};\node[above] at (0.000,3.000){\scriptsize B};\node[below right] at (6.000,0.000){\scriptsize C};\draw[blue!60!black] (0.000,0.000)--(2.000,2.000);\fill (2.000,2.000) circle (1.4pt);\node[above right] at (2.000,2.000){\scriptsize D};\node[left] at (0.000,1.500){\scriptsize 3};\node[below] at (3.000,0.000){\scriptsize 6};\node at (0.65,0.3){\tiny $45^\circ$}; \node at (0.3,0.7){\tiny $45^\circ$};
@@ -3375,6 +3574,11 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 \ans{87}{内接円の半径（Ⅰ）}
 \begin{kai}
 \housin{3辺から面積はヘロンの公式．内接円の半径は\point{内心と3頂点を結んで3つの三角形に分け，$S=\dfrac12(a+b+c)r$}．}
+\begin{steps}
+\textbf{1}\ ヘロンの公式で面積を求める\\
+\textbf{2}\ 内心と3頂点を結んで3つの三角形に分ける\\
+\textbf{3}\ $S=\dfrac12r(a+b+c)$ から $r$ を求める
+\end{steps}
 \begin{center}
 \begin{tikzpicture}[scale=0.4]
 \draw[thick] (2.000,6.708)--(0.000,0.000)--(8.000,0.000)--cycle;\node[above] at (2.000,6.708){\scriptsize A};\node[below left] at (0.000,0.000){\scriptsize B};\node[below right] at (8.000,0.000){\scriptsize C};\draw[gray] (3.000,2.236) circle (2.236);\fill (3.000,2.236) circle (1.4pt);\node[above] at (3.000,2.236){\scriptsize I};\draw[dashed] (3.000,2.236)--(3.000,0.000);\node[] at (3.300,1.100){\scriptsize $r$};\node[left] at (1.000,3.354){\scriptsize 7};\node[right] at (5.000,3.354){\scriptsize 9};\node[below] at (6.000,0.000){\scriptsize 8};\draw[dotted] (3.000,2.236)--(2.000,6.708);\draw[dotted] (3.000,2.236)--(0.000,0.000);\draw[dotted] (3.000,2.236)--(8.000,0.000);
@@ -3383,12 +3587,18 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 (1)\ $s=\dfrac{7+8+9}2=12$．ヘロンの公式より\\
 \hspace*{1.5em}$S=\sqrt{12(12-7)(12-8)(12-9)}=\sqrt{12\cdot5\cdot4\cdot3}=\sqrt{720}=12\sqrt5$\\[2pt]
 (2)\ 内心を I とすると，$\triangle\mathrm{ABC}=\triangle\mathrm{IBC}+\triangle\mathrm{ICA}+\triangle\mathrm{IAB}$ で，3つの三角形の高さはすべて $r$．\\
+\kousiki[定理]{内接円の半径を $r$ とすると\quad $S=\dfrac12r(a+b+c)$}
 \hspace*{1.5em}$S=\dfrac12r(7+8+9)=12r$．\quad $12\sqrt5=12r$ より\quad $r=\sqrt5$
 \end{kai}
 
 \ans{88}{内接円の半径（Ⅱ）}
 \begin{kai}
 \housin{(1)は面積を2通りに表す．(2)は\point{円外の点から引いた2本の接線の長さは等しい}ことを使う．}
+\begin{steps}
+\textbf{1}\ (1)は面積を2通りに表す\\
+\textbf{2}\ (2)は接点まで引いた接線の長さが等しいことを使う\\
+\textbf{3}\ 辺の長さを $r$ で表して等式をつくる
+\end{steps}
 (1)\ $c=\sqrt{5^2+12^2}=\sqrt{169}=13$．面積は $\dfrac12\cdot5\cdot12=30$．\\
 \hspace*{1.5em}$S=\dfrac12r(a+b+c)$ より $30=\dfrac12r(5+12+13)=15r$．\quad $r=2$\\[2pt]
 (2)\ 内接円と BC，CA，AB の接点を D，E，F，内心を I とする．\\
@@ -3400,6 +3610,7 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 \hspace*{1.5em}$\mathrm{ID}\perp\mathrm{BC}$，$\mathrm{IE}\perp\mathrm{CA}$，$\angle\mathrm C=90^\circ$，$\mathrm{ID}=\mathrm{IE}=r$ だから，四角形 IDCE は1辺 $r$ の正方形．\\
 \hspace*{1.5em}よって\quad $\mathrm{CD}=\mathrm{CE}=r$\\
 \hspace*{1.5em}接線の長さは等しいから\quad $\mathrm{BF}=\mathrm{BD}=a-r$，\quad $\mathrm{AF}=\mathrm{AE}=b-r$\\
+\kousiki[性質]{円外の点から引いた2本の接線の長さは等しい}
 \hspace*{1.5em}$c=\mathrm{AF}+\mathrm{FB}=(b-r)+(a-r)=a+b-2r$ より\quad $r=\dfrac{a+b-c}{2}$\\
 \hspace*{1.5em}（(1)では $\dfrac{5+12-13}2=2$ で一致する．）
 \end{kai}
@@ -3407,6 +3618,11 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 \ans{89}{円に内接する四角形}
 \begin{kai}
 \housin{対角線 AC で2つの三角形に分ける．\point{円に内接する四角形の対角の和は $180^\circ$}．外接円は四角形と $\triangle\mathrm{ABC}$ で共通．}
+\begin{steps}
+\textbf{1}\ 対角線で2つの三角形に分け，余弦定理\\
+\textbf{2}\ 円に内接する四角形の対角の和は $180^\circ$\\
+\textbf{3}\ 面積は2つの三角形の和，外接円は $\triangle\mathrm{ABC}$ と共通
+\end{steps}
 \begin{center}
 \begin{tikzpicture}[scale=0.4]
 \draw (0,0) circle (4.041);\draw[thick] (-3.500,-2.021)--(-2.787,2.926)--(3.500,-2.021)--(-0.000,-4.041)--cycle;\draw[blue!60!black] (-3.500,-2.021)--(3.500,-2.021);\node[left] at (-3.500,-2.021){\scriptsize A};\node[above left] at (-2.787,2.926){\scriptsize B};\node[right] at (3.500,-2.021){\scriptsize C};\node[below] at (-0.000,-4.041){\scriptsize D};\node[left] at (-3.143,0.453){\scriptsize 5};\node[above right] at (0.356,0.453){\scriptsize 8};\node[below right] at (1.750,-3.031){\scriptsize $x$};\node[below left] at (-1.750,-3.031){\scriptsize $x$};\node[above] at (-0.000,-2.021){\scriptsize 7};\node at (-2.313,2.085){\tiny $60^\circ$}; \node at (-0.000,-3.435){\tiny $120^\circ$};
@@ -3415,6 +3631,7 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 (1)\ $\triangle\mathrm{ABC}$ に余弦定理を用いて\\
 \hspace*{1.5em}$\mathrm{AC}^2=5^2+8^2-2\cdot5\cdot8\cos60^\circ=25+64-40=49$．\quad $\mathrm{AC}=7$\\[2pt]
 (2)\ 四角形 ABCD は円に内接するから\quad $\angle\mathrm{ADC}=180^\circ-\angle\mathrm{ABC}=120^\circ$\\
+\kousiki[性質]{円に内接する四角形の対角の和は $180^\circ$}
 \hspace*{1.5em}$\mathrm{CD}=\mathrm{DA}=x$ とおき，$\triangle\mathrm{ACD}$ に余弦定理を用いて\\
 \hspace*{1.5em}$49=x^2+x^2-2x^2\cos120^\circ=2x^2+x^2=3x^2$，\quad $x^2=\dfrac{49}3$\\
 \hspace*{1.5em}$x>0$ より\quad $\mathrm{CD}=\dfrac{7}{\sqrt3}=\dfrac{7\sqrt3}{3}$\\[2pt]
