@@ -30,9 +30,13 @@ for b in books:
             prev = None
             while prev != s:
                 prev = s
-                s = re.sub(r'(^|<br>|<br class="par">|<div[^>]*>|</div>)(\s*)<span class="hsi" style="width:([^"]+)"></span>(' + seg + r')(<br>|(?=<br class="par">)|(?=</div>)|$)',
+                s = re.sub(r'(^|<br>|<br class="par">|<div[^>]*>|</div>)(\s*)<span class="hsi" style="width:([^"]+)"></span>(' + seg + r')(<br>|(?=<br class="par">)|(?=<div)|(?=</div>)|$)',
                            lambda m: f'{m.group(1)}{m.group(2)}<div class="ind" style="padding-left:{m.group(3)}">{m.group(4)}</div>', s)
             s = s.replace('<span class="hsi"', '<span class="hs"')
+            # 解答の (1)(2) で始まる行は，番号の後ろに続きの行をそろえる
+            if k == 'a':
+                s = re.sub(r'(^|<br>|<br class="par">|</div>)(\s*)\((\d+)\) (' + seg + r')(<br>|(?=<br class="par">)|(?=<div)|(?=</div>)|$)',
+                           lambda m: f'{m.group(1)}{m.group(2)}<div class="sub"><span class="sl">({m.group(3)})</span>{m.group(4)}</div>', s)
             # 確認・STEP のボタンを1行にまとめ，本文はその下から始める
             p[k] = s
         # 方針を解答から取り出して，別のボタンで見せる

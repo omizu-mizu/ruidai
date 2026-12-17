@@ -190,6 +190,8 @@ class Conv:
                 out.append(f'<div class="kousiki"><span class="klab">{esc(lb)}</span>{self.conv(arg())}</div>')
             elif name == 'housin':
                 out.append(f'<div class="housin-src">{self.conv(arg())}</div>')
+            elif name == 'kotae':
+                out.append(f'<span class="kotae">{self.conv(arg())}</span>')
             elif name == 'point':
                 out.append(f'<span class="pt">▶ {self.conv(arg())}</span>')
             elif name in ('textbf',):

@@ -52,6 +52,8 @@
   {\sffamily\bfseries 類題 #1\quad #2}\par}
 \newcommand{\point}[1]{\textsf{\bfseries ▶ #1}}
 \newcommand{\rpt}[1]{0.\dot{#1}}
+% 最終的な答え
+\newcommand{\kotae}[1]{\underline{\textbf{\boldmath #1}}}
 
 \usepackage{tikz}
 \usetikzlibrary{calc,intersections}
@@ -2150,9 +2152,9 @@ $y=x^2+6x+5=(x+3)^2-4$ より，頂点は $(-3,\ -4)$，下に凸．\\[2pt]
 $f(x)=x^2-2ax+3=(x-a)^2+3-a^2$．下に凸で，軸は $x=a$．\\
 \kousiki[定理]{$x^2+2px=(x+p)^2-p^2$}
 $f(0)=3$，\quad $f(2)=4-4a+3=7-4a$，\quad $f(a)=3-a^2$\\[2pt]
-(1)\ (i)\ $a<0$ のとき（軸が定義域の左），$f(x)$ は $0\leqq x\leqq2$ で増加．\quad $m(a)=f(0)=3$\\
-\hspace*{1.5em}(ii)\ $0\leqq a\leqq2$ のとき（軸が定義域の中），頂点で最小．\quad $m(a)=f(a)=3-a^2$\\
-\hspace*{1.5em}(iii)\ $2<a$ のとき（軸が定義域の右），$f(x)$ は減少．\quad $m(a)=f(2)=7-4a$\\[2pt]
+(1)\ (i)\ $a<0$ のとき（軸が定義域の左），$f(x)$ は $0\leqq x\leqq2$ で増加．\quad \kotae{$m(a)=f(0)=3$}\\
+\hspace*{1.5em}(ii)\ $0\leqq a\leqq2$ のとき（軸が定義域の中），頂点で最小．\quad \kotae{$m(a)=f(a)=3-a^2$}\\
+\hspace*{1.5em}(iii)\ $2<a$ のとき（軸が定義域の右），$f(x)$ は減少．\quad \kotae{$m(a)=f(2)=7-4a$}\\[2pt]
 \kousiki[性質]{下に凸の2次関数の最小値：軸が定義域の中なら頂点，外なら軸に近い端}
 \begin{center}
 \begin{tikzpicture}[x=4mm,y=3.5mm]
@@ -2183,8 +2185,8 @@ $f(0)=3$，\quad $f(2)=4-4a+3=7-4a$，\quad $f(a)=3-a^2$\\[2pt]
 (2)\ \point{下に凸のグラフでは，軸から遠い方の端で最大になる}．定義域の中央は $x=1$．\\
 \kousiki[性質]{下に凸の2次関数の最大値：軸から遠い方の端}
 \hspace*{1.5em}(i)\ $a\leqq1$ のとき，$x=2$ の方が軸から遠い（$a=1$ のときは両端で等しい）．\\
-\hspace*{3em}$M(a)=f(2)=7-4a$\\
-\hspace*{1.5em}(ii)\ $1<a$ のとき，$x=0$ の方が軸から遠い．\quad $M(a)=f(0)=3$\\[2pt]
+\hspace*{3em}\kotae{$M(a)=f(2)=7-4a$}\\
+\hspace*{1.5em}(ii)\ $1<a$ のとき，$x=0$ の方が軸から遠い．\quad \kotae{$M(a)=f(0)=3$}\\[2pt]
 \begin{center}
 \begin{tikzpicture}[x=4mm,y=3.5mm]
 \fill[blue!10] (0,-0.3) rectangle (2,3.6);\draw[->] (-1.6,0)--(3.6,0) node[right]{\tiny $x$};
@@ -2207,7 +2209,7 @@ $f(0)=3$，\quad $f(2)=4-4a+3=7-4a$，\quad $f(a)=3-a^2$\\[2pt]
 \hspace*{1.5em}(i)\ $a<0$ のとき，$m(a)=3\neq-1$ で不適．\\
 \hspace*{1.5em}(ii)\ $0\leqq a\leqq2$ のとき，$3-a^2=-1$ より $a^2=4$，$a=\pm2$．$0\leqq a\leqq2$ より $a=2$．\\
 \hspace*{1.5em}(iii)\ $2<a$ のとき，$7-4a=-1$ より $a=2$ となり，$2<a$ をみたさないので不適．\\
-\hspace*{1.5em}よって\quad $a=2$\\
+\hspace*{1.5em}よって\quad \kotae{$a=2$}\\
 \hspace*{1.5em}\point{求めた $a$ が場合分けの範囲に入っているかを必ず確かめる}
 \end{kai}
 
