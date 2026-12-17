@@ -1968,7 +1968,6 @@ $m<0,\ 12<m$ より\quad $X<0,\ 6<X$\\[2pt]
 交点は $x^2-2=x$ より $x=-1,\ 2$，すなわち $(-1,\ -1)$，$(2,\ 2)$．\\
 右図の斜線部分．境界線を含む．
 \end{minipage}\hfill
-\kousiki[性質]{$y>f(x)$ は曲線 $y=f(x)$ の上側，$y<f(x)$ は下側}
 \begin{minipage}[t]{0.4\linewidth}
 \vspace{-6pt}
 \begin{tikzpicture}[scale=0.55]
@@ -1979,6 +1978,7 @@ $m<0,\ 12<m$ より\quad $X<0,\ 6<X$\\[2pt]
 \node[right] at (2,2){\scriptsize $(2,2)$}; \node[left] at (-1,-1){\scriptsize $(-1,-1)$};
 \end{tikzpicture}
 \end{minipage}
+\kousiki[性質]{$y>f(x)$ は曲線 $y=f(x)$ の上側，$y<f(x)$ は下側}
 \end{kai}
 
 \ans{50}{不等式の表す領域（Ⅱ）}
@@ -2349,7 +2349,13 @@ $0\leqq\theta\leqq\pi$ より\quad $\dfrac\pi3\leqq\theta+\dfrac\pi3\leqq\dfrac4
 \ans{64}{指数の計算}
 \begin{kai}
 \housin{累乗根は\point{分数の指数に直し}，底を素数にそろえて指数法則 $a^pa^q=a^{p+q}$，$(a^p)^q=a^{pq}$ を使う．(3)は対称式と同じ変形．}
+\begin{steps}
+\textbf{1}\ 累乗根を分数の指数に直す\\
+\textbf{2}\ 底を素数にそろえて指数法則で計算する\\
+\textbf{3}\ (3)は2乗・3乗して整理する
+\end{steps}
 (1)\ (i)\ $8^{\frac23}=(2^3)^{\frac23}=2^2=4$\\
+\kousiki[定義]{$a^{\frac mn}=\sqrt[n]{a^m}$，\quad $a^{-n}=\dfrac1{a^n}$\quad（$a>0$）}
 \hspace*{1.5em}(ii)\ $27^{-\frac13}=(3^3)^{-\frac13}=3^{-1}=\dfrac13$\\
 \hspace*{1.5em}(iii)\ $\sqrt[3]4\times\sqrt[3]{16}=\sqrt[3]{64}=\sqrt[3]{4^3}=4$\\[2pt]
 (2)\ $\sqrt a=a^{\frac12}$，$\sqrt[4]{a^3}=a^{\frac34}$，$\sqrt[4]a=a^{\frac14}$ だから\\
@@ -2363,6 +2369,10 @@ $0\leqq\theta\leqq\pi$ より\quad $\dfrac\pi3\leqq\theta+\dfrac\pi3\leqq\dfrac4
 \ans{65}{指数関数のグラフ}
 \begin{kai}
 \housin{(1)は\point{$x$ を $x-p$，$y$ を $y-q$ におきかえると平行移動}．(2)は\point{底を2にそろえて指数を比べる}（底 $>1$ なら指数が大きいほど大きい）．}
+\begin{steps}
+\textbf{1}\ $x\to x-p$，$y\to y-q$ の形を読んで平行移動を答える\\
+\textbf{2}\ 底をそろえて指数を比べる（底 $>1$ なら指数が大きいほど大きい）
+\end{steps}
 (1)\ $y-3=2^{x-1}$ と変形すると，$y=2^x$ の $x$ を $x-1$，$y$ を $y-3$ におきかえた形．\\
 \hspace*{1.5em}よって\quad $x$ 軸方向に1，$y$ 軸方向に3だけ平行移動したもの\\
 \hspace*{1.5em}$y=2^x$ の漸近線は $x$ 軸（$y=0$）なので，移動後の漸近線は\quad 直線 $y=3$\\[2pt]
@@ -2375,7 +2385,12 @@ $0\leqq\theta\leqq\pi$ より\quad $\dfrac\pi3\leqq\theta+\dfrac\pi3\leqq\dfrac4
 \ans{66}{指数方程式（Ⅰ）}
 \begin{kai}
 \housin{\point{両辺の底をそろえて，指数を比較する}（$a^p=a^q\iff p=q$）．}
+\begin{steps}
+\textbf{1}\ 両辺の底をそろえる\\
+\textbf{2}\ 指数を比較する
+\end{steps}
 (1)\ $8=2^3$ だから $8^{x-1}=(2^3)^{x-1}=2^{3x-3}$．\\
+\kousiki[性質]{$a>0,\ a\neq1$ のとき\quad $a^p=a^q\iff p=q$}
 \hspace*{1.5em}$2^{x+1}=2^{3x-3}$ より $x+1=3x-3$，\quad $2x=4$，\quad $x=2$\\[2pt]
 (2)\ $9=3^2$，$\dfrac1{27}=3^{-3}$ だから\quad $3^{2x}=3^{-3}$\\
 \hspace*{1.5em}$2x=-3$ より\quad $x=-\dfrac32$
@@ -2384,6 +2399,11 @@ $0\leqq\theta\leqq\pi$ より\quad $\dfrac\pi3\leqq\theta+\dfrac\pi3\leqq\dfrac4
 \ans{67}{指数方程式（Ⅱ）}
 \begin{kai}
 \housin{$4^x=(2^x)^2$ に注目して\point{$2^x=t$ とおき，$t$ の2次方程式にする}．\point{$t>0$} なので負の解は除く．}
+\begin{steps}
+\textbf{1}\ $4^x=(2^x)^2$ に注目して $2^x=t$ とおく\\
+\textbf{2}\ $t>0$ に注意して2次方程式を解く\\
+\textbf{3}\ $t$ から $x$ を求める
+\end{steps}
 (1)\ $4^x=(2^2)^x=(2^x)^2$．$t=2^x$（$t>0$）とおくと\\
 \hspace*{1.5em}$t^2-3t-4=0$，\quad $(t-4)(t+1)=0$．$t>0$ より $t=4$．\\
 \hspace*{1.5em}$2^x=4=2^2$ より\quad $x=2$\\[2pt]
@@ -2395,8 +2415,14 @@ $0\leqq\theta\leqq\pi$ より\quad $\dfrac\pi3\leqq\theta+\dfrac\pi3\leqq\dfrac4
 \ans{68}{指数不等式}
 \begin{kai}
 \housin{底をそろえて指数を比べる．\point{底 $>1$ なら不等号の向きはそのまま，$0<$ 底 $<1$ なら逆}．(2)は $2^x=t$ とおく．}
+\begin{steps}
+\textbf{1}\ 底をそろえる（または $2^x=t$ とおく）\\
+\textbf{2}\ 底 $>1$ なら向きそのまま，$0<$ 底 $<1$ なら逆\\
+\textbf{3}\ $x$ の範囲を求める
+\end{steps}
 (1)\ $\left(\dfrac12\right)^x=2^{-x}$，$8=2^3$ だから\quad $2^{-x}>2^3$\\
 \hspace*{1.5em}底 $2>1$ だから $-x>3$，\quad $x<-3$\\
+\kousiki[性質]{$a>1$ のとき $a^p>a^q\iff p>q$，\quad $0<a<1$ のとき $a^p>a^q\iff p<q$}
 \hspace*{1.5em}（底を $\dfrac12$ にそろえると $\left(\dfrac12\right)^x>\left(\dfrac12\right)^{-3}$，底 $<1$ なので $x<-3$ となり同じ．）\\[2pt]
 (2)\ $t=2^x$（$t>0$）とおくと\quad $t^2-6t+8<0$，\quad $(t-2)(t-4)<0$，\quad $2<t<4$\\
 \hspace*{1.5em}（これは $t>0$ をみたす．）\quad $2^1<2^x<2^2$．底 $2>1$ だから\quad $1<x<2$
@@ -2405,7 +2431,12 @@ $0\leqq\theta\leqq\pi$ より\quad $\dfrac\pi3\leqq\theta+\dfrac\pi3\leqq\dfrac4
 \ans{69}{対数の計算（Ⅰ）}
 \begin{kai}
 \housin{対数の性質 \point{$\log_aM+\log_aN=\log_aMN$，$\log_aM-\log_aN=\log_a\dfrac MN$，$k\log_aM=\log_aM^k$} で1つの対数にまとめる．}
+\begin{steps}
+\textbf{1}\ 対数の性質で1つの対数にまとめる\\
+\textbf{2}\ 真数を計算して値を求める
+\end{steps}
 (1)\ $\log_248-\log_23=\log_2\dfrac{48}3=\log_216=\log_22^4=4$\\[2pt]
+\kousiki[定理]{$\log_aM+\log_aN=\log_aMN$，\quad $\log_aM-\log_aN=\log_a\dfrac MN$，\quad $k\log_aM=\log_aM^k$}
 (2)\ $\sqrt{27}=(3^3)^{\frac12}=3^{\frac32}$ だから\quad $\log_3\sqrt{27}=\log_33^{\frac32}=\dfrac32$\\[2pt]
 (3)\ $2\log_{10}5=\log_{10}5^2=\log_{10}25$ だから\\
 \hspace*{1.5em}$2\log_{10}5+\log_{10}4=\log_{10}(25\times4)=\log_{10}100=2$
@@ -2414,7 +2445,12 @@ $0\leqq\theta\leqq\pi$ より\quad $\dfrac\pi3\leqq\theta+\dfrac\pi3\leqq\dfrac4
 \ans{70}{対数の計算（Ⅱ）}
 \begin{kai}
 \housin{底がそろっていないときは\point{底の変換公式 $\log_ab=\dfrac{\log_cb}{\log_ca}$} で底をそろえる．\point{$a^{\log_aM}=M$}．}
+\begin{steps}
+\textbf{1}\ 底がそろわなければ底の変換公式\\
+\textbf{2}\ $a^{\log_aM}=M$ を使う
+\end{steps}
 (1)\ 底を2にそろえて\quad $\log_48=\dfrac{\log_28}{\log_24}=\dfrac{3}{2}$\\
+\kousiki[定理]{底の変換公式\quad $\log_ab=\dfrac{\log_cb}{\log_ca}$}
 \hspace*{1.5em}（確認：$4^{\frac32}=(2^2)^{\frac32}=2^3=8$）\\[2pt]
 (2)\ $\log_29=\log_23^2=2\log_23$，\quad $\log_38=3\log_32=3\cdot\dfrac{\log_22}{\log_23}=\dfrac3{\log_23}$\\
 \hspace*{1.5em}よって\quad $\log_29\cdot\log_38=2\log_23\cdot\dfrac3{\log_23}=6$\\[2pt]
@@ -2424,6 +2460,10 @@ $0\leqq\theta\leqq\pi$ より\quad $\dfrac\pi3\leqq\theta+\dfrac\pi3\leqq\dfrac4
 \ans{71}{対数関数のグラフ}
 \begin{kai}
 \housin{(1)は $x\to x-p$，$y\to y-q$ で平行移動．(2)は\point{底を2にそろえて真数を比べる}（底 $>1$ なら真数が大きいほど大きい）．}
+\begin{steps}
+\textbf{1}\ $x\to x-p$，$y\to y-q$ の形を読む\\
+\textbf{2}\ 底をそろえて真数を比べる
+\end{steps}
 (1)\ $y-2=\log_2(x-1)$ と変形すると，$y=\log_2x$ の $x$ を $x-1$，$y$ を $y-2$ におきかえた形．\\
 \hspace*{1.5em}$x$ 軸方向に1，$y$ 軸方向に2だけ平行移動したもの\\
 \hspace*{1.5em}（$y=\log_2x$ の漸近線は $y$ 軸なので，移動後の漸近線は直線 $x=1$）\\[2pt]
@@ -2436,7 +2476,13 @@ $0\leqq\theta\leqq\pi$ より\quad $\dfrac\pi3\leqq\theta+\dfrac\pi3\leqq\dfrac4
 \ans{72}{対数方程式（Ⅰ）}
 \begin{kai}
 \housin{\point{まず真数条件（真数 $>0$）}を確認する．対数を1つにまとめ，$\log_aM=\log_aN\iff M=N$ を使う．}
+\begin{steps}
+\textbf{1}\ 真数条件を確認する\\
+\textbf{2}\ 対数を1つにまとめ，真数どうしを等しくおく\\
+\textbf{3}\ 真数条件で解を選ぶ
+\end{steps}
 真数条件：$x+1>0$ かつ $x-1>0$ より\quad $x>1$\\[2pt]
+\kousiki[定義]{真数条件：$\log_aM$ では $M>0$}
 左辺をまとめて $\log_2(x+1)(x-1)=3$．$3=\log_28$ だから\\
 \hspace*{1.5em}$\log_2(x^2-1)=\log_28$，\quad $x^2-1=8$，\quad $x^2=9$，\quad $x=\pm3$\\
 $x>1$ より\quad $x=3$\\
@@ -2446,6 +2492,11 @@ $x>1$ より\quad $x=3$\\
 \ans{73}{対数方程式（Ⅱ）}
 \begin{kai}
 \housin{$\log_2x^3=3\log_2x$ と変形し，\point{$\log_2x=t$ とおいて $t$ の2次方程式}にする．$t$ はすべての実数をとる．}
+\begin{steps}
+\textbf{1}\ 真数条件を確認する\\
+\textbf{2}\ $\log_2x=t$ とおいて $t$ の2次方程式にする\\
+\textbf{3}\ $t$ から $x$ を求める
+\end{steps}
 真数条件：$x>0$（$x^3>0$ も同じ条件）\\
 $\log_2x^3=3\log_2x$ だから，$t=\log_2x$ とおくと\\
 \hspace*{1.5em}$t^2-3t+2=0$，\quad $(t-1)(t-2)=0$，\quad $t=1,\ 2$\\
@@ -2457,6 +2508,11 @@ $\log_2x=1$ より $x=2$，\quad $\log_2x=2$ より $x=4$．どちらも $x>0$ �
 \ans{74}{対数不等式}
 \begin{kai}
 \housin{真数条件を確認し，右辺も同じ底の対数にして真数を比べる．\point{底が1より小さいと不等号の向きが逆}．最後に真数条件との共通部分をとる．}
+\begin{steps}
+\textbf{1}\ 真数条件を確認する\\
+\textbf{2}\ 右辺も同じ底の対数にして真数を比べる（底 $<1$ なら向きが逆）\\
+\textbf{3}\ 真数条件との共通部分をとる
+\end{steps}
 (1)\ 真数条件：$x-1>0$ より $x>1$．\\
 \hspace*{1.5em}$-2=-2\log_{\frac12}\dfrac12=\log_{\frac12}\left(\dfrac12\right)^{-2}=\log_{\frac12}4$ だから\quad $\log_{\frac12}(x-1)>\log_{\frac12}4$\\
 \hspace*{1.5em}底 $\dfrac12<1$ だから，真数の大小は逆になり\quad $x-1<4$，\quad $x<5$\\
@@ -2470,6 +2526,11 @@ $\log_2x=1$ より $x=2$，\quad $\log_2x=2$ より $x=4$．どちらも $x>0$ �
 \ans{75}{対数の応用（Ⅰ）}
 \begin{kai}
 \housin{\point{$N$ の常用対数が $n\leqq\log_{10}N<n+1$ なら $N$ は $n+1$ 桁}．最高位の数字は，\point{小数部分 $\log_{10}N-n$ が $\log_{10}k$ と $\log_{10}(k+1)$ の間にあれば $k$}．}
+\begin{steps}
+\textbf{1}\ 常用対数をとる\\
+\textbf{2}\ $n\leqq\log_{10}N<n+1$ なら $n+1$ 桁\\
+\textbf{3}\ 小数部分を $\log_{10}k$ と比べて最高位の数字を決める
+\end{steps}
 (1)\ $\log_{10}2^{50}=50\log_{10}2=50\times0.3010=15.05$\\
 \hspace*{1.5em}$15<15.05<16$ より $10^{15}<2^{50}<10^{16}$．\\
 \hspace*{1.5em}$10^{15}$ は16桁の最小の数なので，$2^{50}$ は\quad 16桁\\[2pt]
@@ -2481,6 +2542,11 @@ $\log_2x=1$ より $x=2$，\quad $\log_2x=2$ より $x=4$．どちらも $x>0$ �
 \ans{76}{対数の応用（Ⅱ）}
 \begin{kai}
 \housin{\point{両辺の常用対数をとる}（底 $10>1$ なので不等号の向きは変わらない）．$\log_{10}\dfrac13=-\log_{10}3$．負の数で割ると向きが変わることに注意．}
+\begin{steps}
+\textbf{1}\ 両辺の常用対数をとる\\
+\textbf{2}\ 負の数で割るときは向きを変える\\
+\textbf{3}\ 条件をみたす最小の自然数を答える
+\end{steps}
 $\left(\dfrac13\right)^n<10^{-10}$ の両辺の常用対数をとって\\
 \hspace*{1.5em}$\log_{10}\left(\dfrac13\right)^n<\log_{10}10^{-10}$，\quad $-n\log_{10}3<-10$\\
 両辺を $-\log_{10}3\ (<0)$ で割ると向きが変わり\\
@@ -2491,6 +2557,11 @@ $\left(\dfrac13\right)^n<10^{-10}$ の両辺の常用対数をとって\\
 \ans{77}{指数・対数関数の最大・最小}
 \begin{kai}
 \housin{\point{おきかえて2次関数にする}．(1)は $t=2^x$，(2)は $t=\log_2x$．\point{$x$ の範囲から $t$ の範囲を求める}ことを忘れない．}
+\begin{steps}
+\textbf{1}\ おきかえて2次関数にする（$t=2^x$，$t=\log_2x$）\\
+\textbf{2}\ $x$ の範囲から $t$ の範囲を求める\\
+\textbf{3}\ 最大・最小を求め，$x$ にもどす
+\end{steps}
 (1)\ $4^x=(2^x)^2$，$2^{x+2}=4\cdot2^x$．$t=2^x$ とおくと，$0\leqq x\leqq2$ より $2^0\leqq t\leqq2^2$，すなわち\quad $1\leqq t\leqq4$\\
 \hspace*{1.5em}$y=t^2-4t+5=(t-2)^2+1$\\
 \hspace*{1.5em}$1\leqq t\leqq4$ で，$t=2$ のとき最小，軸から遠い $t=4$ のとき最大（$t=1$ のとき $y=2$）．\\
@@ -2504,6 +2575,10 @@ $\left(\dfrac13\right)^n<10^{-10}$ の両辺の常用対数をとって\\
 \ans{78}{大小比較（Ⅰ）}
 \begin{kai}
 \housin{累乗根の指数 2，3，6 の\point{最小公倍数の6乗}をすると，すべて整数になって比べやすい．正の数どうしなら，6乗しても大小は変わらない．}
+\begin{steps}
+\textbf{1}\ 累乗根の指数の最小公倍数乗をする\\
+\textbf{2}\ 整数どうしで比べる（正の数なので大小は変わらない）
+\end{steps}
 \point{6乗して比べる}\\
 \hspace*{1.5em}$(\sqrt2)^6=(2^{\frac12})^6=2^3=8$\\
 \hspace*{1.5em}$(\sqrt[3]3)^6=(3^{\frac13})^6=3^2=9$\\
@@ -2514,6 +2589,10 @@ $6<8<9$ で，3数はすべて正だから\quad $\sqrt[6]6<\sqrt2<\sqrt[3]3$
 \ans{79}{大小比較（Ⅱ）}
 \begin{kai}
 \housin{底の違う対数は直接比べにくいので，\point{間に $\dfrac32$ をはさんで，それぞれと $\dfrac32$ を比べる}．$\dfrac32$ を同じ底の対数で表す．}
+\begin{steps}
+\textbf{1}\ 間に $\dfrac32$ をはさむ\\
+\textbf{2}\ $\dfrac32$ を同じ底の対数で表して，それぞれ比べる
+\end{steps}
 $\dfrac32=\dfrac12\log_28=\log_2\sqrt8$，\quad $\dfrac32=\dfrac12\log_327=\log_3\sqrt{27}$ と表せる．\\[2pt]
 $\log_23-\dfrac32=\log_23-\dfrac12\log_28=\dfrac12(2\log_23-\log_28)=\dfrac12(\log_29-\log_28)>0$\\
 \hspace*{1.5em}（底 $2>1$ で $9>8$）．よって\quad $\log_23>\dfrac32$\\[2pt]
@@ -2525,6 +2604,10 @@ $\log_34-\dfrac32=\dfrac12(\log_316-\log_327)<0$\\
 \ans{80}{常用対数の値の評価}
 \begin{kai}
 \housin{与えられた大小関係（$2^{10}>10^3$，$2^3<10$）の\point{両辺の常用対数をとる}．底 $10>1$ なので不等号の向きは変わらない．}
+\begin{steps}
+\textbf{1}\ 与えられた大小関係の両辺の常用対数をとる\\
+\textbf{2}\ $\log_{10}2$ について解く
+\end{steps}
 $2^{10}=1024>1000=10^3$ の両辺の常用対数をとって\\
 \hspace*{1.5em}$\log_{10}2^{10}>\log_{10}10^3$，\quad $10\log_{10}2>3$，\quad $\log_{10}2>0.3$\\[2pt]
 $2^3=8<10$ の両辺の常用対数をとって\\
@@ -2537,6 +2620,11 @@ $2^3=8<10$ の両辺の常用対数をとって\\
 \ans{81}{極限（Ⅰ）}
 \begin{kai}
 \housin{そのまま代入すると $\dfrac00$ になる．\point{分母・分子を因数分解して，0になる因数を約分してから代入}する．}
+\begin{steps}
+\textbf{1}\ そのまま代入すると $\dfrac00$ になることを確認する\\
+\textbf{2}\ 因数分解して約分する\\
+\textbf{3}\ 代入する
+\end{steps}
 (1)\ $x\neq2$ では $\dfrac{x^2-4}{x-2}=\dfrac{(x+2)(x-2)}{x-2}=x+2$ だから\\
 \hspace*{1.5em}$\displaystyle\lim_{x\to2}\frac{x^2-4}{x-2}=\lim_{x\to2}(x+2)=4$\\[2pt]
 (2)\ $x^3-1=(x-1)(x^2+x+1)$，$x^2-1=(x-1)(x+1)$ だから\\
@@ -2547,6 +2635,11 @@ $2^3=8<10$ の両辺の常用対数をとって\\
 \ans{82}{極限（Ⅱ）}
 \begin{kai}
 \housin{\point{分母 $\to0$ のとき極限値が存在するなら，分子 $\to0$}（必要条件）．これで $a,\ b$ の関係を出し，約分して極限値を計算する．}
+\begin{steps}
+\textbf{1}\ 分母 $\to0$ なら分子 $\to0$ が必要\\
+\textbf{2}\ $a,\ b$ の関係を出して約分する\\
+\textbf{3}\ 極限値の条件から値を決める
+\end{steps}
 $\displaystyle\lim_{x\to1}(x-1)=0$ だから，極限値が存在するためには\quad $\displaystyle\lim_{x\to1}(x^2+ax+b)=1+a+b=0$\\
 \hspace*{1.5em}（もし分子 $\to c\neq0$ なら，$\dfrac{c}{0}$ の形で発散してしまう．）\\
 よって\quad $b=-a-1$\\[2pt]
@@ -2559,15 +2652,25 @@ $\displaystyle\lim_{x\to1}(x-1)=0$ だから，極限値が存在するために
 \ans{83}{導関数}
 \begin{kai}
 \housin{導関数の定義 \point{$f'(x)=\displaystyle\lim_{h\to0}\frac{f(x+h)-f(x)}{h}$}．計算では $(x^n)'=nx^{n-1}$ を使い，積の形は\point{展開してから}微分する．}
+\begin{steps}
+\textbf{1}\ 定義の式に当てはめて $h$ で約分し，$h\to0$\\
+\textbf{2}\ 積の形は展開してから微分する
+\end{steps}
 (1)\ $(x+h)^3-x^3=x^3+3x^2h+3xh^2+h^3-x^3=3x^2h+3xh^2+h^3$ だから\\
+\kousiki[定義]{$f'(x)=\displaystyle\lim_{h\to0}\frac{f(x+h)-f(x)}{h}$}
 \hspace*{1.5em}$f'(x)=\displaystyle\lim_{h\to0}\frac{3x^2h+3xh^2+h^3}{h}=\lim_{h\to0}(3x^2+3xh+h^2)=3x^2$\\[2pt]
 (2)\ 展開して\quad $y=2x^3+6x-x^2-3=2x^3-x^2+6x-3$\\
+\kousiki[定理]{$(x^n)'=nx^{n-1}$}
 \hspace*{1.5em}$y'=2\cdot3x^2-2x+6=6x^2-2x+6$
 \end{kai}
 
 \ans{84}{微分係数}
 \begin{kai}
 \housin{\point{$f'(a)=\displaystyle\lim_{h\to0}\frac{f(a+h)-f(a)}{h}$}．分子を展開して $h$ でくくり，約分してから $h\to0$ とする．}
+\begin{steps}
+\textbf{1}\ $f(2+h)-f(2)$ を計算する\\
+\textbf{2}\ $h$ で割って $h\to0$ とする
+\end{steps}
 $f(2)=8-4=4$\\
 $f(2+h)=(2+h)^3-2(2+h)=8+12h+6h^2+h^3-4-2h=4+10h+6h^2+h^3$\\
 よって\quad $f(2+h)-f(2)=10h+6h^2+h^3$\\[2pt]
@@ -2578,6 +2681,11 @@ $f'(2)=\displaystyle\lim_{h\to0}\frac{10h+6h^2+h^3}{h}=\lim_{h\to0}(10+6h+h^2)=1
 \ans{85}{平均変化率と微分係数}
 \begin{kai}
 \housin{\point{平均変化率は $\dfrac{f(b)-f(a)}{b-a}$}（2点を結ぶ直線の傾き），その $h\to0$ の極限が微分係数（接線の傾き）．}
+\begin{steps}
+\textbf{1}\ 平均変化率 $\dfrac{f(b)-f(a)}{b-a}$ を計算する\\
+\textbf{2}\ $h\to0$ で微分係数\\
+\textbf{3}\ (2)は $f'(c)$ と等しくおく
+\end{steps}
 (1)\ $f(1)=2$，\quad $f(1+h)=(1+h)^2+(1+h)=2+3h+h^2$\\
 \hspace*{1.5em}平均変化率は\quad $\dfrac{f(1+h)-f(1)}{(1+h)-1}=\dfrac{3h+h^2}{h}=3+h$\\
 \hspace*{1.5em}$f'(1)=\displaystyle\lim_{h\to0}(3+h)=3$\\[2pt]
@@ -2603,7 +2711,13 @@ $f'(2)=\displaystyle\lim_{h\to0}\frac{10h+6h^2+h^3}{h}=\lim_{h\to0}(10+6h+h^2)=1
 \ans{86}{接線（Ⅰ）}
 \begin{kai}
 \housin{\point{曲線 $y=f(x)$ 上の点 $(a,\ f(a))$ における接線は $y-f(a)=f'(a)(x-a)$}．法線は接線に垂直なので傾きは $-\dfrac{1}{f'(a)}$．}
+\begin{steps}
+\textbf{1}\ $f'(a)$ で接線の傾きを求める\\
+\textbf{2}\ 接線は $y-f(a)=f'(a)(x-a)$\\
+\textbf{3}\ 法線は傾き $-\dfrac1{f'(a)}$
+\end{steps}
 $y'=3x^2-3$．$x=2$ のとき $y'=12-3=9$．\\[2pt]
+\kousiki[定理]{接線\quad $y-f(a)=f'(a)(x-a)$}
 接線：傾き9で点 $(2,\ 2)$ を通るので\quad $y-2=9(x-2)$，\quad $y=9x-16$\\[2pt]
 法線：傾きは $-\dfrac19$（傾きの積が $-1$）．\quad $y-2=-\dfrac19(x-2)$，\quad $y=-\dfrac19x+\dfrac{20}9$
 \begin{center}
@@ -2622,6 +2736,11 @@ $y'=3x^2-3$．$x=2$ のとき $y'=12-3=9$．\\[2pt]
 \ans{87}{接線（Ⅱ）}
 \begin{kai}
 \housin{曲線外の点からの接線は，\point{接点を $(t,\ f(t))$ とおいて接線の式をつくり，それが与えられた点を通る条件}から $t$ を求める．}
+\begin{steps}
+\textbf{1}\ 接点を $(t,\ f(t))$ とおいて接線の式をつくる\\
+\textbf{2}\ 与えられた点を通る条件から $t$ を求める\\
+\textbf{3}\ $t$ ごとに接線を答える
+\end{steps}
 $y'=2x$．接点を $(t,\ t^2)$ とすると，接線は\\
 \hspace*{1.5em}$y-t^2=2t(x-t)$，\quad $y=2tx-t^2$ ……①\\
 ①が点 $(1,\ -3)$ を通るので\quad $-3=2t-t^2$，\quad $t^2-2t-3=0$，\quad $(t-3)(t+1)=0$\\
@@ -2647,6 +2766,10 @@ $y'=2x$．接点を $(t,\ t^2)$ とすると，接線は\\
 \ans{88}{関数決定（Ⅰ）}
 \begin{kai}
 \housin{$f'(x)$ を求め，与えられた3つの条件を\point{$a,\ b,\ c$ の連立方程式}にする．}
+\begin{steps}
+\textbf{1}\ $f'(x)$ を求める\\
+\textbf{2}\ 条件を $a,\ b,\ c$ の連立方程式にする
+\end{steps}
 $f'(x)=2ax+b$\\
 $f'(0)=-3$ より\quad $b=-3$\\
 $f'(1)=1$ より\quad $2a+b=1$，\quad $2a=4$，\quad $a=2$\\
@@ -2657,6 +2780,11 @@ $f(1)=2$ より\quad $a+b+c=2$，\quad $2-3+c=2$，\quad $c=3$\\[2pt]
 \ans{89}{3次関数のグラフ}
 \begin{kai}
 \housin{$y'$ を因数分解して $y'=0$ となる $x$ を求め，\point{増減表}をつくる．$y'$ の符号が $+$ から $-$ に変わる点で極大，$-$ から $+$ で極小．}
+\begin{steps}
+\textbf{1}\ $y'$ を因数分解して $y'=0$ となる $x$ を求める\\
+\textbf{2}\ 増減表をつくる\\
+\textbf{3}\ 極値と $y$ 切片を求めてグラフをかく
+\end{steps}
 \begin{minipage}[t]{0.58\linewidth}
 $y'=3x^2-6x-9=3(x+1)(x-3)$\\[2pt]
 \renewcommand{\arraystretch}{1.1}
@@ -2685,6 +2813,11 @@ $y$ 切片は5．グラフは右図．
 \ans{90}{共通接線}
 \begin{kai}
 \housin{求める直線を $y=mx+n$ とおき，\point{2つの放物線それぞれと連立した2次方程式がともに重解をもつ（判別式 $=0$）}条件を立てる．}
+\begin{steps}
+\textbf{1}\ 直線を $y=mx+n$ とおく\\
+\textbf{2}\ 2つの放物線それぞれと連立して判別式 $=0$\\
+\textbf{3}\ $m,\ n$ の連立方程式を解く
+\end{steps}
 $y=x^2$ と $y=mx+n$ から\quad $x^2-mx-n=0$\\
 \hspace*{1.5em}重解をもつ条件：$D_1=m^2+4n=0$ ……①\\
 $y=-x^2+4x-4$ と $y=mx+n$ から\quad $x^2+(m-4)x+n+4=0$\\
@@ -2713,6 +2846,11 @@ $y=-x^2+4x-4$ と $y=mx+n$ から\quad $x^2+(m-4)x+n+4=0$\\
 \ans{91}{関数決定（Ⅱ）}
 \begin{kai}
 \housin{\point{$x=\alpha$ で極値をとるなら $f'(\alpha)=0$}（必要条件）．係数を求めたら，\point{本当にその点で極大・極小になるかを増減で確かめる}（十分性）．}
+\begin{steps}
+\textbf{1}\ 極値をとる $x$ で $f'(x)=0$（必要条件）\\
+\textbf{2}\ 係数を求める\\
+\textbf{3}\ 増減を調べて本当に極大・極小になるか確かめる（十分性）
+\end{steps}
 $f'(x)=3x^2+2ax+b$\\
 $x=-1,\ 1$ で極値をとるので\quad $f'(-1)=3-2a+b=0$，\quad $f'(1)=3+2a+b=0$\\
 2式を引いて $4a=0$，$a=0$．よって $b=-3$．\\
@@ -2738,8 +2876,13 @@ $a=0$，$b=-3$，$c=3$，\quad 極小値 $f(1)=1-3+3=1$
 \ans{92}{極値をもつための条件}
 \begin{kai}
 \housin{3次関数が極値をもつ ⇔ \point{$f'(x)$ の符号が変わる点がある ⇔ $f'(x)=0$ が異なる2つの実数解をもつ}．重解のときは符号が変わらないので極値をもたない．}
+\begin{steps}
+\textbf{1}\ $f'(x)=0$ が異なる2つの実数解をもつ条件を立てる\\
+\textbf{2}\ 判別式 $>0$ を解く
+\end{steps}
 $f'(x)=3x^2+2ax+3$\\
 $f'(x)=0$ が異なる2つの実数解をもつ条件は\quad $\dfrac D4=a^2-3\cdot3=a^2-9>0$\\
+\kousiki[性質]{3次関数が極値をもつ ⇔ $f'(x)=0$ が異なる2つの実数解をもつ}
 $(a+3)(a-3)>0$ より\quad $a<-3,\ 3<a$\\
 \point{$D\geqq0$ としない．$D=0$ のとき $f'(x)\geqq0$ で単調増加になり，極値をもたない}
 \end{kai}
@@ -2747,6 +2890,11 @@ $(a+3)(a-3)>0$ より\quad $a<-3,\ 3<a$\\
 \ans{93}{最大・最小}
 \begin{kai}
 \housin{増減を調べ，\point{極値と区間の端点の値をすべて比べる}．}
+\begin{steps}
+\textbf{1}\ 増減表をつくる\\
+\textbf{2}\ 極値と区間の端の値をすべて求める\\
+\textbf{3}\ 比べて最大・最小を決める
+\end{steps}
 $f'(x)=3x^2-12x+9=3(x^2-4x+3)=3(x-1)(x-3)$\\
 $0\leqq x\leqq4$ での増減：$0\leqq x<1$ で増加，$1<x<3$ で減少，$3<x\leqq4$ で増加．\\
 \hspace*{1.5em}$f(0)=0$，\quad $f(1)=1-6+9=4$（極大），\quad $f(3)=27-54+27=0$（極小），\quad $f(4)=64-96+36=4$\\[2pt]
@@ -2773,6 +2921,11 @@ $0\leqq x\leqq4$ での増減：$0\leqq x<1$ で増加，$1<x<3$ で減少，$3<
 \ans{94}{最大値・最小値の図形への応用}
 \begin{kai}
 \housin{容積 $V$ を $x$ の式で表し，$x$ の動く範囲で増減表をかいて最大値を求める．}
+\begin{steps}
+\textbf{1}\ 容積を $x$ の式で表し，$x$ の範囲を決める\\
+\textbf{2}\ 微分して増減表をつくる\\
+\textbf{3}\ 最大値を求める
+\end{steps}
 箱の底面は1辺 $12-2x$ の正方形，高さは $x$ だから\quad $V=x(12-2x)^2$\\
 \point{変数の範囲}\quad $x>0$ かつ $12-2x>0$ より\quad $0<x<6$\\[2pt]
 $V'=(12-2x)^2+x\cdot2(12-2x)\cdot(-2)=(12-2x)\{(12-2x)-4x\}=(12-2x)(12-6x)=12(6-x)(2-x)$\\
@@ -2805,6 +2958,11 @@ $V(2)=2\cdot(12-4)^2=2\cdot64=128$\\
 \ans{95}{微分法の方程式への応用}
 \begin{kai}
 \housin{\point{定数 $a$ を分離して $x^3-3x=a$ とし，$y=x^3-3x$ のグラフと直線 $y=a$ の共有点の個数}を調べる．グラフは $a$ によらず固定なので考えやすい．}
+\begin{steps}
+\textbf{1}\ 定数 $a$ を分離して $f(x)=a$ にする\\
+\textbf{2}\ $y=f(x)$ のグラフをかく\\
+\textbf{3}\ 直線 $y=a$ を動かして共有点の個数を数える
+\end{steps}
 $f(x)=x^3-3x$ とすると\quad $f'(x)=3x^2-3=3(x+1)(x-1)$\\
 $x=-1$ で極大値 $f(-1)=-1+3=2$，\quad $x=1$ で極小値 $f(1)=1-3=-2$\\
 $x\to\pm\infty$ で $f(x)\to\pm\infty$．\\[2pt]
@@ -2828,6 +2986,11 @@ $x\to\pm\infty$ で $f(x)\to\pm\infty$．\\[2pt]
 \ans{96}{接線の本数}
 \begin{kai}
 \housin{接点を $(t,\ f(t))$ とおいて接線が点 $(2,\ b)$ を通る条件を $t$ の方程式にする．\point{3次関数では接点が異なれば接線も異なるので，$t$ の実数解の個数＝接線の本数}．あとは類題95と同じく定数を分離する．}
+\begin{steps}
+\textbf{1}\ 接点を $(t,\ f(t))$ とおき，点 $(2,\ b)$ を通る条件を $t$ の方程式にする\\
+\textbf{2}\ （$t$ の実数解の個数）＝（接線の本数）\\
+\textbf{3}\ 定数を分離してグラフと直線の交点の個数を調べる
+\end{steps}
 $y'=3x^2-3$．接点を $(t,\ t^3-3t)$ とすると接線は\\
 \hspace*{1.5em}$y=(3t^2-3)(x-t)+t^3-3t$\\
 これが点 $(2,\ b)$ を通るので\\
@@ -2853,6 +3016,11 @@ $y=g(t)$ のグラフと直線 $y=b$ が異なる3点で交わる条件は\quad 
 \ans{97}{微分法の不等式への応用（Ⅰ）}
 \begin{kai}
 \housin{\point{(左辺)$-$(右辺)$=f(x)$ とおき，$x\geqq0$ での $f(x)$ の最小値が0以上}であることを示す．}
+\begin{steps}
+\textbf{1}\ （左辺）$-$（右辺）$=f(x)$ とおく\\
+\textbf{2}\ 増減表で範囲内の最小値を求める\\
+\textbf{3}\ 最小値 $\geqq0$ を示す
+\end{steps}
 $f(x)=x^3+4-3x^2=x^3-3x^2+4$ とすると\quad $f'(x)=3x^2-6x=3x(x-2)$\\
 $x\geqq0$ での増減：$0<x<2$ で $f'(x)<0$（減少），$x>2$ で $f'(x)>0$（増加）．\\
 よって $x\geqq0$ では，$x=2$ で最小値 $f(2)=8-12+4=0$ をとる．\\[2pt]
@@ -2876,6 +3044,10 @@ $x\geqq0$ での増減：$0<x<2$ で $f'(x)<0$（減少），$x>2$ で $f'(x)>0$
 \ans{98}{微分法の不等式への応用（Ⅱ）}
 \begin{kai}
 \housin{「範囲内のすべての $x$ で $f(x)\geqq0$」 ⇔ \point{範囲内での $f(x)$ の最小値 $\geqq0$}．増減表から最小値を求める．}
+\begin{steps}
+\textbf{1}\ $f(x)$ の範囲内での最小値を求める\\
+\textbf{2}\ （最小値）$\geqq0$ を解く
+\end{steps}
 $f(x)=x^3-3x+a$ とすると\quad $f'(x)=3x^2-3=3(x+1)(x-1)$\\
 $x\geqq0$ での増減：$0<x<1$ で減少，$x>1$ で増加．\\
 よって $x\geqq0$ での最小値は\quad $f(1)=1-3+a=a-2$\\[2pt]
@@ -2895,8 +3067,13 @@ $x\geqq0$ での増減：$0<x<1$ で減少，$x>1$ で増加．\\
 \ans{99}{不定積分（Ⅰ）}
 \begin{kai}
 \housin{\point{$\displaystyle\int x^n\,dx=\frac{x^{n+1}}{n+1}+C$}．積の形は\point{展開してから}積分する．}
+\begin{steps}
+\textbf{1}\ 積の形は展開する\\
+\textbf{2}\ 各項を積分して積分定数 $C$ をつける
+\end{steps}
 （$C$ は積分定数）\\
 (1)\ $\displaystyle\int(3x^2-4x+1)\,dx=3\cdot\frac{x^3}3-4\cdot\frac{x^2}2+x+C=x^3-2x^2+x+C$\\[2pt]
+\kousiki[定理]{$\displaystyle\int x^n\,dx=\frac{x^{n+1}}{n+1}+C$}
 (2)\ $(2x+1)(x-3)=2x^2-6x+x-3=2x^2-5x-3$ だから\\
 \hspace*{1.5em}$\displaystyle\int(2x^2-5x-3)\,dx=\frac23x^3-\frac52x^2-3x+C$\\
 \hspace*{1.5em}（微分してもとの式にもどることで検算できる．）
@@ -2905,6 +3082,11 @@ $x\geqq0$ での増減：$0<x<1$ で減少，$x>1$ で増加．\\
 \ans{100}{不定積分（Ⅱ）}
 \begin{kai}
 \housin{(1)は不定積分で $F(x)$ を求め，\point{条件 $F(1)=3$ で積分定数を決める}．(2)は\point{$(ax+b)^n$ の形のまま積分する公式}を使う（展開してもよい）．}
+\begin{steps}
+\textbf{1}\ 不定積分で $F(x)$ を求める\\
+\textbf{2}\ 条件から積分定数を決める\\
+\textbf{3}\ (2)は $(ax+b)^n$ の積分公式を使う
+\end{steps}
 (1)\ $F(x)=\displaystyle\int(6x^2-2x)\,dx=2x^3-x^2+C$\\
 \hspace*{1.5em}$F(1)=2-1+C=1+C=3$ より\quad $C=2$\\
 \hspace*{1.5em}$F(x)=2x^3-x^2+2$\\[2pt]
@@ -2916,8 +3098,13 @@ $x\geqq0$ での増減：$0<x<1$ で減少，$x>1$ で増加．\\
 \ans{101}{定積分}
 \begin{kai}
 \housin{原始関数 $F(x)$ を求めて $\displaystyle\int_a^bf(x)\,dx=F(b)-F(a)$．区間が $-a$ から $a$ なら\point{奇数次の項は0，偶数次の項は $2\displaystyle\int_0^a$} で計算が楽になる．}
+\begin{steps}
+\textbf{1}\ 原始関数を求めて上端・下端を代入する\\
+\textbf{2}\ $-a$ から $a$ は奇数次の項が0，偶数次の項は2倍
+\end{steps}
 (1)\ $\displaystyle\int_0^3(x^2-2x+3)\,dx=\left[\frac{x^3}3-x^2+3x\right]_0^3=(9-9+9)-0=9$\\[2pt]
 (2)\ $x^3$，$-x$ は奇関数（グラフが原点対称）なので，$-2$ から $2$ までの積分は0．\\
+\kousiki[性質]{$\displaystyle\int_{-a}^ax^{\text{奇数}}\,dx=0$，\quad $\displaystyle\int_{-a}^ax^{\text{偶数}}\,dx=2\int_0^ax^{\text{偶数}}\,dx$}
 \hspace*{1.5em}$3x^2$，$1$ は偶関数（グラフが $y$ 軸対称）なので，$0$ から $2$ までの積分の2倍．\\
 \hspace*{1.5em}$\displaystyle\int_{-2}^{2}(x^3+3x^2-x+1)\,dx=2\int_0^2(3x^2+1)\,dx=2\Bigl[x^3+x\Bigr]_0^2=2(8+2)=20$
 \end{kai}
@@ -2925,6 +3112,11 @@ $x\geqq0$ での増減：$0<x<1$ で減少，$x>1$ で増加．\\
 \ans{102}{絶対値記号のついた関数の定積分}
 \begin{kai}
 \housin{\point{絶対値の中身の符号が変わる点で積分区間を分け}，絶対値をはずしてから積分する．}
+\begin{steps}
+\textbf{1}\ 絶対値の中身の符号が変わる点で区間を分ける\\
+\textbf{2}\ 絶対値をはずして積分する\\
+\textbf{3}\ 足し合わせる
+\end{steps}
 (1)\ $|x-1|=\begin{cases}1-x & (0\leqq x\leqq1)\\ x-1 & (1\leqq x\leqq3)\end{cases}$\\[2pt]
 \hspace*{1.5em}$\displaystyle\int_0^3|x-1|\,dx=\int_0^1(1-x)\,dx+\int_1^3(x-1)\,dx=\left[x-\frac{x^2}2\right]_0^1+\left[\frac{x^2}2-x\right]_1^3=\frac12+2=\frac52$\\
 \hspace*{1.5em}（グラフで考えると，2つの直角二等辺三角形の面積 $\dfrac12+2$．）\\[2pt]
@@ -2955,6 +3147,11 @@ $x\geqq0$ での増減：$0<x<1$ で減少，$x>1$ で増加．\\
 \ans{103}{定積分で表された関数（Ⅰ）}
 \begin{kai}
 \housin{\point{上端・下端が定数の定積分は定数なので $k$ とおく}．$f(x)$ を $k$ で表し，それを $k$ の定義式に代入して $k$ の方程式を解く．}
+\begin{steps}
+\textbf{1}\ 定積分（定数）を $k$ とおく\\
+\textbf{2}\ $f(x)$ を $k$ で表し，$k$ の定義式に代入する\\
+\textbf{3}\ $k$ の方程式を解く
+\end{steps}
 $\displaystyle k=\int_0^1f(t)\,dt$ とおくと\quad $f(x)=x^2+2k$\\
 これを $k$ の式に代入して\\
 \hspace*{1.5em}$\displaystyle k=\int_0^1(t^2+2k)\,dt=\left[\frac{t^3}3+2kt\right]_0^1=\frac13+2k$\\
@@ -2966,7 +3163,12 @@ $f(x)=x^2-\dfrac23$\\
 \ans{104}{定積分で表された関数（Ⅱ）}
 \begin{kai}
 \housin{\point{$\dfrac{d}{dx}\displaystyle\int_a^xf(t)\,dt=f(x)$} なので，両辺を $x$ で微分すると $f(x)$ が求まる．\point{$x=a$ を代入すると左辺は0}になり，$a$ が求まる．}
+\begin{steps}
+\textbf{1}\ 両辺を $x$ で微分して $f(x)$ を求める\\
+\textbf{2}\ $x=a$ を代入して $a$ を求める
+\end{steps}
 両辺を $x$ で微分して\quad $f(x)=2x-3$\\[2pt]
+\kousiki[定理]{$\dfrac{d}{dx}\displaystyle\int_a^xf(t)\,dt=f(x)$}
 与式に $x=a$ を代入すると，左辺は $\displaystyle\int_a^af(t)\,dt=0$ だから\\
 \hspace*{1.5em}$0=a^2-3a+2=(a-1)(a-2)$\quad より\quad $a=1,\ 2$\\[2pt]
 よって\quad $f(x)=2x-3$，\quad $a=1,\ 2$\\
@@ -2976,6 +3178,11 @@ $f(x)=x^2-\dfrac23$\\
 \ans{105}{面積（Ⅰ）}
 \begin{kai}
 \housin{$x$ 軸との交点を求めて積分区間を決める．\point{曲線が $x$ 軸より下にある部分の面積は $-\displaystyle\int f(x)\,dx$}．}
+\begin{steps}
+\textbf{1}\ $x$ 軸との交点を求める\\
+\textbf{2}\ グラフが $x$ 軸より下なら $-\int$\\
+\textbf{3}\ 積分する（$\dfrac16$ 公式も使える）
+\end{steps}
 \begin{center}
 \begin{tikzpicture}[x=10mm,y=10mm]
 \fill[blue!15] plot[domain=0:2,samples=60] (\x,{0}) -- plot[domain=2:0,samples=60] (\x,{(\x)^2-2*\x}) -- cycle;
@@ -2988,12 +3195,18 @@ $f(x)=x^2-\dfrac23$\\
 $x^2-2x=x(x-2)=0$ より，$x$ 軸との交点は $x=0,\ 2$．\\
 $0\leqq x\leqq2$ で $x^2-2x\leqq0$（グラフは $x$ 軸より下）だから\\[2pt]
 $S=-\displaystyle\int_0^2(x^2-2x)\,dx=-\left[\frac{x^3}3-x^2\right]_0^2=-\left(\frac83-4\right)=\frac43$\\[2pt]
+\kousiki[定理]{$\displaystyle\int_\alpha^\beta(x-\alpha)(x-\beta)\,dx=-\frac16(\beta-\alpha)^3$}
 （公式 $\displaystyle\int_\alpha^\beta(x-\alpha)(x-\beta)\,dx=-\frac16(\beta-\alpha)^3$ を使うと $S=\dfrac16\cdot2^3=\dfrac43$．）
 \end{kai}
 
 \ans{106}{面積（Ⅱ）}
 \begin{kai}
 \housin{交点の $x$ 座標を求め，\point{(上の式)$-$(下の式) を交点から交点まで積分}する．放物線と直線で囲まれた部分は $\dfrac16$ 公式が使える．}
+\begin{steps}
+\textbf{1}\ 交点の $x$ 座標を求める\\
+\textbf{2}\ （上の式）$-$（下の式）を交点から交点まで積分する\\
+\textbf{3}\ $\dfrac16$ 公式で計算する
+\end{steps}
 \begin{center}
 \begin{tikzpicture}[x=8mm,y=5mm]
 \fill[blue!15] plot[domain=-1:2,samples=60] (\x,{\x+2}) -- plot[domain=2:-1,samples=60] (\x,{(\x)^2}) -- cycle;
@@ -3016,6 +3229,11 @@ $S=\displaystyle\int_{-1}^2\{(x+2)-x^2\}\,dx=-\int_{-1}^2(x+1)(x-2)\,dx$\\[2pt]
 \ans{107}{面積（Ⅲ）}
 \begin{kai}
 \housin{交点を求め，(上の式)$-$(下の式) を積分する．差が2次式になるので\point{$\dfrac16$ 公式}が使える．}
+\begin{steps}
+\textbf{1}\ 交点の $x$ 座標を求める\\
+\textbf{2}\ （上の式）$-$（下の式）を積分する\\
+\textbf{3}\ $\dfrac16$ 公式で計算する
+\end{steps}
 \begin{center}
 \begin{tikzpicture}[x=9mm,y=6mm]
 \fill[blue!15] plot[domain=0:2,samples=60] (\x,{-(\x)^2+4*\x}) -- plot[domain=2:0,samples=60] (\x,{(\x)^2}) -- cycle;
@@ -3037,6 +3255,11 @@ $S=\displaystyle\int_0^2\{(-x^2+4x)-x^2\}\,dx=\int_0^2(-2x^2+4x)\,dx=-2\int_0^2x
 \ans{108}{面積（Ⅳ）}
 \begin{kai}
 \housin{2本の接線の式と交点を求める．\point{接線の交点で積分区間を分ける}．放物線と接線の差は $(x-\text{接点})^2$ の形になる．}
+\begin{steps}
+\textbf{1}\ 2本の接線の式と交点を求める\\
+\textbf{2}\ 接線の交点で積分区間を分ける\\
+\textbf{3}\ （放物線）$-$（接線）$=(x-\text{接点})^2$ を積分する
+\end{steps}
 $y'=2x$．\\
 $\ell_1$：点 $(-1,\ 1)$ で傾き $-2$ だから\quad $y=-2(x+1)+1=-2x-1$\\
 $\ell_2$：点 $(2,\ 4)$ で傾き $4$ だから\quad $y=4(x-2)+4=4x-4$\\
@@ -3065,6 +3288,11 @@ $S=\displaystyle\int_{-1}^{\frac12}(x+1)^2\,dx+\int_{\frac12}^2(x-2)^2\,dx=\left
 \ans{109}{面積（Ⅴ）}
 \begin{kai}
 \housin{接線の式を求め，曲線との交点を求める．\point{接点では重解になるので $(x-1)^2$ を因数にもつ}ことを使うと因数分解が楽．}
+\begin{steps}
+\textbf{1}\ 接線の式を求める\\
+\textbf{2}\ 接点で重解になることを使って交点を求める\\
+\textbf{3}\ （上の式）$-$（下の式）を積分する
+\end{steps}
 \begin{center}
 \begin{tikzpicture}[x=8mm,y=6mm]
 \fill[blue!15] plot[domain=-2:1,samples=60] (\x,{(\x)^3-3*\x}) -- plot[domain=1:-2,samples=60] (\x,{-2}) -- cycle;
@@ -3090,6 +3318,11 @@ $S=\displaystyle\int_{-2}^1\{(x^3-3x)-(-2)\}\,dx=\int_{-2}^1(x^3-3x+2)\,dx=\left
 \ans{110}{面積（Ⅵ）}
 \begin{kai}
 \housin{全体の面積を求め，\point{直線 $y=mx$ と放物線で囲まれた部分の面積が全体の半分}になる条件を立てる．どちらも $\dfrac16$ 公式で計算できる．}
+\begin{steps}
+\textbf{1}\ 全体の面積を求める\\
+\textbf{2}\ 直線と放物線で囲まれた部分の面積を $m$ で表す\\
+\textbf{3}\ 全体の半分とおいて $m$ を求める
+\end{steps}
 \begin{center}
 \begin{tikzpicture}[x=13mm,y=13mm]
 \fill[blue!8] plot[domain=0:2,samples=60] (\x,{2*\x-(\x)^2}) -- plot[domain=2:0,samples=60] (\x,{0}) -- cycle;\fill[blue!25] plot[domain=0:1.59,samples=60] (\x,{2*\x-(\x)^2}) -- plot[domain=1.59:0,samples=60] (\x,{0.41*\x}) -- cycle;
