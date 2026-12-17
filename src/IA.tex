@@ -9,6 +9,7 @@
 \usepackage{needspace}
 \usepackage{multicol}
 \usepackage[most]{tcolorbox}
+\usepackage{varwidth}
 
 \newtcolorbox{kai}{enhanced,breakable,colback=white,colframe=black,boxrule=0pt,
   borderline west={0.8pt}{0pt}{black},arc=0pt,left=8pt,right=0pt,top=2pt,bottom=2pt,
@@ -27,9 +28,11 @@
 % 方針（アプリでは問題文の下の「方針」ボタンで開く）
 \newcommand{\housin}[1]{\textbf{方針}\quad #1\par\vspace{2pt}}
 % 定義・性質・定理・解法の枠（使う式の直後に置く）
-\newcommand{\kousiki}[2][定理]{\par\hspace*{2em}\tcbox[enhanced,colback=yellow!3,colframe=black!55,boxrule=0.4pt,arc=1pt,
+\newcommand{\kousiki}[2][定理]{\par\hspace*{2em}\begin{minipage}{\dimexpr\linewidth-2em\relax}%
+  \tcbox[enhanced,colback=yellow!3,colframe=black!55,boxrule=0.4pt,arc=1pt,
   borderline={0.4pt}{0pt}{black!55,dashed},frame hidden,left=5pt,right=5pt,top=2pt,bottom=2pt,
-  nobeforeafter,tcbox raise base]{\small{\sffamily\bfseries\scriptsize\color{orange!50!black}#1}\quad #2}\par\vspace{2pt}}
+  nobeforeafter,tcbox width=auto limited]{\small{\sffamily\bfseries\scriptsize\color{orange!50!black}#1}\quad #2}%
+  \end{minipage}\par\vspace{2pt}}
 
 \pagestyle{fancy}
 \fancyhf{}

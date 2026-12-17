@@ -9,6 +9,7 @@
 \usepackage{needspace}
 \usepackage{multicol}
 \usepackage[most]{tcolorbox}
+\usepackage{varwidth}
 
 \newtcolorbox{kai}{enhanced,breakable,colback=white,colframe=black,boxrule=0pt,
   borderline west={0.8pt}{0pt}{black},arc=0pt,left=8pt,right=0pt,top=2pt,bottom=2pt,
@@ -27,9 +28,11 @@
 % 方針（アプリでは問題文の下の「方針」ボタンで開く）
 \newcommand{\housin}[1]{\textbf{方針}\quad #1\par\vspace{2pt}}
 % 定義・性質・定理・解法の枠（使う式の直後に置く）
-\newcommand{\kousiki}[2][定理]{\par\hspace*{2em}\tcbox[enhanced,colback=yellow!3,colframe=black!55,boxrule=0.4pt,arc=1pt,
+\newcommand{\kousiki}[2][定理]{\par\hspace*{2em}\begin{minipage}{\dimexpr\linewidth-2em\relax}%
+  \tcbox[enhanced,colback=yellow!3,colframe=black!55,boxrule=0.4pt,arc=1pt,
   borderline={0.4pt}{0pt}{black!55,dashed},frame hidden,left=5pt,right=5pt,top=2pt,bottom=2pt,
-  nobeforeafter,tcbox raise base]{\small{\sffamily\bfseries\scriptsize\color{orange!50!black}#1}\quad #2}\par\vspace{2pt}}
+  nobeforeafter,tcbox width=auto limited]{\small{\sffamily\bfseries\scriptsize\color{orange!50!black}#1}\quad #2}%
+  \end{minipage}\par\vspace{2pt}}
 
 \pagestyle{fancy}
 \fancyhf{}
@@ -870,7 +873,12 @@ $P(0\leqq Z\leqq1)=0.3413$，\ $P(0\leqq Z\leqq1.5)=0.4332$，\ $P(0\leqq Z\leqq
 \ans{1}{3次式の展開}
 \begin{kai}
 \housin{3次の展開公式 \point{$(a\pm b)^3=a^3\pm3a^2b+3ab^2\pm b^3$，\ $(a\pm b)(a^2\mp ab+b^2)=a^3\pm b^3$} を使う．組み合わせの順序を工夫する．}
+\begin{steps}
+\textbf{1}\ 式の形から使う公式を決める（$a,\ b$ に何を当てはめるか）\\
+\textbf{2}\ 掛ける順序を工夫して公式を使う
+\end{steps}
 (1)\ $a=2x$，$b=y$ として $(a-b)^3$ の公式を使う．\\
+\kousiki[定理]{$(a\pm b)^3=a^3\pm3a^2b+3ab^2\pm b^3$，\quad $(a\pm b)(a^2\mp ab+b^2)=a^3\pm b^3$}
 \hspace*{1.5em}$(2x-y)^3=(2x)^3-3(2x)^2y+3(2x)y^2-y^3=8x^3-12x^2y+6xy^2-y^3$\\[2pt]
 (2)\ \point{$(a+b)(a^2-ab+b^2)=a^3+b^3$}．$a^2-2a+4=a^2-a\cdot2+2^2$ だから\\
 \hspace*{1.5em}$(a+2)(a^2-2a+4)=a^3+2^3=a^3+8$\\[2pt]
@@ -881,7 +889,13 @@ $P(0\leqq Z\leqq1)=0.3413$，\ $P(0\leqq Z\leqq1.5)=0.4332$，\ $P(0\leqq Z\leqq
 \ans{2}{3次式の因数分解}
 \begin{kai}
 \housin{\point{$a^3\pm b^3=(a\pm b)(a^2\mp ab+b^2)$，\ $a^3\pm3a^2b+3ab^2\pm b^3=(a\pm b)^3$}．6乗は $(\ )^2$ と $(\ )^3$ のどちらとも見られる．}
+\begin{steps}
+\textbf{1}\ $(\ )^3$ の形を見つける\\
+\textbf{2}\ 3乗の和・差の公式または $(a\pm b)^3$ の形にあてはめる\\
+\textbf{3}\ 6乗はまず2乗の差と見る
+\end{steps}
 (1)\ $27x^3=(3x)^3$，$8=2^3$ だから\\
+\kousiki[定理]{$a^3\pm b^3=(a\pm b)(a^2\mp ab+b^2)$}
 \hspace*{1.5em}$27x^3-8=(3x)^3-2^3=(3x-2)\{(3x)^2+3x\cdot2+2^2\}=(3x-2)(9x^2+6x+4)$\\[2pt]
 (2)\ $x^3+3x^2(2y)+3x(2y)^2+(2y)^3$ の形なので\quad $(x+2y)^3$\\[2pt]
 (3)\ \point{まず2乗の差と見る}．$x^6-64=(x^3)^2-8^2=(x^3-8)(x^3+8)$\\
@@ -892,19 +906,30 @@ $P(0\leqq Z\leqq1)=0.3413$，\ $P(0\leqq Z\leqq1.5)=0.4332$，\ $P(0\leqq Z\leqq
 \ans{3}{パスカルの三角形}
 \begin{kai}
 \housin{パスカルの三角形は\point{両端が1，それ以外は左上と右上の数の和}．$n$ 段目の数が $(a+b)^n$ の係数（${}_n\mathrm C_0,\ {}_n\mathrm C_1,\ \cdots,\ {}_n\mathrm C_n$）になる．}
+\begin{steps}
+\textbf{1}\ 両端を1にし，左上と右上の和を書いて段を作る\\
+\textbf{2}\ 5段目の数を係数にして並べる
+\end{steps}
 \hspace*{1.5em}1段目：1\quad 1\\
 \hspace*{1.5em}2段目：1\quad 2\quad 1\\
 \hspace*{1.5em}3段目：1\quad 3\quad 3\quad 1\\
 \hspace*{1.5em}4段目：1\quad 4\quad 6\quad 4\quad 1\\
 \hspace*{1.5em}5段目：1\quad 5\quad 10\quad 10\quad 5\quad 1\quad （例：$10=4+6$，$5=1+4$）\\[2pt]
 5段目の数を係数として，$a$ の次数を5から1ずつ下げ，$b$ の次数を0から1ずつ上げて並べると\\
+\kousiki[性質]{パスカルの三角形の $n$ 段目の数は\quad ${}_n\mathrm C_0,\ {}_n\mathrm C_1,\ \cdots,\ {}_n\mathrm C_n$}
 \hspace*{1.5em}$(a+b)^5=a^5+5a^4b+10a^3b^2+10a^2b^3+5ab^4+b^5$
 \end{kai}
 
 \ans{4}{2項定理・多項定理}
 \begin{kai}
 \housin{\point{一般項を書いて，$x$ の指数から $r$ を決める}．2項定理の一般項は ${}_n\mathrm C_ra^{n-r}b^r$．3項なら多項定理 $\dfrac{n!}{p!\,q!\,r!}a^pb^qc^r$．}
+\begin{steps}
+\textbf{1}\ 一般項を書く\\
+\textbf{2}\ $x$ の指数の条件から $r$ を決める\\
+\textbf{3}\ 係数を計算する（文字についた係数も掛ける）
+\end{steps}
 (1)\ 一般項は\quad ${}_6\mathrm C_r(2x)^{6-r}(-1)^r={}_6\mathrm C_r\cdot2^{6-r}\cdot(-1)^r\cdot x^{6-r}$\\
+\kousiki[定理]{二項定理の一般項\quad ${}_n\mathrm C_ra^{n-r}b^r$，\quad 多項定理\quad $\dfrac{n!}{p!\,q!\,r!}a^pb^qc^r$\ \ $(p+q+r=n)$}
 \hspace*{1.5em}$x^4$ の項は $6-r=4$ より $r=2$．係数は\quad ${}_6\mathrm C_2\cdot2^4\cdot(-1)^2=15\cdot16=240$\\[2pt]
 (2)\ 一般項は\quad ${}_6\mathrm C_r(x^2)^{6-r}\left(-\dfrac2x\right)^r={}_6\mathrm C_r(-2)^r\cdot\dfrac{x^{12-2r}}{x^r}={}_6\mathrm C_r(-2)^rx^{12-3r}$\\
 \hspace*{1.5em}定数項は $12-3r=0$ より $r=4$．\quad ${}_6\mathrm C_4(-2)^4=15\cdot16=240$\\[2pt]
@@ -916,6 +941,11 @@ $P(0\leqq Z\leqq1)=0.3413$，\ $P(0\leqq Z\leqq1.5)=0.4332$，\ $P(0\leqq Z\leqq
 \ans{5}{整式のわり算}
 \begin{kai}
 \housin{整式の割り算は\point{次数の高い項から順に消していく}筆算で行う．\point{$A=(\text{わる式})\times(\text{商})+(\text{余り})$，余りの次数 $<$ わる式の次数}．}
+\begin{steps}
+\textbf{1}\ 次数の高い項から順に消していく筆算をする\\
+\textbf{2}\ 余りの次数がわる式より低くなったら終わり\\
+\textbf{3}\ $A=BQ+R$ で検算する
+\end{steps}
 (1)\ 筆算の手順：\\
 \hspace*{1.5em}$2x^3\div x^2=2x$．\quad $2x(x^2-x+2)=2x^3-2x^2+4x$ を引くと\quad $-x^2+0x-5$\\
 \hspace*{1.5em}$-x^2\div x^2=-1$．\quad $-1\cdot(x^2-x+2)=-x^2+x-2$ を引くと\quad $-x-3$\\
@@ -923,12 +953,17 @@ $P(0\leqq Z\leqq1)=0.3413$，\ $P(0\leqq Z\leqq1.5)=0.4332$，\ $P(0\leqq Z\leqq
 \hspace*{1.5em}商 $2x-1$，\quad 余り $-x-3$\\
 \hspace*{1.5em}（検算：$(x^2-x+2)(2x-1)+(-x-3)=2x^3-3x^2+5x-2-x-3=2x^3-3x^2+4x-5$）\\[2pt]
 (2)\ \point{$A=(\text{わる式})\times(\text{商})+(\text{余り})$}\\
+\kousiki[定理]{$A=BQ+R$\quad（$R$ の次数 $<$ $B$ の次数）}
 \hspace*{1.5em}$A=(x+2)(x^2-3)+5=x^3+2x^2-3x-6+5=x^3+2x^2-3x-1$
 \end{kai}
 
 \ans{6}{分数式の計算}
 \begin{kai}
 \housin{分数式の加減は\point{前から順に通分する}と，和と差の積で分母がまとまりやすい．乗除は\point{先に因数分解して約分}する．}
+\begin{steps}
+\textbf{1}\ 加減は前から順に通分する（和と差の積ができる組から）\\
+\textbf{2}\ 乗除は先に因数分解して約分する
+\end{steps}
 (1)\ $\dfrac1{x-1}-\dfrac1{x+1}=\dfrac{(x+1)-(x-1)}{(x-1)(x+1)}=\dfrac{2}{x^2-1}$\\[2pt]
 \hspace*{1.5em}$\dfrac2{x^2-1}-\dfrac2{x^2+1}=\dfrac{2(x^2+1)-2(x^2-1)}{(x^2-1)(x^2+1)}=\dfrac{4}{x^4-1}$\\[2pt]
 \hspace*{1.5em}\point{3つまとめて通分すると分子の計算が大変．和と差の積がつくれる組から通分する}\\[2pt]
@@ -941,6 +976,10 @@ $P(0\leqq Z\leqq1)=0.3413$，\ $P(0\leqq Z\leqq1.5)=0.4332$，\ $P(0\leqq Z\leqq
 \ans{7}{繁分数式の計算}
 \begin{kai}
 \housin{繁分数式は，(1)のように\point{内側から順に計算する}か，(2)のように\point{分母・分子に同じ式を掛けて分母を払う}．}
+\begin{steps}
+\textbf{1}\ 内側から順に計算する，または分母・分子に同じ式を掛けて分母を払う\\
+\textbf{2}\ 因数分解して約分する
+\end{steps}
 (1)\ \point{内側から計算する}\\
 \hspace*{1.5em}$1-\dfrac1x=\dfrac{x-1}x$\quad より\quad $\dfrac1{1-\frac1x}=\dfrac{x}{x-1}$\\[2pt]
 \hspace*{1.5em}$1-\dfrac x{x-1}=\dfrac{(x-1)-x}{x-1}=\dfrac{-1}{x-1}$\\[2pt]
@@ -952,7 +991,12 @@ $P(0\leqq Z\leqq1)=0.3413$，\ $P(0\leqq Z\leqq1.5)=0.4332$，\ $P(0\leqq Z\leqq
 \ans{8}{式の値}
 \begin{kai}
 \housin{$x\cdot\dfrac1x=1$ なので，$x+\dfrac1x$ を「和」，1を「積」とみて，\point{対称式の変形}を使う．}
+\begin{steps}
+\textbf{1}\ $x\cdot\dfrac1x=1$ を利用する\\
+\textbf{2}\ 2乗・3乗の展開式から求める式を取り出す
+\end{steps}
 (1)\ $\left(x+\dfrac1x\right)^2=x^2+2+\dfrac1{x^2}$ より\\
+\kousiki[定理]{$x^2+\dfrac1{x^2}=\left(x+\dfrac1x\right)^2-2$，\quad $x^3+\dfrac1{x^3}=\left(x+\dfrac1x\right)^3-3\left(x+\dfrac1x\right)$}
 \hspace*{1.5em}$x^2+\dfrac1{x^2}=\left(x+\dfrac1x\right)^2-2=16-2=14$\\[2pt]
 (2)\ $\left(x+\dfrac1x\right)^3=x^3+3x+\dfrac3x+\dfrac1{x^3}=x^3+\dfrac1{x^3}+3\left(x+\dfrac1x\right)$ より\\
 \hspace*{1.5em}$x^3+\dfrac1{x^3}=\left(x+\dfrac1x\right)^3-3\left(x+\dfrac1x\right)=64-12=52$\\[2pt]
@@ -963,6 +1007,11 @@ $P(0\leqq Z\leqq1)=0.3413$，\ $P(0\leqq Z\leqq1.5)=0.4332$，\ $P(0\leqq Z\leqq
 \ans{9}{比例式（Ⅰ）}
 \begin{kai}
 \housin{\point{比例式は $=k$ とおき，すべての文字を $k$ で表す}．分母・分子の $k$ は約分で消える．}
+\begin{steps}
+\textbf{1}\ 比例式を $=k$ とおく\\
+\textbf{2}\ すべての文字を $k$ で表して代入する\\
+\textbf{3}\ $k$ を約分する
+\end{steps}
 $\dfrac x2=\dfrac y3=\dfrac z4=k$ とおくと\quad $x=2k$，$y=3k$，$z=4k$\quad （$k\neq0$）\\[2pt]
 (1)\ $\dfrac{x+y+z}{x-y+z}=\dfrac{2k+3k+4k}{2k-3k+4k}=\dfrac{9k}{3k}=3$\\[2pt]
 (2)\ $xy=6k^2$，$yz=12k^2$，$zx=8k^2$，\quad $x^2+y^2+z^2=4k^2+9k^2+16k^2=29k^2$ だから\\
@@ -972,6 +1021,11 @@ $\dfrac x2=\dfrac y3=\dfrac z4=k$ とおくと\quad $x=2k$，$y=3k$，$z=4k$\qua
 \ans{10}{比例式（Ⅱ）}
 \begin{kai}
 \housin{分母を払って3式を辺々加える．\point{両辺を $a+b+c$ で割るときは，$a+b+c=0$ の場合を別に考える}．}
+\begin{steps}
+\textbf{1}\ 分母を払う\\
+\textbf{2}\ 3式を辺々加える\\
+\textbf{3}\ $a+b+c$ で割れるかどうかで場合分けする
+\end{steps}
 分母を払うと\quad $b+c=ak$ ……①，\quad $c+a=bk$ ……②，\quad $a+b=ck$ ……③\\
 （分母が0にならないので $a,\ b,\ c\neq0$．）\\
 ①＋②＋③より\quad $2(a+b+c)=k(a+b+c)$，\quad $(k-2)(a+b+c)=0$\\[2pt]
@@ -984,9 +1038,15 @@ $\dfrac x2=\dfrac y3=\dfrac z4=k$ とおくと\quad $x=2k$，$y=3k$，$z=4k$\qua
 \ans{11}{恒等式}
 \begin{kai}
 \housin{恒等式は\point{両辺の同じ次数の項の係数を比較する}（係数比較法）．または，\point{都合のよい値を代入して}必要条件を求め，恒等式になることを確かめる（数値代入法）．}
+\begin{steps}
+\textbf{1}\ 両辺を展開・通分して $x$ について整理する\\
+\textbf{2}\ 同じ次数の項の係数を比較する（または数値代入）\\
+\textbf{3}\ 連立方程式を解く
+\end{steps}
 (1)\ 左辺を展開して $x$ について整理すると\\
 \hspace*{1.5em}$a(x^2+2x+1)+b(x+1)+c=ax^2+(2a+b)x+(a+b+c)$\\
 \hspace*{1.5em}右辺 $2x^2-x+3$ と係数を比較して\quad $a=2$，\quad $2a+b=-1$，\quad $a+b+c=3$\\
+\kousiki[性質]{恒等式 ⇔ 両辺の同じ次数の項の係数がすべて等しい}
 \hspace*{1.5em}これを解いて\quad $a=2$，$b=-5$，$c=6$\\
 \hspace*{1.5em}（数値代入法：$x=-1$ を代入すると $c=2+1+3=6$．以下同様．）\\[2pt]
 (2)\ 右辺を通分すると\quad $\dfrac{a(x+3)+b(x+1)}{(x+1)(x+3)}=\dfrac{(a+b)x+(3a+b)}{(x+1)(x+3)}$\\
@@ -998,6 +1058,11 @@ $\dfrac x2=\dfrac y3=\dfrac z4=k$ とおくと\quad $x=2k$，$y=3k$，$z=4k$\qua
 \ans{12}{等式の証明}
 \begin{kai}
 \housin{条件つきの等式は，(1)\point{条件式で1文字を消去する}，(2)\point{比例式は $=k$ とおく}．左辺と右辺をそれぞれ計算して一致を示す．}
+\begin{steps}
+\textbf{1}\ 条件式で1文字を消去する（比例式は $=k$）\\
+\textbf{2}\ 左辺と右辺をそれぞれ計算する\\
+\textbf{3}\ 一致を示す
+\end{steps}
 (1)\ $a+b+c=0$ より $c=-(a+b)$．これを代入する．\\
 \hspace*{1.5em}左辺 $=a^3+b^3-(a+b)^3=a^3+b^3-(a^3+3a^2b+3ab^2+b^3)=-3a^2b-3ab^2=-3ab(a+b)$\\
 \hspace*{1.5em}右辺 $=3ab\cdot\{-(a+b)\}=-3ab(a+b)$\\
@@ -1012,10 +1077,16 @@ $\dfrac x2=\dfrac y3=\dfrac z4=k$ とおくと\quad $x=2k$，$y=3k$，$z=4k$\qua
 \ans{13}{不等式の証明}
 \begin{kai}
 \housin{不等式 $A\geqq B$ の証明は\point{$A-B\geqq0$ を示す}のが基本．平方の和，相加平均と相乗平均の関係，2乗して比べる，のどれが使えるかを考える．}
+\begin{steps}
+\textbf{1}\ （左辺）$-$（右辺）を作る\\
+\textbf{2}\ 平方の和・相加相乗・2乗の差のどれが使えるか考える\\
+\textbf{3}\ 等号成立条件を確かめる
+\end{steps}
 (1)\ \point{(左辺)$-$(右辺) を平方の和にする}\\
 \hspace*{1.5em}$x^2+y^2-\{2(x+y)-2\}=x^2-2x+1+y^2-2y+1=(x-1)^2+(y-1)^2\geqq0$\\
 \hspace*{1.5em}よって $x^2+y^2\geqq2(x+y)-2$．等号は $x-1=0$ かつ $y-1=0$，すなわち $x=1,\ y=1$ のとき．\\[2pt]
 (2)\ \point{相加平均と相乗平均の関係：$a>0,\ b>0$ のとき $a+b\geqq2\sqrt{ab}$}\\
+\kousiki[定理]{相加平均と相乗平均の関係\quad $a>0,\ b>0$ のとき\quad $\dfrac{a+b}2\geqq\sqrt{ab}$（等号は $a=b$）}
 \hspace*{1.5em}$x>0$，$\dfrac9x>0$ だから\quad $x+\dfrac9x\geqq2\sqrt{x\cdot\dfrac9x}=2\sqrt9=6$\\
 \hspace*{1.5em}等号は $x=\dfrac9x$，すなわち $x^2=9$，$x>0$ より $x=3$ のとき．\\[2pt]
 (3)\ \point{両辺が正なので2乗して比べる}\\
@@ -1028,7 +1099,12 @@ $\dfrac x2=\dfrac y3=\dfrac z4=k$ とおくと\quad $x=2k$，$y=3k$，$z=4k$\qua
 \ans{14}{2次方程式の解}
 \begin{kai}
 \housin{複素数の範囲では\point{$\sqrt{-a}=\sqrt a\,i\ (a>0)$} として，負の数の平方根も考える．解の公式はそのまま使える．}
+\begin{steps}
+\textbf{1}\ 負の数の平方根は $i$ を使って表す\\
+\textbf{2}\ 解の公式をそのまま使う
+\end{steps}
 (1)\ $x^2=-4$ より\quad $x=\pm\sqrt{-4}=\pm2i$\\[2pt]
+\kousiki[定義]{$a>0$ のとき\quad $\sqrt{-a}=\sqrt a\,i$，\quad $i^2=-1$}
 (2)\ $x$ の係数が $-2=2\cdot(-1)$ なので，$b'=-1$ の解の公式を使って\\
 \hspace*{1.5em}$x=\dfrac{-(-1)\pm\sqrt{(-1)^2-3\cdot1}}{3}=\dfrac{1\pm\sqrt{-2}}{3}=\dfrac{1\pm\sqrt2\,i}{3}$
 \end{kai}
@@ -1036,6 +1112,11 @@ $\dfrac x2=\dfrac y3=\dfrac z4=k$ とおくと\quad $x=2k$，$y=3k$，$z=4k$\qua
 \ans{15}{複素数の計算（Ⅰ）}
 \begin{kai}
 \housin{\point{$i^2=-1$ として文字式と同様に計算}し，実部と虚部に分ける．分母に $i$ があるときは\point{分母の共役複素数を分母・分子に掛ける}．}
+\begin{steps}
+\textbf{1}\ $i^2=-1$ として文字式のように計算する\\
+\textbf{2}\ 分母に $i$ があれば共役複素数を分母分子に掛ける\\
+\textbf{3}\ $a+bi$ の形に整理する
+\end{steps}
 (1)\ $(2+3i)(1-2i)=2-4i+3i-6i^2=2-i-6\cdot(-1)=8-i$\\[2pt]
 (2)\ $(3-i)^2=9-6i+i^2=9-6i-1=8-6i$\\[2pt]
 (3)\ 分母 $1-i$ の共役複素数 $1+i$ を分母・分子に掛けて\\
@@ -1045,17 +1126,28 @@ $\dfrac x2=\dfrac y3=\dfrac z4=k$ とおくと\quad $x=2k$，$y=3k$，$z=4k$\qua
 \ans{16}{複素数の計算（Ⅱ）}
 \begin{kai}
 \housin{(1)は\point{低い次数の累乗から順に計算する}（$(1+i)^2$ が簡単になる）．(2)は $x+yi$ について解くか，展開して\point{実部・虚部を比較}する．}
+\begin{steps}
+\textbf{1}\ (1)は低い次数の累乗から計算する\\
+\textbf{2}\ (2)は $x+yi$ について解く（または展開して比較）\\
+\textbf{3}\ 実部と虚部を比べる
+\end{steps}
 (1)\ $(1+i)^2=1+2i+i^2=2i$\\
 \hspace*{1.5em}$(1+i)^8=\{(1+i)^2\}^4=(2i)^4=2^4\cdot i^4=16\cdot1=16$\quad （$i^4=(i^2)^2=1$）\\[2pt]
 (2)\ $x+yi=\dfrac{5+5i}{2-i}=\dfrac{(5+5i)(2+i)}{(2-i)(2+i)}=\dfrac{10+5i+10i+5i^2}{4+1}=\dfrac{5+15i}{5}=1+3i$\\[2pt]
 \hspace*{1.5em}$x,\ y$ は実数だから，実部と虚部を比べて\quad $x=1$，$y=3$\\
+\kousiki[性質]{$a,b,c,d$ が実数のとき\quad $a+bi=c+di\iff a=c$ かつ $b=d$}
 \hspace*{1.5em}（別解：左辺を展開すると $(2x+y)+(-x+2y)i=5+5i$．$2x+y=5$，$-x+2y=5$ を解いても同じ．）
 \end{kai}
 
 \ans{17}{解の判別（Ⅰ）}
 \begin{kai}
 \housin{判別式 $D=b^2-4ac$ の符号で判別する．\point{$D>0$：異なる2つの実数解，$D=0$：重解，$D<0$：異なる2つの虚数解}．$D$ を $k$ の2次不等式として解く．}
+\begin{steps}
+\textbf{1}\ 判別式を $k$ の式で表す\\
+\textbf{2}\ $D$ の符号で3つの場合に分ける
+\end{steps}
 $D=(k-1)^2-4\cdot1\cdot(k+2)=k^2-2k+1-4k-8=k^2-6k-7=(k+1)(k-7)$\\[2pt]
+\kousiki[性質]{$D>0$：異なる2つの実数解，\quad $D=0$：重解，\quad $D<0$：異なる2つの虚数解}
 $D>0$，すなわち $k<-1,\ 7<k$ のとき\quad 異なる2つの実数解\\
 $D=0$，すなわち $k=-1,\ 7$ のとき\quad 重解\\
 $D<0$，すなわち $-1<k<7$ のとき\quad 異なる2つの虚数解
@@ -1064,6 +1156,11 @@ $D<0$，すなわち $-1<k<7$ のとき\quad 異なる2つの虚数解
 \ans{18}{解の判別（Ⅱ）}
 \begin{kai}
 \housin{まず①，②それぞれが虚数解をもつ $a$ の範囲を求める．\point{「少なくとも一方」は和集合，「一方だけ」は和集合から共通部分を除いたもの}．数直線で考える．}
+\begin{steps}
+\textbf{1}\ それぞれが虚数解をもつ範囲を判別式で求める\\
+\textbf{2}\ 「少なくとも一方」は和集合\\
+\textbf{3}\ 「一方だけ」は和集合から共通部分を除く
+\end{steps}
 ①が虚数解をもつ条件：$\dfrac{D_1}4=a^2-4<0$ より\quad $-2<a<2$\\
 ②が虚数解をもつ条件：$\dfrac{D_2}4=(-1)^2-a=1-a<0$ より\quad $a>1$\\[2pt]
 (1)\ \point{少なくとも一方 → 和集合}．$-2<a<2$ と $a>1$ を合わせると\quad $-2<a$\\[2pt]
@@ -1076,6 +1173,11 @@ $D<0$，すなわち $-1<k<7$ のとき\quad 異なる2つの虚数解
 \ans{19}{$i$ を含んだ方程式（Ⅰ）}
 \begin{kai}
 \housin{\point{複素数の相等：$a,\ b,\ c,\ d$ が実数のとき，$a+bi=c+di\iff a=c$ かつ $b=d$}．左辺を実部と虚部に整理する．}
+\begin{steps}
+\textbf{1}\ 左辺を実部と虚部に整理する\\
+\textbf{2}\ 実部・虚部をそれぞれ比較する（$x,\ y$ が実数だから使える）\\
+\textbf{3}\ 連立方程式を解く
+\end{steps}
 左辺を展開して整理すると\\
 \hspace*{1.5em}$(2+i)x+(1-3i)y=2x+xi+y-3yi=(2x+y)+(x-3y)i$\\
 これが $5-i$ に等しい．$x,\ y$ は実数なので $2x+y$，$x-3y$ も実数．実部と虚部を比べて\\
@@ -1088,6 +1190,11 @@ $D<0$，すなわち $-1<k<7$ のとき\quad 異なる2つの虚数解
 \ans{20}{$i$ を含んだ方程式（Ⅱ）}
 \begin{kai}
 \housin{実数解を $x$ として代入し，\point{実部と虚部に分けてそれぞれ0とおく}（$x,\ a$ が実数だから使える）．}
+\begin{steps}
+\textbf{1}\ 実数解を $x$ として代入する\\
+\textbf{2}\ 実部と虚部に分け，それぞれ0とおく\\
+\textbf{3}\ 連立して解く（判別式は使えない）
+\end{steps}
 実数解を $x$ とすると\quad $x^2-(2+i)x+1+ai=0$\\
 実部と虚部に分けて整理すると\quad $(x^2-2x+1)+(a-x)i=0$\\
 $x,\ a$ は実数なので $x^2-2x+1$，$a-x$ も実数．よって\\
@@ -1100,7 +1207,13 @@ $x,\ a$ は実数なので $x^2-2x+1$，$a-x$ も実数．よって\\
 \ans{21}{解と係数の関係（Ⅰ）}
 \begin{kai}
 \housin{\point{解と係数の関係：$ax^2+bx+c=0$ の2解 $\alpha,\ \beta$ について $\alpha+\beta=-\dfrac ba$，$\alpha\beta=\dfrac ca$}．求める式を $\alpha+\beta$ と $\alpha\beta$ で表す（解そのものは虚数で計算が大変）．}
+\begin{steps}
+\textbf{1}\ 解と係数の関係で $\alpha+\beta$，$\alpha\beta$ を求める\\
+\textbf{2}\ 求める式を和と積で表す\\
+\textbf{3}\ 代入する
+\end{steps}
 解と係数の関係より\quad $\alpha+\beta=3$，\quad $\alpha\beta=5$\\[2pt]
+\kousiki[定理]{$ax^2+bx+c=0$ の2解 $\alpha,\ \beta$ について\quad $\alpha+\beta=-\dfrac ba$，\quad $\alpha\beta=\dfrac ca$}
 (1)\ $\alpha^2+\beta^2=(\alpha+\beta)^2-2\alpha\beta=9-10=-1$\\
 \hspace*{1.5em}（$\alpha,\ \beta$ は虚数なので，2乗の和が負になってもおかしくない）\\[2pt]
 (2)\ $\alpha^3+\beta^3=(\alpha+\beta)^3-3\alpha\beta(\alpha+\beta)=27-45=-18$\\[2pt]
@@ -1111,7 +1224,12 @@ $x,\ a$ は実数なので $x^2-2x+1$，$a-x$ も実数．よって\\
 \ans{22}{解と係数の関係（Ⅱ）}
 \begin{kai}
 \housin{\point{2数 $p,\ q$ を解とする2次方程式の1つは $x^2-(p+q)x+pq=0$}．新しい2数の和と積を $\alpha+\beta=3$，$\alpha\beta=5$ で表す．}
+\begin{steps}
+\textbf{1}\ 新しい2数の和と積を求める\\
+\textbf{2}\ $x^2-(\text{和})x+(\text{積})=0$ をつくる
+\end{steps}
 解と係数の関係より\quad $\alpha+\beta=3$，\quad $\alpha\beta=5$\\[2pt]
+\kousiki[定理]{2数 $p,\ q$ を解とする2次方程式\quad $x^2-(p+q)x+pq=0$}
 (1)\ 和：$(\alpha+1)+(\beta+1)=(\alpha+\beta)+2=5$\\
 \hspace*{1.5em}積：$(\alpha+1)(\beta+1)=\alpha\beta+(\alpha+\beta)+1=5+3+1=9$\\
 \hspace*{1.5em}よって\quad $x^2-5x+9=0$\\[2pt]
@@ -1124,6 +1242,11 @@ $x,\ a$ は実数なので $x^2-2x+1$，$a-x$ も実数．よって\\
 \ans{23}{虚数解}
 \begin{kai}
 \housin{\point{実数係数の方程式が虚数解 $p+qi$ をもてば，共役な複素数 $p-qi$ も解}．2解がわかれば解と係数の関係で係数が決まる．}
+\begin{steps}
+\textbf{1}\ 実数係数なら共役な複素数も解になることを使う\\
+\textbf{2}\ 2解の和と積を計算する\\
+\textbf{3}\ 解と係数の関係で係数を決める
+\end{steps}
 $a,\ b$ は実数だから，$2+3i$ と共役な $2-3i$ も解である．よって他の解は\quad $2-3i$\\[2pt]
 解と係数の関係より\\
 \hspace*{1.5em}和：$(2+3i)+(2-3i)=4=-a$ より\quad $a=-4$\\
@@ -1135,7 +1258,12 @@ $a,\ b$ は実数だから，$2+3i$ と共役な $2-3i$ も解である．よっ
 \ans{24}{剰余の定理（Ⅰ）}
 \begin{kai}
 \housin{\point{剰余の定理：整式 $P(x)$ を $x-a$ で割った余りは $P(a)$}．実際に割り算をしなくてよい．}
+\begin{steps}
+\textbf{1}\ 剰余の定理で余りを $P(a)$ と表す\\
+\textbf{2}\ 方程式を解く
+\end{steps}
 $P(x)$ を $x-2$ で割った余りは $P(2)$ だから\\
+\kousiki[定理]{剰余の定理：$P(x)$ を $x-a$ で割った余りは $P(a)$}
 \hspace*{1.5em}$P(2)=2^3-2\cdot2^2+2a+3=8-8+2a+3=2a+3$\\
 これが5に等しいので\quad $2a+3=5$，\quad $a=1$\\
 （理由：$P(x)=(x-2)Q(x)+R$ に $x=2$ を代入すると $P(2)=R$．）
@@ -1144,6 +1272,11 @@ $P(x)$ を $x-2$ で割った余りは $P(2)$ だから\\
 \ans{25}{剰余の定理（Ⅱ）}
 \begin{kai}
 \housin{\point{2次式で割った余りは1次以下}なので $ax+b$ とおく．割り算の等式に，わる式が0になる $x$ を代入する．}
+\begin{steps}
+\textbf{1}\ 余りを $ax+b$ とおき，割り算の等式を書く\\
+\textbf{2}\ わる式が0になる $x$ を代入する\\
+\textbf{3}\ 連立方程式を解く
+\end{steps}
 $P(x)$ を $(x-1)(x+2)$ で割った商を $Q(x)$，余りを $ax+b$ とすると\\
 \hspace*{1.5em}$P(x)=(x-1)(x+2)Q(x)+ax+b$\\[2pt]
 剰余の定理より $P(1)=3$，$P(-2)=-6$．上の式に $x=1,\ -2$ を代入すると\\
@@ -1155,6 +1288,10 @@ $P(x)$ を $(x-1)(x+2)$ で割った商を $Q(x)$，余りを $ax+b$ とする�
 \ans{26}{剰余の定理（Ⅲ）}
 \begin{kai}
 \housin{3次式で割った余りは2次以下．\point{$(x-1)^2$ で割った余りがわかっているので，余りを $c(x-1)^2+2x+1$ の形におく}と，未知数が1つで済む．}
+\begin{steps}
+\textbf{1}\ わかっている余りを使って余りの形を $c(x-1)^2+2x+1$ とおく\\
+\textbf{2}\ 残りの条件（$x=-1$ を代入）で $c$ を決める
+\end{steps}
 $P(x)$ を $(x-1)^2(x+1)$ で割った商を $Q(x)$，余りを $R(x)$（2次以下）とすると\\
 \hspace*{1.5em}$P(x)=(x-1)^2(x+1)Q(x)+R(x)$\\
 右辺の第1項は $(x-1)^2$ で割り切れるので，$P(x)$ を $(x-1)^2$ で割った余りは $R(x)$ を $(x-1)^2$ で割った余りと等しく，$2x+1$．\\
@@ -1168,7 +1305,13 @@ $x+1$ で割った余りが3だから $P(-1)=3$．$x=-1$ を代入して\\
 \ans{27}{因数定理}
 \begin{kai}
 \housin{\point{因数定理：$P(a)=0$ なら $P(x)$ は $x-a$ を因数にもつ}．$a$ の候補は $\pm\dfrac{\text{定数項の約数}}{\text{最高次の係数の約数}}$．見つけたら割り算（組立除法）で残りを求める．}
+\begin{steps}
+\textbf{1}\ 定数項の約数などから $P(a)=0$ となる $a$ を探す\\
+\textbf{2}\ $x-a$ で割る（組立除法）\\
+\textbf{3}\ 商をさらに因数分解する
+\end{steps}
 (1)\ $P(x)=x^3-4x^2+x+6$ とする．定数項6の約数 $\pm1,\ \pm2,\ \pm3,\ \pm6$ を試す．\\
+\kousiki[定理]{因数定理：$P(a)=0$ ⇔ $P(x)$ は $x-a$ を因数にもつ}
 \hspace*{1.5em}$P(-1)=-1-4-1+6=0$ より，$P(x)$ は $x+1$ を因数にもつ．\\
 \hspace*{1.5em}$P(x)$ を $x+1$ で割ると商は $x^2-5x+6$．\\
 \hspace*{1.5em}$P(x)=(x+1)(x^2-5x+6)=(x+1)(x-2)(x-3)$\\[2pt]
@@ -1181,6 +1324,11 @@ $x+1$ で割った余りが3だから $P(-1)=3$．$x=-1$ を代入して\\
 \ans{28}{虚数 $\omega$}
 \begin{kai}
 \housin{$\omega$ のみたす2つの式 \point{$\omega^3=1$ と $\omega^2+\omega+1=0$} を使う．累乗は $\omega^3=1$ で次数を下げる．}
+\begin{steps}
+\textbf{1}\ $\omega^3=1$ と $\omega^2+\omega+1=0$ を確認する\\
+\textbf{2}\ 累乗は $\omega^3=1$ で次数を下げる\\
+\textbf{3}\ 和の式は $\omega^2+\omega+1=0$ で簡単にする
+\end{steps}
 $x^3=1$ より $x^3-1=(x-1)(x^2+x+1)=0$．$\omega$ は虚数なので $\omega\neq1$ で，$\omega$ は $x^2+x+1=0$ の解．\\[2pt]
 (1)\ $\omega$ は $x^2+x+1=0$ の解だから\quad $\omega^2+\omega+1=0$\\[2pt]
 (2)\ \point{$\omega^3=1$ で次数を下げる}\\
@@ -1193,6 +1341,11 @@ $x^3=1$ より $x^3-1=(x-1)(x^2+x+1)=0$．$\omega$ は虚数なので $\omega\ne
 \ans{29}{共通解}
 \begin{kai}
 \housin{共通解を $\alpha$ とおいて2式に代入し，\point{2式の差をとって2次の項を消す}．因数分解して場合分けし，最後に条件（実数解）を確かめる．}
+\begin{steps}
+\textbf{1}\ 共通解を $\alpha$ とおいて2式に代入する\\
+\textbf{2}\ 2式の差をとって2次の項を消し，因数分解する\\
+\textbf{3}\ 場合分けし，条件（実数解）を確かめる
+\end{steps}
 共通解を $x=\alpha$ とすると\quad $\alpha^2+a\alpha+2=0$ ……①，\quad $\alpha^2+2\alpha+a=0$ ……②\\
 ①$-$②より\quad $(a-2)\alpha+(2-a)=0$，\quad $(a-2)(\alpha-1)=0$\\
 よって $a=2$ または $\alpha=1$．\\[2pt]
@@ -1207,6 +1360,11 @@ $x^3=1$ より $x^3-1=(x-1)(x^2+x+1)=0$．$\omega$ は虚数なので $\omega\ne
 \ans{30}{高次方程式}
 \begin{kai}
 \housin{高次方程式は\point{因数分解して1次・2次方程式に帰着}させる．(3)は\point{実数係数なら共役な複素数も解}になることと，3次方程式の解と係数の関係を使う．}
+\begin{steps}
+\textbf{1}\ 因数分解して1次・2次方程式にする\\
+\textbf{2}\ (3)は共役な複素数も解であることを使う\\
+\textbf{3}\ 3次方程式の解と係数の関係で係数を決める
+\end{steps}
 (1)\ $x^3-8=0$ より $(x-2)(x^2+2x+4)=0$\\
 \hspace*{1.5em}$x=2$，または $x^2+2x+4=0$ より $x=-1\pm\sqrt{1-4}=-1\pm\sqrt3\,i$\\
 \hspace*{1.5em}よって\quad $x=2,\ -1\pm\sqrt3\,i$\\[2pt]
@@ -1214,6 +1372,7 @@ $x^3=1$ より $x^3-1=(x-1)(x^2+x+1)=0$．$\omega$ は虚数なので $\omega\ne
 \hspace*{1.5em}$(x^2-3)(x^2+4)=0$ より $x^2=3$ または $x^2=-4$．\quad $x=\pm\sqrt3,\ \pm2i$\\[2pt]
 (3)\ 係数が実数だから，$1+2i$ と共役な $1-2i$ も解．残りの解を $r$ とすると，3次方程式の解は3つなので $r$ は実数．\\
 \hspace*{1.5em}3次方程式 $x^3+ax^2+bx+c=0$ の解 $\alpha,\ \beta,\ \gamma$ について\\
+\kousiki[定理]{$x^3+ax^2+bx+c=0$ の解 $\alpha,\beta,\gamma$ について\quad $\alpha+\beta+\gamma=-a$，\ $\alpha\beta+\beta\gamma+\gamma\alpha=b$，\ $\alpha\beta\gamma=-c$}
 \hspace*{1.5em}$\alpha+\beta+\gamma=-a$，\quad $\alpha\beta+\beta\gamma+\gamma\alpha=b$，\quad $\alpha\beta\gamma=-c$\\
 \hspace*{1.5em}$(1+2i)+(1-2i)=2$，\quad $(1+2i)(1-2i)=5$ を使って\\
 \hspace*{1.5em}積：$5r=-10$ より\quad $r=-2$\\
