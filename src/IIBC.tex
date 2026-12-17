@@ -1385,6 +1385,10 @@ $x^3=1$ より $x^3-1=(x-1)(x^2+x+1)=0$．$\omega$ は虚数なので $\omega\ne
 \ans{31}{分点の座標}
 \begin{kai}
 \housin{\point{$m:n$ に内分する点は $\left(\dfrac{nx_1+mx_2}{m+n},\ \dfrac{ny_1+my_2}{m+n}\right)$，外分は $n$ を $-n$ にする}．重心は3頂点の座標の平均．}
+\begin{steps}
+\textbf{1}\ 内分点・外分点の公式に $m,\ n$ を当てはめる（外分は $n$ を $-n$ に）\\
+\textbf{2}\ 重心は3頂点の座標の平均
+\end{steps}
 \begin{center}
 \begin{tikzpicture}[x=3.2mm,y=3.2mm]
 \ax{-1}{14}{-11}{6.5}
@@ -1404,6 +1408,7 @@ $x^3=1$ より $x^3-1=(x-1)(x^2+x+1)=0$．$\omega$ は虚数なので $\omega\ne
 \end{tikzpicture}
 \end{center}
 (1)\ 内分点：$m=2$，$n=1$ として\\
+\kousiki[定理]{$m:n$ に内分する点\quad $\left(\dfrac{nx_1+mx_2}{m+n},\ \dfrac{ny_1+my_2}{m+n}\right)$}
 \hspace*{1.5em}$\left(\dfrac{1\cdot1+2\cdot7}{2+1},\ \dfrac{1\cdot2+2\cdot(-4)}{2+1}\right)=\left(\dfrac{15}3,\ \dfrac{-6}3\right)=(5,\ -2)$\\[2pt]
 \hspace*{1.5em}外分点：$n$ を $-1$ にして\\
 \hspace*{1.5em}$\left(\dfrac{-1\cdot1+2\cdot7}{2-1},\ \dfrac{-1\cdot2+2\cdot(-4)}{2-1}\right)=(13,\ -10)$\\
@@ -1414,7 +1419,13 @@ $x^3=1$ より $x^3-1=(x-1)(x^2+x+1)=0$．$\omega$ は虚数なので $\omega\ne
 \ans{32}{直線の方程式}
 \begin{kai}
 \housin{\point{点 $(x_1,\ y_1)$ を通り傾き $m$ の直線は $y-y_1=m(x-x_1)$}．2点を通るときは先に傾きを求める．切片がわかれば $\dfrac xa+\dfrac yb=1$．}
+\begin{steps}
+\textbf{1}\ 通る点と傾きがわかれば $y-y_1=m(x-x_1)$\\
+\textbf{2}\ 2点なら先に傾きを求める\\
+\textbf{3}\ 切片がわかれば $\dfrac xa+\dfrac yb=1$
+\end{steps}
 (1)\ $y-(-1)=3(x-2)$ より\quad $y=3x-7$\\[2pt]
+\kousiki[定理]{点 $(x_1,y_1)$ を通り傾き $m$ の直線\quad $y-y_1=m(x-x_1)$}
 (2)\ 傾きは\quad $\dfrac{-3-3}{4-1}=\dfrac{-6}3=-2$\\
 \hspace*{1.5em}点 $(1,\ 3)$ を通るので $y-3=-2(x-1)$ より\quad $y=-2x+5$\\
 \hspace*{1.5em}（確認：$x=4$ のとき $y=-3$）\\[2pt]
@@ -1425,6 +1436,10 @@ $x^3=1$ より $x^3-1=(x-1)(x^2+x+1)=0$．$\omega$ は虚数なので $\omega\ne
 \ans{33}{2点間の距離}
 \begin{kai}
 \housin{\point{2点間の距離は $\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$}．等距離の条件は，\point{距離の2乗どうしを等しくおく}と根号が消える．}
+\begin{steps}
+\textbf{1}\ 2点間の距離の公式を使う\\
+\textbf{2}\ 等距離の条件は距離の2乗どうしを等しくおく
+\end{steps}
 \begin{center}
 \begin{tikzpicture}[x=6mm,y=6mm]
 \ax{-2}{5}{-0.8}{6}
@@ -1438,6 +1453,7 @@ $x^3=1$ より $x^3-1=(x-1)(x^2+x+1)=0$．$\omega$ は虚数なので $\omega\ne
 \end{tikzpicture}
 \end{center}
 (1)\ $\mathrm{AB}=\sqrt{(3-(-1))^2+(5-2)^2}=\sqrt{16+9}=5$\\[2pt]
+\kousiki[定理]{2点間の距離\quad $\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$}
 (2)\ P は $x$ 軸上にあるので $\mathrm P(x,\ 0)$ とおく．$\mathrm{AP}=\mathrm{BP}$ より $\mathrm{AP}^2=\mathrm{BP}^2$．\\
 \hspace*{1.5em}$(x+1)^2+(0-2)^2=(x-3)^2+(0-5)^2$\\
 \hspace*{1.5em}$x^2+2x+1+4=x^2-6x+9+25$，\quad $8x=29$，\quad $x=\dfrac{29}8$\\
@@ -1447,6 +1463,11 @@ $x^3=1$ より $x^3-1=(x-1)(x^2+x+1)=0$．$\omega$ は虚数なので $\omega\ne
 \ans{34}{点と直線の距離}
 \begin{kai}
 \housin{\point{点 $(x_1,\ y_1)$ と直線 $ax+by+c=0$ の距離は $\dfrac{|ax_1+by_1+c|}{\sqrt{a^2+b^2}}$}．直線の式は「$=0$」の形にしてから使う．(2)は AB を底辺，C からの距離を高さとみる．}
+\begin{steps}
+\textbf{1}\ 直線の式を「$=0$」の形にする\\
+\textbf{2}\ 点と直線の距離の公式に代入する\\
+\textbf{3}\ (2)は底辺 AB，高さ＝C との距離として面積を出す
+\end{steps}
 \begin{center}
 \begin{tikzpicture}[x=6mm,y=6mm]
 \ax{-0.6}{7}{-0.6}{6}
@@ -1461,6 +1482,7 @@ $x^3=1$ より $x^3-1=(x-1)(x^2+x+1)=0$．$\omega$ は虚数なので $\omega\ne
 \end{tikzpicture}
 \end{center}
 (1)\ $\dfrac{|3\cdot2+4\cdot3-8|}{\sqrt{3^2+4^2}}=\dfrac{|10|}5=2$\\[2pt]
+\kousiki[定理]{点 $(x_1,y_1)$ と直線 $ax+by+c=0$ の距離\quad $\dfrac{|ax_1+by_1+c|}{\sqrt{a^2+b^2}}$}
 (2)\ $\mathrm{AB}=\sqrt{(4-1)^2+(5-1)^2}=\sqrt{9+16}=5$\\
 \hspace*{1.5em}直線 AB の傾きは $\dfrac{5-1}{4-1}=\dfrac43$ だから\quad $y-1=\dfrac43(x-1)$\\
 \hspace*{1.5em}両辺に3を掛けて整理すると\quad $4x-3y-1=0$\\
@@ -1471,6 +1493,11 @@ $x^3=1$ より $x^3-1=(x-1)(x^2+x+1)=0$．$\omega$ は虚数なので $\omega\ne
 \ans{35}{線対称}
 \begin{kai}
 \housin{(1)は\point{AB の中点が $\ell$ 上にあり，AB $\perp\ell$}．(2)は\point{対称な点 B をとって $\mathrm{AP}=\mathrm{BP}$ に置きかえ，折れ線を1本の線分にする}．}
+\begin{steps}
+\textbf{1}\ 対称点は「中点が直線上」「垂直（傾きの積 $-1$）」の2条件\\
+\textbf{2}\ A，C が直線の同じ側にあることを確かめる\\
+\textbf{3}\ 対称点を使って折れ線を1本の線分にする
+\end{steps}
 \begin{center}
 \begin{tikzpicture}[x=6mm,y=6mm]
 \ax{-2}{7}{-0.6}{5}
@@ -1502,6 +1529,11 @@ $x^3=1$ より $x^3-1=(x-1)(x^2+x+1)=0$．$\omega$ は虚数なので $\omega\ne
 \ans{36}{平行条件・垂直条件}
 \begin{kai}
 \housin{直線 $ax+by+c=0$ に\point{平行な直線は $a(x-x_1)+b(y-y_1)=0$，垂直な直線は $b(x-x_1)-a(y-y_1)=0$}．一般形のままなら，\point{平行 $\iff a_1b_2-a_2b_1=0$，垂直 $\iff a_1a_2+b_1b_2=0$}．}
+\begin{steps}
+\textbf{1}\ 平行なら係数をそのまま，垂直なら $a,\ b$ を入れかえて符号を変える\\
+\textbf{2}\ 一般形のまま条件式（$a_1b_2-a_2b_1=0$，$a_1a_2+b_1b_2=0$）を使う\\
+\textbf{3}\ 平行では一致する場合を除く
+\end{steps}
 \begin{center}
 \begin{tikzpicture}[x=6mm,y=6mm]
 \ax{-2}{4}{-1}{4.5}
@@ -1517,6 +1549,7 @@ $x^3=1$ より $x^3-1=(x-1)(x^2+x+1)=0$．$\omega$ は虚数なので $\omega\ne
 \hspace*{1.5em}平行な直線（傾き $\dfrac23$）：$2(x-1)-3(y-2)=0$ より\quad $2x-3y+4=0$\\
 \hspace*{1.5em}垂直な直線（傾き $-\dfrac32$）：$3(x-1)+2(y-2)=0$ より\quad $3x+2y-7=0$\\[2pt]
 (2)\ $a_1=a$，$b_1=2$，$a_2=1$，$b_2=a+1$．\\
+\kousiki[性質]{$a_1x+b_1y=c_1$ と $a_2x+b_2y=c_2$ が　平行 ⇔ $a_1b_2-a_2b_1=0$，\quad 垂直 ⇔ $a_1a_2+b_1b_2=0$}
 \hspace*{1.5em}平行：$a(a+1)-2\cdot1=0$，\quad $a^2+a-2=0$，\quad $(a-1)(a+2)=0$ より $a=1,\ -2$\\
 \hspace*{1.5em}\point{一致する場合を除く}：$a=1$ のとき $x+2y=1$ と $x+2y=3$，$a=-2$ のとき $-2x+2y=1$ と $x-y=3$．\\
 \hspace*{1.5em}どちらも一致しないので\quad $a=1,\ -2$\\[2pt]
@@ -1526,6 +1559,11 @@ $x^3=1$ より $x^3-1=(x-1)(x^2+x+1)=0$．$\omega$ は虚数なので $\omega\ne
 \ans{37}{定点を通る直線}
 \begin{kai}
 \housin{\point{$k$ について整理して，$k\times(\ \ )+(\ \ )=0$ の形にする}．これが $k$ の恒等式となる条件は，両方のかっこが0．}
+\begin{steps}
+\textbf{1}\ $k$ について整理する\\
+\textbf{2}\ $k$ の恒等式になる条件（両方のかっこ $=0$）を立てる\\
+\textbf{3}\ 連立して定点を求める
+\end{steps}
 与式を展開して $k$ について整理すると\\
 \hspace*{1.5em}$2kx+x+ky-y-4k+1=0$，\quad $k(2x+y-4)+(x-y+1)=0$\\[2pt]
 これがすべての $k$ で成りたつ条件は\quad $2x+y-4=0$ かつ $x-y+1=0$\\
@@ -1549,6 +1587,11 @@ $x^3=1$ より $x^3-1=(x-1)(x^2+x+1)=0$．$\omega$ は虚数なので $\omega\ne
 \ans{38}{交点を通る直線}
 \begin{kai}
 \housin{2直線 $f=0$，$g=0$ の交点を通る直線は\point{$f+kg=0$（$k$ は定数）}と表せる（ただし $g=0$ 自身は表せない）．交点を求めずに済む．}
+\begin{steps}
+\textbf{1}\ 2直線の交点を通る直線を $f+kg=0$ とおく\\
+\textbf{2}\ 通る点を代入して $k$ を決める\\
+\textbf{3}\ 整理する
+\end{steps}
 \begin{center}
 \begin{tikzpicture}[x=6mm,y=6mm]
 \ax{-1}{4}{-1.5}{4.5}
@@ -1562,6 +1605,7 @@ $x^3=1$ より $x^3-1=(x-1)(x^2+x+1)=0$．$\omega$ は虚数なので $\omega\ne
 \end{tikzpicture}
 \end{center}
 求める直線は\quad $(2x+y-4)+k(x-y+1)=0$ ……① とおける．\\
+\kousiki[性質]{2直線 $f=0$，$g=0$ の交点を通る直線は\quad $f+kg=0$（$g=0$ 自身を除く）}
 （$x-y+1=0$ 自身は $(3,\ 0)$ を通らないので，この形で表せないものを考えなくてよい．）\\[2pt]
 ①が点 $(3,\ 0)$ を通るので\quad $(6+0-4)+k(3-0+1)=0$，\quad $2+4k=0$，\quad $k=-\dfrac12$\\
 ①に代入して\quad $(2x+y-4)-\dfrac12(x-y+1)=0$\\
@@ -1572,7 +1616,13 @@ $x^3=1$ より $x^3-1=(x-1)(x^2+x+1)=0$．$\omega$ は虚数なので $\omega\ne
 \ans{39}{円の方程式}
 \begin{kai}
 \housin{中心と半径がわかれば\point{$(x-a)^2+(y-b)^2=r^2$}．3点を通る円は\point{$x^2+y^2+lx+my+n=0$ とおいて代入}．一般形が円を表すかは平方完成して右辺 $>0$ を調べる．}
+\begin{steps}
+\textbf{1}\ 中心と半径がわかれば標準形\\
+\textbf{2}\ 3点なら一般形 $x^2+y^2+lx+my+n=0$ に代入\\
+\textbf{3}\ 一般形は平方完成して右辺 $>0$ を調べる
+\end{steps}
 (1)\ 半径は中心 $(2,\ -1)$ と点 $(5,\ 3)$ の距離で\quad $\sqrt{(5-2)^2+(3+1)^2}=\sqrt{9+16}=5$\\
+\kousiki[定理]{中心 $(a,b)$，半径 $r$ の円\quad $(x-a)^2+(y-b)^2=r^2$}
 \hspace*{1.5em}$(x-2)^2+(y+1)^2=25$\\[2pt]
 (2)\ $x^2+y^2+lx+my+n=0$ に3点を代入すると\\
 \hspace*{1.5em}$(0,\ 0)$：$n=0$，\quad $(4,\ 0)$：$16+4l+n=0$，\quad $(0,\ 2)$：$4+2m+n=0$\\
@@ -1612,8 +1662,14 @@ $x^3=1$ より $x^3-1=(x-1)(x^2+x+1)=0$．$\omega$ は虚数なので $\omega\ne
 \ans{40}{円と直線の位置関係}
 \begin{kai}
 \housin{円と直線の位置関係は\point{中心と直線の距離 $d$ と半径 $r$ を比べる}：$d<r$ で2個，$d=r$ で1個（接する），$d>r$ で0個．弦の長さは三平方の定理．}
+\begin{steps}
+\textbf{1}\ 中心と直線の距離 $d$ を求める\\
+\textbf{2}\ $d$ と半径 $r$ を比べて共有点の個数を決める\\
+\textbf{3}\ 弦の長さは三平方の定理で求める
+\end{steps}
 (1)\ 円の中心は原点，半径は $\sqrt5$．直線 $2x-y+k=0$ と原点の距離は\\
 \hspace*{1.5em}$d=\dfrac{|2\cdot0-0+k|}{\sqrt{2^2+(-1)^2}}=\dfrac{|k|}{\sqrt5}$\\[2pt]
+\kousiki[性質]{$d<r$：2個，\quad $d=r$：1個（接する），\quad $d>r$：0個}
 \hspace*{1.5em}$d<\sqrt5$，すなわち $|k|<5$（$-5<k<5$）のとき\quad 共有点は2個\\
 \hspace*{1.5em}$d=\sqrt5$，すなわち $|k|=5$（$k=\pm5$）のとき\quad 共有点は1個\\
 \hspace*{1.5em}$d>\sqrt5$，すなわち $|k|>5$（$k<-5,\ 5<k$）のとき\quad 共有点は0個\\
@@ -1653,7 +1709,13 @@ $x^3=1$ より $x^3-1=(x-1)(x^2+x+1)=0$．$\omega$ は虚数なので $\omega\ne
 \ans{41}{円と接線}
 \begin{kai}
 \housin{\point{円 $x^2+y^2=r^2$ 上の点 $(x_1,\ y_1)$ における接線は $x_1x+y_1y=r^2$}．円外の点からの接線は，\point{接点を $(x_1,\ y_1)$ とおいて}この公式を使う．}
+\begin{steps}
+\textbf{1}\ 円周上の点の接線は公式 $x_1x+y_1y=r^2$\\
+\textbf{2}\ 円外の点からは接点を $(x_1,\ y_1)$ とおく\\
+\textbf{3}\ 接線が通る点の条件と円の式を連立する
+\end{steps}
 (1)\ 点 $(1,\ 2)$ は $1^2+2^2=5$ より円上の点．接線は\quad $1\cdot x+2\cdot y=5$，すなわち\quad $x+2y=5$\\[2pt]
+\kousiki[定理]{円 $x^2+y^2=r^2$ 上の点 $(x_1,y_1)$ における接線\quad $x_1x+y_1y=r^2$}
 (2)\ 接点を $(x_1,\ y_1)$ とすると，$x_1^2+y_1^2=5$ ……①，接線は $x_1x+y_1y=5$ ……②．\\
 \hspace*{1.5em}②が点 $(5,\ 0)$ を通るので\quad $5x_1=5$，\quad $x_1=1$\\
 \hspace*{1.5em}①に代入して $1+y_1^2=5$，\quad $y_1=\pm2$\\
@@ -1679,6 +1741,11 @@ $x^3=1$ より $x^3-1=(x-1)(x^2+x+1)=0$．$\omega$ は虚数なので $\omega\ne
 \ans{42}{2円の交点を通る円}
 \begin{kai}
 \housin{2円 $f=0$，$g=0$ の交点を通る図形は\point{$f+kg=0$} と表せる．$k=-1$ なら2次の項が消えて直線，それ以外は円．}
+\begin{steps}
+\textbf{1}\ 2円の交点を通る図形を $f+kg=0$ とおく\\
+\textbf{2}\ $k=-1$ で直線（2次の項が消える）\\
+\textbf{3}\ 通る点を代入して $k$ を決める
+\end{steps}
 （2円の中心は $(0,\ 0)$ と $(2,\ 1)$ で距離 $\sqrt5$，半径は3と $\sqrt6$．$3-\sqrt6<\sqrt5<3+\sqrt6$ だから2点で交わる．）\\[2pt]
 (1)\ $(x^2+y^2-9)+k(x^2+y^2-4x-2y-1)=0$ で $k=-1$ とすると\\
 \hspace*{1.5em}$(x^2+y^2-9)-(x^2+y^2-4x-2y-1)=0$，\quad $4x+2y-8=0$．すなわち\quad $2x+y-4=0$\\
@@ -1700,6 +1767,11 @@ $x^3=1$ より $x^3-1=(x-1)(x^2+x+1)=0$．$\omega$ は虚数なので $\omega\ne
 \ans{43}{軌跡（Ⅰ）}
 \begin{kai}
 \housin{軌跡は\point{動く点を $(x,\ y)$ とおき，条件を $x,\ y$ の式で表す}．距離の条件は2乗して根号を消す．}
+\begin{steps}
+\textbf{1}\ 動く点を $(x,\ y)$ とおく\\
+\textbf{2}\ 条件を $x,\ y$ の式で表す（距離は2乗）\\
+\textbf{3}\ 整理して図形を答える
+\end{steps}
 $\mathrm P(x,\ y)$ とする．$\mathrm{AP}:\mathrm{BP}=2:1$ より $\mathrm{AP}=2\mathrm{BP}$．両辺を2乗して $\mathrm{AP}^2=4\mathrm{BP}^2$\\
 \hspace*{1.5em}$x^2+y^2=4\{(x-3)^2+y^2\}$\\
 \hspace*{1.5em}$x^2+y^2=4x^2-24x+36+4y^2$，\quad $3x^2+3y^2-24x+36=0$\\
@@ -1726,6 +1798,11 @@ $\mathrm P(x,\ y)$ とする．$\mathrm{AP}:\mathrm{BP}=2:1$ より $\mathrm{AP}
 \ans{44}{軌跡（Ⅱ）}
 \begin{kai}
 \housin{\point{動く点 Q の座標を $s,\ t$，軌跡を求める点 M を $(x,\ y)$ とし，$s,\ t$ を $x,\ y$ で表して Q の条件式に代入}する．}
+\begin{steps}
+\textbf{1}\ 動く点 Q を $(s,\ t)$，求める点を $(x,\ y)$ とおく\\
+\textbf{2}\ $s,\ t$ を $x,\ y$ で表す\\
+\textbf{3}\ Q の条件式に代入する
+\end{steps}
 $\mathrm Q(s,\ t)$，$\mathrm M(x,\ y)$ とする．Q は円上にあるので\quad $s^2+t^2=4$ ……①\\
 M は AQ の中点だから\quad $x=\dfrac{s+4}2$，\quad $y=\dfrac{t+0}2$\\
 よって\quad $s=2x-4$，\quad $t=2y$\\[2pt]
@@ -1750,6 +1827,11 @@ M は AQ の中点だから\quad $x=\dfrac{s+4}2$，\quad $y=\dfrac{t+0}2$\\
 \ans{45}{軌跡（Ⅲ）}
 \begin{kai}
 \housin{頂点の座標を $t$ で表し，\point{$x=(t\text{の式})$，$y=(t\text{の式})$ から $t$ を消去}する．$t$ の動く範囲から $x$ の範囲も確認する．}
+\begin{steps}
+\textbf{1}\ 頂点の座標をパラメータ $t$ で表す\\
+\textbf{2}\ $t$ を消去する\\
+\textbf{3}\ $x$ の範囲を確認する
+\end{steps}
 $y=x^2-2tx+3t=(x-t)^2-t^2+3t$\\
 よって頂点は\quad $(t,\ -t^2+3t)$\\[2pt]
 頂点を $(x,\ y)$ とすると\quad $x=t$，\quad $y=-t^2+3t$\\
@@ -1778,6 +1860,11 @@ $t$ は実数全体を動くので，$x$ も実数全体を動く（除く部分
 \ans{46}{軌跡（Ⅳ）}
 \begin{kai}
 \housin{交点 $(x,\ y)$ の2式から\point{パラメータ $m$ を消去}する．$m$ について解くときに割る数が0になる場合を確かめ，\point{除外点}に注意する．}
+\begin{steps}
+\textbf{1}\ 交点の2式からパラメータ $m$ を消去する\\
+\textbf{2}\ 割る数が0になる場合を確かめる\\
+\textbf{3}\ 除外点を答えに含める
+\end{steps}
 交点を $(x,\ y)$ とすると\quad $y=mx$ ……①，\quad $x+my=2$ ……②\\[2pt]
 $x=0$ とすると，①より $y=0$ となり，②は $0=2$ で成りたたない．よって $x\neq0$．\\
 ①より $m=\dfrac yx$．②に代入して\quad $x+\dfrac{y^2}x=2$，\quad $x^2+y^2=2x$，\quad $(x-1)^2+y^2=1$\\[2pt]
@@ -1801,6 +1888,11 @@ $x=0$ とすると，①より $y=0$ となり，②は $0=2$ で成りたたな
 \ans{47}{軌跡（Ⅴ）}
 \begin{kai}
 \housin{交点の $x$ 座標は連立した2次方程式の解 $\alpha,\ \beta$．\point{中点の座標を解と係数の関係で $m$ の式に}し，$m$ を消去する．\point{「異なる2点で交わる」条件から $x$ の範囲}が出る．}
+\begin{steps}
+\textbf{1}\ 連立した2次方程式の解を $\alpha,\ \beta$ とする\\
+\textbf{2}\ 中点を解と係数の関係で $m$ の式に\\
+\textbf{3}\ $m$ を消去し，判別式の条件から $x$ の範囲を出す
+\end{steps}
 直線は $y=m(x-3)$．$y=x^2$ と連立して $x^2=m(x-3)$，\quad $x^2-mx+3m=0$ ……①\\
 異なる2点で交わる条件は①の判別式 $D>0$：$m^2-12m>0$，\quad $m(m-12)>0$ より\quad $m<0,\ 12<m$\\[2pt]
 ①の2解を $\alpha,\ \beta$ とすると，解と係数の関係より $\alpha+\beta=m$．\\
@@ -1829,6 +1921,10 @@ $m<0,\ 12<m$ より\quad $X<0,\ 6<X$\\[2pt]
 \ans{48}{一般の曲線の移動}
 \begin{kai}
 \housin{曲線 $f(x,\ y)=0$ の移動は，\point{移動後の点 $(x,\ y)$ のもとの点を求め，それを $f$ に代入}する．平行移動なら $x\to x-p$，$y\to y-q$．}
+\begin{steps}
+\textbf{1}\ 移動後の点 $(x,\ y)$ のもとの点を求める\\
+\textbf{2}\ もとの点を曲線の式に代入する
+\end{steps}
 (1)\ 移動後の点 $(x,\ y)$ のもとの点は $(x-3,\ y+1)$．これが $C$ 上にあるので\\
 \hspace*{1.5em}\point{$x$ を $x-3$，$y$ を $y+1$ におきかえる}\\
 \hspace*{1.5em}$y+1=(x-3)^2-2(x-3)=x^2-6x+9-2x+6=x^2-8x+15$\\
@@ -1862,11 +1958,17 @@ $m<0,\ 12<m$ より\quad $X<0,\ 6<X$\\[2pt]
 \ans{49}{不等式の表す領域（Ⅰ）}
 \begin{kai}
 \housin{\point{$y>f(x)$ は曲線 $y=f(x)$ の上側，$y<f(x)$ は下側}．それぞれの領域を求め，共通部分をとる．境界線の交点も求める．}
+\begin{steps}
+\textbf{1}\ 不等号の向きで曲線の上側・下側を決める\\
+\textbf{2}\ 共通部分をとる\\
+\textbf{3}\ 境界線と交点を書きこむ
+\end{steps}
 \begin{minipage}[t]{0.55\linewidth}
 放物線 $y=x^2-2$ の上側と，直線 $y=x$ の下側の共通部分．\\
 交点は $x^2-2=x$ より $x=-1,\ 2$，すなわち $(-1,\ -1)$，$(2,\ 2)$．\\
 右図の斜線部分．境界線を含む．
 \end{minipage}\hfill
+\kousiki[性質]{$y>f(x)$ は曲線 $y=f(x)$ の上側，$y<f(x)$ は下側}
 \begin{minipage}[t]{0.4\linewidth}
 \vspace{-6pt}
 \begin{tikzpicture}[scale=0.55]
@@ -1882,6 +1984,10 @@ $m<0,\ 12<m$ より\quad $X<0,\ 6<X$\\[2pt]
 \ans{50}{不等式の表す領域（Ⅱ）}
 \begin{kai}
 \housin{\point{$AB>0\iff$「$A>0$ かつ $B>0$」または「$A<0$ かつ $B<0$」}．2直線で平面が4つに分かれ，そのうち向かいあう2つの部分が答え．}
+\begin{steps}
+\textbf{1}\ 積の正負を「同符号」「異符号」に言いかえる\\
+\textbf{2}\ 2直線で分けられた部分のうち条件に合うものを選ぶ
+\end{steps}
 \begin{minipage}[t]{0.55\linewidth}
 \point{積が正 $\iff$ 2因数が同符号}\\
 $x-y>0\iff y<x$，\quad $x+y-2>0\iff y>-x+2$ だから\\
@@ -1904,6 +2010,11 @@ $x-y>0\iff y<x$，\quad $x+y-2>0\iff y>-x+2$ だから\\
 \ans{51}{領域内の点に対する最大・最小}
 \begin{kai}
 \housin{まず領域を図示する．$x+y=k$ は\point{直線とみて，領域と共有点をもつ範囲で $k$ を動かす}．$x^2+y^2$ は\point{原点からの距離の2乗}とみる．}
+\begin{steps}
+\textbf{1}\ 領域を図示する\\
+\textbf{2}\ $x+y=k$ を直線とみて，領域と共有点をもつ範囲で $k$ を動かす\\
+\textbf{3}\ $x^2+y^2$ は原点からの距離の2乗とみる
+\end{steps}
 $x+2y=8$ と $3x+y=9$ の交点：第2式より $y=9-3x$，第1式に代入して $x+18-6x=8$，$x=2$，$y=3$．\\
 領域は4点 $(0,0)$，$(3,0)$，$(2,3)$，$(0,4)$ を頂点とする四角形の周および内部．\\[2pt]
 (1)\ $x+y=k$ とおくと $y=-x+k$ で，傾き $-1$，$y$ 切片 $k$ の直線．\\
@@ -1946,6 +2057,10 @@ $x+2y=8$ と $3x+y=9$ の交点：第2式より $y=9-3x$，第1式に代入し�
 \ans{52}{一般角}
 \begin{kai}
 \housin{\point{$360^\circ$ を何回分引けば（足せば）$0^\circ$〜$360^\circ$ に入るか}を考える．$\alpha$ の大きさで象限がわかる．}
+\begin{steps}
+\textbf{1}\ $360^\circ$ を何回分引けば $0^\circ$〜$360^\circ$ に入るかを考える\\
+\textbf{2}\ $\alpha$ の大きさで象限を決める
+\end{steps}
 \begin{center}
 \begin{tikzpicture}[scale=1,x=12mm,y=12mm]
 \draw[->] (-1.35,0)--(1.4,0) node[right]{\tiny $x$}; \draw[->] (0,-1.35)--(0,1.4) node[above]{\tiny $y$}; \draw[gray] (0,0) circle (1); \node[below left] at (0,0){\tiny O};\draw[] (0.000,0.000)--(0.766,0.643);\fill (0.766,0.643) circle (1.4pt);\draw[->,blue!60!black] (0:0.25) arc (0:400:0.25);\node at (0.55,0.15){\tiny $40^\circ$};\node[below] at (current bounding box.south){\scriptsize (1) $400^\circ$：1周＋$40^\circ$};
@@ -1966,7 +2081,12 @@ $x+2y=8$ と $3x+y=9$ の交点：第2式より $y=9-3x$，第1式に代入し�
 \ans{53}{弧度法}
 \begin{kai}
 \housin{\point{$180^\circ=\pi$（ラジアン）}をもとに比例で換算する．扇形は\point{弧の長さ $\ell=r\theta$，面積 $S=\dfrac12r^2\theta=\dfrac12r\ell$}（$\theta$ は弧度法）．}
+\begin{steps}
+\textbf{1}\ $180^\circ=\pi$ をもとに比例で換算する\\
+\textbf{2}\ 扇形の公式に代入する
+\end{steps}
 (1)\ $1^\circ=\dfrac{\pi}{180}$ だから\\
+\kousiki[定理]{$180^\circ=\pi$，\quad 扇形の弧の長さ\quad $\ell=r\theta$，\quad 面積\quad $S=\dfrac12r^2\theta$}
 \hspace*{1.5em}$150^\circ=150\times\dfrac{\pi}{180}=\dfrac56\pi$，\quad $225^\circ=225\times\dfrac{\pi}{180}=\dfrac54\pi$\\
 \hspace*{1.5em}$\pi=180^\circ$ だから\quad $\dfrac56\pi=\dfrac56\times180^\circ=150^\circ$，\quad $\dfrac74\pi=\dfrac74\times180^\circ=315^\circ$\\[2pt]
 (2)\ 弧の長さ\quad $\ell=6\cdot\dfrac23\pi=4\pi$\\
@@ -1981,7 +2101,13 @@ $x+2y=8$ と $3x+y=9$ の交点：第2式より $y=9-3x$，第1式に代入し�
 \ans{54}{三角関数の加法定理}
 \begin{kai}
 \housin{求める角を\point{有名角の和や差に分ける}．加法定理 $\sin(\alpha\pm\beta)=\sin\alpha\cos\beta\pm\cos\alpha\sin\beta$，$\cos(\alpha\pm\beta)=\cos\alpha\cos\beta\mp\sin\alpha\sin\beta$，$\tan(\alpha\pm\beta)=\dfrac{\tan\alpha\pm\tan\beta}{1\mp\tan\alpha\tan\beta}$．}
+\begin{steps}
+\textbf{1}\ 求める角を有名角の和・差に分ける\\
+\textbf{2}\ 加法定理に代入する\\
+\textbf{3}\ (2)は角の範囲から符号を決めて残りの三角比を求める
+\end{steps}
 (1)\ $\sin75^\circ=\sin(45^\circ+30^\circ)=\sin45^\circ\cos30^\circ+\cos45^\circ\sin30^\circ$\\
+\kousiki[定理]{$\sin(\alpha\pm\beta)=\sin\alpha\cos\beta\pm\cos\alpha\sin\beta$，\quad $\cos(\alpha\pm\beta)=\cos\alpha\cos\beta\mp\sin\alpha\sin\beta$}
 \hspace*{1.5em}$=\dfrac{\sqrt2}2\cdot\dfrac{\sqrt3}2+\dfrac{\sqrt2}2\cdot\dfrac12=\dfrac{\sqrt6+\sqrt2}{4}$\\[2pt]
 \hspace*{1.5em}$\tan105^\circ=\tan(60^\circ+45^\circ)=\dfrac{\tan60^\circ+\tan45^\circ}{1-\tan60^\circ\tan45^\circ}=\dfrac{\sqrt3+1}{1-\sqrt3}$\\[2pt]
 \hspace*{1.5em}分母・分子に $1+\sqrt3$ を掛けて\quad $=\dfrac{(\sqrt3+1)^2}{1-3}=\dfrac{4+2\sqrt3}{-2}=-2-\sqrt3$\\[2pt]
@@ -1993,6 +2119,11 @@ $x+2y=8$ と $3x+y=9$ の交点：第2式より $y=9-3x$，第1式に代入し�
 \ans{55}{2倍角・半角の公式}
 \begin{kai}
 \housin{まず\point{$\theta$ の範囲から $\cos\theta$ の符号を決めて}値を求める．2倍角 $\sin2\theta=2\sin\theta\cos\theta$，$\cos2\theta=1-2\sin^2\theta$，半角 $\cos^2\dfrac\theta2=\dfrac{1+\cos\theta}2$．半角は $\dfrac\theta2$ の範囲で符号を決める．}
+\begin{steps}
+\textbf{1}\ $\theta$ の範囲から $\cos\theta$ の符号を決めて値を求める\\
+\textbf{2}\ 2倍角・半角の公式に代入する\\
+\textbf{3}\ 半角は $\dfrac\theta2$ の範囲で符号を決める
+\end{steps}
 $\dfrac\pi2<\theta<\pi$（第2象限）では $\cos\theta<0$ だから\quad $\cos\theta=-\sqrt{1-\dfrac9{25}}=-\dfrac45$\\[2pt]
 \begin{center}
 \begin{tikzpicture}[scale=1,x=15mm,y=15mm]
@@ -2000,6 +2131,7 @@ $\dfrac\pi2<\theta<\pi$（第2象限）では $\cos\theta<0$ だから\quad $\co
 \end{tikzpicture}
 \end{center}
 (1)\ $\sin2\theta=2\sin\theta\cos\theta=2\cdot\dfrac35\cdot\left(-\dfrac45\right)=-\dfrac{24}{25}$\\[2pt]
+\kousiki[定理]{$\sin2\theta=2\sin\theta\cos\theta$，\quad $\cos2\theta=1-2\sin^2\theta$，\quad $\cos^2\dfrac\theta2=\dfrac{1+\cos\theta}2$}
 (2)\ $\cos2\theta=1-2\sin^2\theta=1-2\cdot\dfrac{9}{25}=\dfrac7{25}$\\[2pt]
 (3)\ $\cos^2\dfrac\theta2=\dfrac{1+\cos\theta}2=\dfrac{1-\frac45}{2}=\dfrac1{10}$\\
 \hspace*{1.5em}$\dfrac\pi4<\dfrac\theta2<\dfrac\pi2$ だから $\cos\dfrac\theta2>0$．\quad $\cos\dfrac\theta2=\dfrac1{\sqrt{10}}=\dfrac{\sqrt{10}}{10}$
@@ -2008,6 +2140,11 @@ $\dfrac\pi2<\theta<\pi$（第2象限）では $\cos\theta<0$ だから\quad $\co
 \ans{56}{3倍角の公式}
 \begin{kai}
 \housin{\point{$3\theta=2\theta+\theta$} とみて加法定理，さらに2倍角の公式を使い，最後に $\cos^2\theta=1-\sin^2\theta$ で $\sin\theta$ だけの式にする．}
+\begin{steps}
+\textbf{1}\ $3\theta=2\theta+\theta$ として加法定理\\
+\textbf{2}\ 2倍角の公式を代入する\\
+\textbf{3}\ $\cos^2\theta=1-\sin^2\theta$ で $\sin\theta$ だけの式にする
+\end{steps}
 (1)\ $\sin3\theta=\sin(2\theta+\theta)=\sin2\theta\cos\theta+\cos2\theta\sin\theta$\\
 \hspace*{1.5em}$\sin2\theta=2\sin\theta\cos\theta$，$\cos2\theta=1-2\sin^2\theta$ を代入して\\
 \hspace*{1.5em}$=2\sin\theta\cos^2\theta+(1-2\sin^2\theta)\sin\theta$\\
@@ -2020,7 +2157,12 @@ $\dfrac\pi2<\theta<\pi$（第2象限）では $\cos\theta<0$ だから\quad $\co
 \ans{57}{和積・積和の公式}
 \begin{kai}
 \housin{積の形は\point{積和の公式}で和に，和の形は\point{和積の公式}で積に直し，有名角の三角比にする．}
+\begin{steps}
+\textbf{1}\ 積の形は積和の公式，和の形は和積の公式\\
+\textbf{2}\ 有名角の三角比にして計算する
+\end{steps}
 (1)\ \point{$\sin\alpha\cos\beta=\dfrac12\{\sin(\alpha+\beta)+\sin(\alpha-\beta)\}$}\\
+\kousiki[定理]{$\sin\alpha\cos\beta=\dfrac12\{\sin(\alpha+\beta)+\sin(\alpha-\beta)\}$，\quad $\cos A+\cos B=2\cos\dfrac{A+B}2\cos\dfrac{A-B}2$}
 \hspace*{1.5em}$\sin75^\circ\cos15^\circ=\dfrac12\{\sin90^\circ+\sin60^\circ\}=\dfrac12\left(1+\dfrac{\sqrt3}2\right)=\dfrac{2+\sqrt3}{4}$\\[2pt]
 (2)\ \point{$\cos A+\cos B=2\cos\dfrac{A+B}2\cos\dfrac{A-B}2$}\\
 \hspace*{1.5em}$\cos75^\circ+\cos15^\circ=2\cos\dfrac{75^\circ+15^\circ}2\cos\dfrac{75^\circ-15^\circ}2=2\cos45^\circ\cos30^\circ$\\
@@ -2030,6 +2172,11 @@ $\dfrac\pi2<\theta<\pi$（第2象限）では $\cos\theta<0$ だから\quad $\co
 \ans{58}{直線の傾きと tangent}
 \begin{kai}
 \housin{\point{直線の傾きは，直線と $x$ 軸の正の向きのなす角 $\alpha$ の $\tan\alpha$}．2直線のなす角は，その角の差として tan の加法定理で求める．}
+\begin{steps}
+\textbf{1}\ 直線の傾きを $\tan$（$x$ 軸とのなす角）とみる\\
+\textbf{2}\ 2直線のなす角は角の差として $\tan$ の加法定理\\
+\textbf{3}\ (2)は $\pm45^\circ$ の2通りを考える
+\end{steps}
 (1)\ 2直線と $x$ 軸の正の向きのなす角を $\alpha,\ \beta$ とすると\quad $\tan\alpha=3$，$\tan\beta=\dfrac12$（$\alpha>\beta$）．\\
 \begin{center}
 \begin{tikzpicture}[x=10mm,y=10mm]
@@ -2040,6 +2187,7 @@ $\dfrac\pi2<\theta<\pi$（第2象限）では $\cos\theta<0$ だから\quad $\co
 \end{tikzpicture}
 \end{center}
 \hspace*{1.5em}$\tan(\alpha-\beta)=\dfrac{\tan\alpha-\tan\beta}{1+\tan\alpha\tan\beta}=\dfrac{3-\frac12}{1+3\cdot\frac12}=\dfrac{\frac52}{\frac52}=1$\\
+\kousiki[定理]{$\tan(\alpha-\beta)=\dfrac{\tan\alpha-\tan\beta}{1+\tan\alpha\tan\beta}$}
 \hspace*{1.5em}$0<\alpha-\beta<\dfrac\pi2$ だから\quad $\theta=\alpha-\beta=45^\circ$\quad $\left(\dfrac\pi4\right)$\\[2pt]
 (2)\ 求める直線の傾きを $m$ とする．$y=2x$ とのなす角が $45^\circ$ だから\\
 \hspace*{1.5em}$\left|\dfrac{m-2}{1+2m}\right|=\tan45^\circ=1$\quad （$1+2m\neq0$）\\
@@ -2060,7 +2208,13 @@ $\dfrac\pi2<\theta<\pi$（第2象限）では $\cos\theta<0$ だから\quad $\co
 \ans{59}{三角関数の合成（Ⅰ）}
 \begin{kai}
 \housin{\point{$a\sin\theta+b\cos\theta=\sqrt{a^2+b^2}\sin(\theta+\alpha)$}．$\alpha$ は\point{点 $(a,\ b)$ を座標平面にとったときの偏角}（$\cos\alpha=\dfrac a{\sqrt{a^2+b^2}}$，$\sin\alpha=\dfrac b{\sqrt{a^2+b^2}}$）．}
+\begin{steps}
+\textbf{1}\ $r=\sqrt{a^2+b^2}$ を求める\\
+\textbf{2}\ 点 $(a,\ b)$ の偏角 $\alpha$ を求める\\
+\textbf{3}\ $r\sin(\theta+\alpha)$ の形に書く
+\end{steps}
 (1)\ $a=\sqrt3$，$b=1$．$r=\sqrt{3+1}=2$．\\
+\kousiki[定理]{$a\sin\theta+b\cos\theta=\sqrt{a^2+b^2}\sin(\theta+\alpha)$\quad（$\cos\alpha=\dfrac a{\sqrt{a^2+b^2}}$，$\sin\alpha=\dfrac b{\sqrt{a^2+b^2}}$）}
 \begin{center}
 \begin{tikzpicture}[x=12mm,y=12mm]
 \ax{-0.5}{2.2}{-0.5}{1.5}
@@ -2086,6 +2240,11 @@ $\dfrac\pi2<\theta<\pi$（第2象限）では $\cos\theta<0$ だから\quad $\co
 \ans{60}{三角関数の合成（Ⅱ）}
 \begin{kai}
 \housin{合成して $\sin$ 1つにまとめる．\point{$\theta+\alpha$ の範囲を求め}，単位円で $\sin$ のとる値の範囲を読む．}
+\begin{steps}
+\textbf{1}\ 合成して $\sin$ 1つにまとめる\\
+\textbf{2}\ $\theta+\alpha$ の範囲を求める\\
+\textbf{3}\ 単位円で $\sin$ の最大・最小を読む
+\end{steps}
 $a=1$，$b=\sqrt3$ より $r=2$，$\alpha=\dfrac\pi3$．\quad $y=2\sin\left(\theta+\dfrac\pi3\right)$\\[2pt]
 $0\leqq\theta\leqq\pi$ より\quad $\dfrac\pi3\leqq\theta+\dfrac\pi3\leqq\dfrac43\pi$\\
 この範囲で $\sin\left(\theta+\dfrac\pi3\right)$ は，$\theta+\dfrac\pi3=\dfrac\pi2$ で最大値1，$\theta+\dfrac\pi3=\dfrac43\pi$ で最小値 $-\dfrac{\sqrt3}2$ をとる．\\
@@ -2102,8 +2261,14 @@ $0\leqq\theta\leqq\pi$ より\quad $\dfrac\pi3\leqq\theta+\dfrac\pi3\leqq\dfrac4
 \ans{61}{三角関数の合成（Ⅲ）}
 \begin{kai}
 \housin{$\sin^2\theta$，$\sin\theta\cos\theta$，$\cos^2\theta$ の2次式は，\point{2倍角・半角の公式で $2\theta$ の1次式に直してから合成}する．}
+\begin{steps}
+\textbf{1}\ 2倍角・半角の公式で $2\theta$ の1次式に直す\\
+\textbf{2}\ 合成する\\
+\textbf{3}\ $2\theta+\alpha$ の範囲で最大・最小を求める
+\end{steps}
 (1)\ \point{半角の公式で次数を下げる}\\
 \hspace*{1.5em}$\sin^2\theta=\dfrac{1-\cos2\theta}2$，\quad $2\sin\theta\cos\theta=\sin2\theta$，\quad $\cos^2\theta=\dfrac{1+\cos2\theta}2$ を代入して\\
+\kousiki[定理]{$\sin^2\theta=\dfrac{1-\cos2\theta}2$，\quad $\cos^2\theta=\dfrac{1+\cos2\theta}2$，\quad $2\sin\theta\cos\theta=\sin2\theta$}
 \hspace*{1.5em}$y=\dfrac{1-\cos2\theta}2+\sin2\theta+\dfrac{3(1+\cos2\theta)}2=\sin2\theta+\dfrac{-1+3}2\cos2\theta+\dfrac{1+3}2$\\
 \hspace*{1.5em}$=\sin2\theta+\cos2\theta+2$\\[2pt]
 (2)\ $\sin2\theta+\cos2\theta=\sqrt2\sin\left(2\theta+\dfrac\pi4\right)$ と合成して\quad $y=\sqrt2\sin\left(2\theta+\dfrac\pi4\right)+2$\\
@@ -2120,6 +2285,11 @@ $0\leqq\theta\leqq\pi$ より\quad $\dfrac\pi3\leqq\theta+\dfrac\pi3\leqq\dfrac4
 \ans{62}{三角関数のグラフ}
 \begin{kai}
 \housin{$y=a\sin(k\theta-b)$ は，\point{$y=a\sin k(\theta-\tfrac bk)$ と $k$ でくくる}と平行移動の量がわかる．周期は $\dfrac{2\pi}{k}$．}
+\begin{steps}
+\textbf{1}\ $\theta$ の係数でくくって平行移動の量を読む\\
+\textbf{2}\ 周期は $\dfrac{2\pi}{k}$\\
+\textbf{3}\ 角の範囲を求めて方程式を解く
+\end{steps}
 (1)\ $y=2\sin2\left(\theta-\dfrac\pi6\right)$．$\sin$ の周期は $2\pi$ なので，$2\theta$ の係数2で割って周期は\quad $\dfrac{2\pi}2=\pi$\\
 \hspace*{1.5em}$-1\leqq\sin\left(2\theta-\dfrac\pi3\right)\leqq1$ より\quad 最大値 $2$，\quad 最小値 $-2$\\[2pt]
 (2)\ \point{$2\theta-\dfrac\pi3=2\left(\theta-\dfrac\pi6\right)$ と $\theta$ の係数でくくる}\\
@@ -2149,6 +2319,11 @@ $0\leqq\theta\leqq\pi$ より\quad $\dfrac\pi3\leqq\theta+\dfrac\pi3\leqq\dfrac4
 \ans{63}{三角方程式}
 \begin{kai}
 \housin{(1)は $\cos^2\theta=1-\sin^2\theta$ で\point{$\sin\theta$ に統一}．(2)は\point{移項して合成}し，$\theta-\dfrac\pi4$ の範囲で考える．}
+\begin{steps}
+\textbf{1}\ $\sin$ に統一するか，移項して合成する\\
+\textbf{2}\ 角の範囲を求める\\
+\textbf{3}\ 単位円で解・範囲を読む
+\end{steps}
 (1)\ $2(1-\sin^2\theta)+3\sin\theta-3=0$，\quad $-2\sin^2\theta+3\sin\theta-1=0$\\
 \hspace*{1.5em}$2\sin^2\theta-3\sin\theta+1=0$，\quad $(2\sin\theta-1)(\sin\theta-1)=0$\\
 \hspace*{1.5em}$\sin\theta=\dfrac12$ のとき\quad $\theta=\dfrac\pi6,\ \dfrac56\pi$\\
