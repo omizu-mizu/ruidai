@@ -874,8 +874,8 @@ $P(0\leqq Z\leqq1)=0.3413$，\ $P(0\leqq Z\leqq1.5)=0.4332$，\ $P(0\leqq Z\leqq
 \begin{kai}
 \housin{3次の展開公式 \point{$(a\pm b)^3=a^3\pm3a^2b+3ab^2\pm b^3$，\ $(a\pm b)(a^2\mp ab+b^2)=a^3\pm b^3$} を使う．組み合わせの順序を工夫する．}
 \begin{steps}
-\textbf{1}\ 式の形から使う公式を決める（$a,\ b$ に何を当てはめるか）\\
-\textbf{2}\ 掛ける順序を工夫して公式を使う
+\textbf{1}\ 式の形から使う展開式を決める（$a,\ b$ に何を当てはめるか）\\
+\textbf{2}\ 掛ける順序を工夫して展開式を使う
 \end{steps}
 (1)\ $a=2x$，$b=y$ として $(a-b)^3$ の公式を使う．\\
 \kousiki[定理]{$(a\pm b)^3=a^3\pm3a^2b+3ab^2\pm b^3$，\quad $(a\pm b)(a^2\mp ab+b^2)=a^3\pm b^3$}
@@ -1708,9 +1708,9 @@ $x^3=1$ より $x^3-1=(x-1)(x^2+x+1)=0$．$\omega$ は虚数なので $\omega\ne
 
 \ans{41}{円と接線}
 \begin{kai}
-\housin{\point{円 $x^2+y^2=r^2$ 上の点 $(x_1,\ y_1)$ における接線は $x_1x+y_1y=r^2$}．円外の点からの接線は，\point{接点を $(x_1,\ y_1)$ とおいて}この公式を使う．}
+\housin{\point{円 $x^2+y^2=r^2$ 上の点 $(x_1,\ y_1)$ における接線は $x_1x+y_1y=r^2$}．円外の点からの接線は，\point{接点を $(x_1,\ y_1)$ とおいて}この接線の式を使う．}
 \begin{steps}
-\textbf{1}\ 円周上の点の接線は公式 $x_1x+y_1y=r^2$\\
+\textbf{1}\ 円周上の点の接線は $x_1x+y_1y=r^2$\\
 \textbf{2}\ 円外の点からは接点を $(x_1,\ y_1)$ とおく\\
 \textbf{3}\ 接線が通る点の条件と円の式を連立する
 \end{steps}
@@ -3081,7 +3081,7 @@ $x\geqq0$ での増減：$0<x<1$ で減少，$x>1$ で増加．\\
 
 \ans{100}{不定積分（Ⅱ）}
 \begin{kai}
-\housin{(1)は不定積分で $F(x)$ を求め，\point{条件 $F(1)=3$ で積分定数を決める}．(2)は\point{$(ax+b)^n$ の形のまま積分する公式}を使う（展開してもよい）．}
+\housin{(1)は不定積分で $F(x)$ を求め，\point{条件 $F(1)=3$ で積分定数を決める}．(2)は\point{$(ax+b)^n$ の形のまま積分する方法}を使う（展開してもよい）．}
 \begin{steps}
 \textbf{1}\ 不定積分で $F(x)$ を求める\\
 \textbf{2}\ 条件から積分定数を決める\\
@@ -3196,7 +3196,7 @@ $x^2-2x=x(x-2)=0$ より，$x$ 軸との交点は $x=0,\ 2$．\\
 $0\leqq x\leqq2$ で $x^2-2x\leqq0$（グラフは $x$ 軸より下）だから\\[2pt]
 $S=-\displaystyle\int_0^2(x^2-2x)\,dx=-\left[\frac{x^3}3-x^2\right]_0^2=-\left(\frac83-4\right)=\frac43$\\[2pt]
 \kousiki[定理]{$\displaystyle\int_\alpha^\beta(x-\alpha)(x-\beta)\,dx=-\frac16(\beta-\alpha)^3$}
-（公式 $\displaystyle\int_\alpha^\beta(x-\alpha)(x-\beta)\,dx=-\frac16(\beta-\alpha)^3$ を使うと $S=\dfrac16\cdot2^3=\dfrac43$．）
+（等式 $\displaystyle\int_\alpha^\beta(x-\alpha)(x-\beta)\,dx=-\frac16(\beta-\alpha)^3$ を使うと $S=\dfrac16\cdot2^3=\dfrac43$．）
 \end{kai}
 
 \ans{106}{面積（Ⅱ）}
@@ -3312,7 +3312,7 @@ $y'=3x^2-3$ より，$x=1$ での傾きは0．接線は\quad $y=-2$\\[2pt]
 $-2\leqq x\leqq1$ では $(x-1)^2(x+2)\geqq0$ だから，曲線が接線より上にある．\\[2pt]
 $S=\displaystyle\int_{-2}^1\{(x^3-3x)-(-2)\}\,dx=\int_{-2}^1(x^3-3x+2)\,dx=\left[\frac{x^4}4-\frac32x^2+2x\right]_{-2}^1$\\[2pt]
 \hspace*{1.5em}$=\left(\dfrac14-\dfrac32+2\right)-(4-6-4)=\dfrac34+6=\dfrac{27}4$\\
-（公式 $\displaystyle\int_\alpha^\beta(x-\alpha)(x-\beta)^2\,dx=\frac{(\beta-\alpha)^4}{12}$ を使うと $\dfrac{3^4}{12}=\dfrac{27}4$．）
+（等式 $\displaystyle\int_\alpha^\beta(x-\alpha)(x-\beta)^2\,dx=\frac{(\beta-\alpha)^4}{12}$ を使うと $\dfrac{3^4}{12}=\dfrac{27}4$．）
 \end{kai}
 
 \ans{110}{面積（Ⅵ）}
@@ -3471,7 +3471,7 @@ $4,\ b,\ a$ が等比数列だから\quad $b^2=4a$ ……②\\[2pt]
 (2)\ $k(k+1)=k^2+k$ だから\\
 \hspace*{1.5em}$\displaystyle\sum_{k=1}^nk(k+1)=\frac{n(n+1)(2n+1)}6+\frac{n(n+1)}2=\frac{n(n+1)}6\{(2n+1)+3\}$\\
 \hspace*{1.5em}$=\dfrac{n(n+1)(2n+4)}6=\dfrac{n(n+1)(n+2)}3$\\
-\hspace*{1.5em}（確認：$n=2$ のとき $1\cdot2+2\cdot3=8$，公式 $\dfrac{2\cdot3\cdot4}3=8$）
+\hspace*{1.5em}（確認：$n=2$ のとき $1\cdot2+2\cdot3=8$，求めた式 $\dfrac{2\cdot3\cdot4}3=8$）
 \end{kai}
 
 \ans{119}{$\Sigma$ 記号を用いた和の計算（Ⅱ）}
@@ -3479,7 +3479,7 @@ $4,\ b,\ a$ が等比数列だから\quad $b^2=4a$ ……②\\[2pt]
 \housin{$\displaystyle\sum_{k=1}^nr^k$ は\point{初項 $r$，公比 $r$，項数 $n$ の等比数列の和}．初項が $r^1$ であることに注意する．}
 \begin{steps}
 \textbf{1}\ $\sum r^k$ は初項 $r$，公比 $r$ の等比数列の和\\
-\textbf{2}\ 他の項は公式で計算して足す
+\textbf{2}\ 他の項は和の公式で計算して足す
 \end{steps}
 (1)\ $\displaystyle\sum_{k=1}^n3^k=3+3^2+\cdots+3^n$ は，初項3，公比3，項数 $n$ の等比数列の和だから\\
 \hspace*{1.5em}$\dfrac{3(3^n-1)}{3-1}=\dfrac{3(3^n-1)}2=\dfrac{3^{n+1}-3}2$\\[2pt]
@@ -3522,7 +3522,7 @@ $2S_n=\phantom{1\cdot2+{}}1\cdot2^2+2\cdot2^3+\cdots+(n-1)\cdot2^n+n\cdot2^{n+1}
 \hspace*{1.5em}$S_n-2S_n=2+2^2+2^3+\cdots+2^n-n\cdot2^{n+1}$\\
 \hspace*{1.5em}$-S_n=\dfrac{2(2^n-1)}{2-1}-n\cdot2^{n+1}=2^{n+1}-2-n\cdot2^{n+1}=(1-n)2^{n+1}-2$\\[2pt]
 よって\quad $S_n=(n-1)2^{n+1}+2$\\
-（確認：$n=2$ のとき $2+8=10$，公式 $1\cdot8+2=10$）
+（確認：$n=2$ のとき $2+8=10$，求めた式 $1\cdot8+2=10$）
 \end{kai}
 
 \ans{122}{階差数列}
@@ -3576,7 +3576,7 @@ $\alpha=3\alpha+2$ を解くと\quad $\alpha=-1$\\
 \kousiki[定理]{$b_{n+1}=rb_n$ のとき\quad$b_n=b_1r^{n-1}$}
 \hspace*{1.5em}$a_n+1=2\cdot3^{n-1}$\\[2pt]
 よって\quad $a_n=2\cdot3^{n-1}-1$\\
-（確認：$a_2=3\cdot1+2=5$，公式 $2\cdot3-1=5$）
+（確認：$a_2=3\cdot1+2=5$，求めた式 $2\cdot3-1=5$）
 \end{kai}
 
 \ans{125}{2項間の漸化式（Ⅲ）}
@@ -3593,7 +3593,7 @@ $\alpha=\dfrac23\alpha+\dfrac13$ より $\alpha=1$．よって\quad $b_{n+1}-1=\
 $b_1=\dfrac{a_1}3=\dfrac13$ より $b_1-1=-\dfrac23$．$\{b_n-1\}$ は初項 $-\dfrac23$，公比 $\dfrac23$ の等比数列で\\
 \hspace*{1.5em}$b_n-1=-\dfrac23\left(\dfrac23\right)^{n-1}=-\left(\dfrac23\right)^n$，\quad $b_n=1-\left(\dfrac23\right)^n$\\[2pt]
 $a_n=3^nb_n=3^n-3^n\cdot\dfrac{2^n}{3^n}=3^n-2^n$\\
-（確認：$a_2=2\cdot1+3=5$，公式 $9-4=5$）
+（確認：$a_2=2\cdot1+3=5$，求めた式 $9-4=5$）
 \end{kai}
 
 \ans{126}{2項間の漸化式（Ⅳ）}
@@ -3627,7 +3627,7 @@ $c_n=\dfrac1{a_n}$ とおくと $c_{n+1}=c_n+2$ で，$\{c_n\}$ は初項 $c_1=1
 \hspace*{1.5em}$\{a_n+n+1\}$ は，初項 $a_1+1+1=3$，公比2の等比数列．\\
 \hspace*{1.5em}$a_n+n+1=3\cdot2^{n-1}$\\
 \hspace*{1.5em}よって\quad $a_n=3\cdot2^{n-1}-n-1$\\
-\hspace*{1.5em}（確認：$a_2=2\cdot1+1=3$，公式 $6-2-1=3$）
+\hspace*{1.5em}（確認：$a_2=2\cdot1+1=3$，求めた式 $6-2-1=3$）
 \end{kai}
 
 \ans{128}{和と一般項}
@@ -4089,10 +4089,10 @@ $\overrightarrow{\mathrm{OI}}=\dfrac7{12}\overrightarrow{\mathrm{OD}}=\dfrac7{12
 
 \ans{152}{内積（Ⅲ）}
 \begin{kai}
-\housin{公式に代入するため，$|\vec a|^2$，$|\vec b|^2$，$\vec a\cdot\vec b$ を成分で計算する．（この公式は $S=\dfrac12|\vec a||\vec b|\sin\theta$ と $\sin^2\theta=1-\cos^2\theta$ から導かれる．）}
+\housin{面積の式に代入するため，$|\vec a|^2$，$|\vec b|^2$，$\vec a\cdot\vec b$ を成分で計算する．（この式は $S=\dfrac12|\vec a||\vec b|\sin\theta$ と $\sin^2\theta=1-\cos^2\theta$ から導かれる．）}
 \begin{steps}
 \textbf{1}\ $|\vec a|^2$，$|\vec b|^2$，$\vec a\cdot\vec b$ を成分で求める\\
-\textbf{2}\ 公式に代入する
+\textbf{2}\ 面積の式に代入する
 \end{steps}
 \begin{center}
 \begin{tikzpicture}[x=10mm,y=10mm]
