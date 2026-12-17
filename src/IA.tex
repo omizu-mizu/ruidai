@@ -53,7 +53,7 @@
 \newcommand{\point}[1]{\textsf{\bfseries ▶ #1}}
 \newcommand{\rpt}[1]{0.\dot{#1}}
 % 最終的な答え
-\newcommand{\kotae}[1]{\underline{\textbf{\boldmath #1}}}
+\newcommand{\kotae}[1]{\leavevmode\setbox0\hbox{\textbf{\boldmath #1}}\copy0\llap{\textcolor{red!75!black}{\rule[\dimexpr-\dp0-1.5pt\relax]{\wd0}{0.7pt}}}}
 
 \usepackage{tikz}
 \usetikzlibrary{calc,intersections}
@@ -1206,13 +1206,13 @@ $x^2-y^2=24$ をみたす自然数 $x,\ y$ の組をすべて求めよ．
 \textbf{1}\ 係数どうし・同じ文字どうしに分ける\\
 \textbf{2}\ 指数法則で指数を計算する（累乗は先に計算）
 \end{steps}
-(1)\ $2^4\times2^3=2^{4+3}=2^7=128$\\[2pt]
+(1)\ $2^4\times2^3=2^{4+3}=2^7={}$\kotae{$128$}\\[2pt]
 \kousiki[定理]{$a^m\times a^n=a^{m+n}$，\quad $(a^m)^n=a^{mn}$，\quad $(ab)^n=a^nb^n$}
-(2)\ $(3^2)^3=3^{2\times3}=3^6=729$\\[2pt]
-(3)\ $x^3y\times xy^4=x^{3+1}y^{1+4}=x^4y^5$\\[2pt]
-(4)\ 係数は $3\cdot2\cdot5=30$．文字は $x^{2+1}=x^3$，$y^{1+3+1}=y^5$，$z^{1+2}=z^3$ より\quad $30x^3y^5z^3$\\[2pt]
+(2)\ $(3^2)^3=3^{2\times3}=3^6={}$\kotae{$729$}\\[2pt]
+(3)\ $x^3y\times xy^4=x^{3+1}y^{1+4}={}$\kotae{$x^4y^5$}\\[2pt]
+(4)\ 係数は $3\cdot2\cdot5=30$．文字は $x^{2+1}=x^3$，$y^{1+3+1}=y^5$，$z^{1+2}=z^3$ より\quad \kotae{$30x^3y^5z^3$}\\[2pt]
 (5)\ $(-3x^2y)^2=(-3)^2(x^2)^2y^2=9x^4y^2$，\quad $(-2xy^2)^3=(-2)^3x^3(y^2)^3=-8x^3y^6$\\
-\hspace*{1.5em}よって\quad $9x^4y^2\times(-8x^3y^6)=-72x^7y^8$\\
+\hspace*{1.5em}よって\quad $9x^4y^2\times(-8x^3y^6)={}$\kotae{$-72x^7y^8$}\\
 \point{$(-2)^3=-8$ の符号に注意．先に累乗を計算してから掛ける}
 \end{kai}
 
@@ -1227,7 +1227,7 @@ $x^2-y^2=24$ をみたす自然数 $x,\ y$ の組をすべて求めよ．
 $A+B=(2x^2-3x+1)+(x^2+5x-4)$\\
 \hspace*{1.5em}$=(2x^2+x^2)+(-3x+5x)+(1-4)=3x^2+2x-3$\\[2pt]
 $A-B=(2x^2-3x+1)-(x^2+5x-4)=2x^2-3x+1-x^2-5x+4$\\
-\hspace*{1.5em}$=(2x^2-x^2)+(-3x-5x)+(1+4)=x^2-8x+5$\\
+\hspace*{1.5em}$=(2x^2-x^2)+(-3x-5x)+(1+4)={}$\kotae{$x^2-8x+5$}\\
 \point{引くときは $B$ の全部の項の符号が変わる．かっこをつけて代入すれば間違えない}
 \end{kai}
 
@@ -1240,21 +1240,21 @@ $A-B=(2x^2-3x+1)-(x^2+5x-4)=2x^2-3x+1-x^2-5x+4$\\
 \textbf{3}\ もとの文字にもどして整理する
 \end{steps}
 (1)\ $x-z=u$ とおくと，$(x+y-z)(x-y-z)=(u+y)(u-y)=u^2-y^2$\\
-\hspace*{1.5em}$=(x-z)^2-y^2=x^2-2xz+z^2-y^2=x^2-y^2+z^2-2xz$\\[2pt]
+\hspace*{1.5em}$=(x-z)^2-y^2=x^2-2xz+z^2-y^2={}$\kotae{$x^2-y^2+z^2-2xz$}\\[2pt]
 \kousiki[定理]{$(a+b)(a-b)=a^2-b^2$}
 (2)\ $x^2-x=t$ とおくと，$x^2-x+1=t+1$，$2x^2-2x-3=2t-3$ だから\\
 \hspace*{1.5em}$(t+1)(2t-3)=2t^2-t-3=2(x^2-x)^2-(x^2-x)-3$\\
-\hspace*{1.5em}$=2(x^4-2x^3+x^2)-x^2+x-3=2x^4-4x^3+x^2+x-3$\\[2pt]
+\hspace*{1.5em}$=2(x^4-2x^3+x^2)-x^2+x-3={}$\kotae{$2x^4-4x^3+x^2+x-3$}\\[2pt]
 (3)\ \point{$x^2+x$ が共通に出る組をつくる}．$-1+2=1$，$-3+4=1$ に注目して\\
 \hspace*{1.5em}$\{(x-1)(x+2)\}\{(x-3)(x+4)\}=(x^2+x-2)(x^2+x-12)$\\
 \hspace*{1.5em}$x^2+x=t$ とおくと\quad $(t-2)(t-12)=t^2-14t+24$\\
 \hspace*{1.5em}$=(x^2+x)^2-14(x^2+x)+24=x^4+2x^3+x^2-14x^2-14x+24$\\
-\hspace*{1.5em}$=x^4+2x^3-13x^2-14x+24$\\[2pt]
+\hspace*{1.5em}$={}$\kotae{$x^4+2x^3-13x^2-14x+24$}\\[2pt]
 (4)\ 前から順に和と差の積を使う．\\
-\hspace*{1.5em}$(x-2)(x+2)(x^2+4)=(x^2-4)(x^2+4)=(x^2)^2-4^2=x^4-16$\\[2pt]
+\hspace*{1.5em}$(x-2)(x+2)(x^2+4)=(x^2-4)(x^2+4)=(x^2)^2-4^2={}$\kotae{$x^4-16$}\\[2pt]
 (5)\ \point{$(a+b+c)(a^2+b^2+c^2-ab-bc-ca)=a^3+b^3+c^3-3abc$ の $b,\ c$ を $-b,\ -c$ におきかえたもの}\\
 \hspace*{1.5em}実際，$a^2+(-b)^2+(-c)^2-a(-b)-(-b)(-c)-(-c)a=a^2+b^2+c^2+ab-bc+ca$ だから\\
-\hspace*{1.5em}与式 $=a^3+(-b)^3+(-c)^3-3a(-b)(-c)=a^3-b^3-c^3-3abc$
+\hspace*{1.5em}与式 $=a^3+(-b)^3+(-c)^3-3a(-b)(-c)={}$\kotae{$a^3-b^3-c^3-3abc$}
 \kousiki[定理]{$(a+b+c)(a^2+b^2+c^2-ab-bc-ca)=a^3+b^3+c^3-3abc$}
 \end{kai}
 
@@ -1267,21 +1267,21 @@ $A-B=(2x^2-3x+1)-(x^2+5x-4)=2x^2-3x+1-x^2-5x+4$\\
 \textbf{3}\ 基本形・たすきがけで因数分解し，まだ分解できないか確かめる
 \end{steps}
 (1)\ 前2項と後2項に分けてくくると\\
-\hspace*{1.5em}$x^2(3x+2)-4(3x+2)=(x^2-4)(3x+2)=(x+2)(x-2)(3x+2)$\\[2pt]
-(2)\ \point{$x$ について整理}\quad $xy-x-y+1=(y-1)x-(y-1)=(x-1)(y-1)$\\[2pt]
+\hspace*{1.5em}$x^2(3x+2)-4(3x+2)=(x^2-4)(3x+2)={}$\kotae{$(x+2)(x-2)(3x+2)$}\\[2pt]
+(2)\ \point{$x$ について整理}\quad $xy-x-y+1=(y-1)x-(y-1)={}$\kotae{$(x-1)(y-1)$}\\[2pt]
 (3)\ 共通因数 $ab$ をくくって\quad $ab(2a^2+ab-3b^2)$\\
-\hspace*{1.5em}たすきがけで $2a^2+ab-3b^2=(2a+3b)(a-b)$\quad よって\quad $ab(2a+3b)(a-b)$\\[2pt]
+\hspace*{1.5em}たすきがけで $2a^2+ab-3b^2=(2a+3b)(a-b)$\quad よって\quad \kotae{$ab(2a+3b)(a-b)$}\\[2pt]
 \kousiki[定理]{$acx^2+(ad+bc)x+bd=(ax+b)(cx+d)$\quad（たすきがけ）}
 (4)\ $x^2=X$ とおくと $X^2-10X+9=(X-1)(X-9)$ だから\\
-\hspace*{1.5em}$(x^2-1)(x^2-9)=(x+1)(x-1)(x+3)(x-3)$\\[2pt]
+\hspace*{1.5em}$(x^2-1)(x^2-9)={}$\kotae{$(x+1)(x-1)(x+3)(x-3)$}\\[2pt]
 (5)\ $x^2+x=t$ とおくと\quad $(t-5)(t-3)-3=t^2-8t+15-3=t^2-8t+12=(t-2)(t-6)$\\
-\hspace*{1.5em}$=(x^2+x-2)(x^2+x-6)=(x+2)(x-1)(x+3)(x-2)$\\
+\hspace*{1.5em}$=(x^2+x-2)(x^2+x-6)={}$\kotae{$(x+2)(x-1)(x+3)(x-2)$}\\
 \hspace*{1.5em}\point{$t$ のまま終わらせない．もとの文字にもどしてさらに因数分解できるか確かめる}\\[2pt]
 (6)\ \point{$z$ について整理}（どの文字も1次なので，どれで整理してもよい）\\
 \hspace*{1.5em}$z$ を含む項：$xyz-yz-zx+z=(xy-x-y+1)z$\\
 \hspace*{1.5em}$z$ を含まない項：$-xy+x+y-1=-(xy-x-y+1)$\\
 \hspace*{1.5em}よって与式 $=(xy-x-y+1)(z-1)$．さらに(2)より $xy-x-y+1=(x-1)(y-1)$ だから\\
-\hspace*{1.5em}$=(x-1)(y-1)(z-1)$
+\hspace*{1.5em}$={}$\kotae{$(x-1)(y-1)(z-1)$}
 \end{kai}
 
 \ans{5}{対称式}
@@ -1293,17 +1293,17 @@ $A-B=(2x^2-3x+1)-(x^2+5x-4)=2x^2-3x+1-x^2-5x+4$\\
 \end{steps}
 (1)\ (i)\ $x^2+y^2=(x+y)^2-2xy=3^2-2\cdot1=7$\\
 \kousiki[定理]{$x^2+y^2=(x+y)^2-2xy$，\quad $x^3+y^3=(x+y)^3-3xy(x+y)$}
-\hspace*{1.5em}(ii)\ $x^3+y^3=(x+y)^3-3xy(x+y)=27-3\cdot1\cdot3=18$\\
-\hspace*{1.5em}(iii)\ $x^4+y^4=(x^2+y^2)^2-2x^2y^2=(x^2+y^2)^2-2(xy)^2=7^2-2\cdot1^2=47$\\[2pt]
+\hspace*{1.5em}(ii)\ $x^3+y^3=(x+y)^3-3xy(x+y)=27-3\cdot1\cdot3={}$\kotae{$18$}\\
+\hspace*{1.5em}(iii)\ $x^4+y^4=(x^2+y^2)^2-2x^2y^2=(x^2+y^2)^2-2(xy)^2=7^2-2\cdot1^2={}$\kotae{$47$}\\[2pt]
 (2)\ $x\cdot\dfrac1x=1$ なので，(1)で $y=\dfrac1x$，$xy=1$ としたのと同じ．\\
-\hspace*{1.5em}(i)\ $x^2+\dfrac1{x^2}=\left(x+\dfrac1x\right)^2-2=9-2=7$\\[2pt]
-\hspace*{1.5em}(ii)\ $x^3+\dfrac1{x^3}=\left(x+\dfrac1x\right)^3-3\left(x+\dfrac1x\right)=27-9=18$\\[2pt]
+\hspace*{1.5em}(i)\ $x^2+\dfrac1{x^2}=\left(x+\dfrac1x\right)^2-2=9-2={}$\kotae{$7$}\\[2pt]
+\hspace*{1.5em}(ii)\ $x^3+\dfrac1{x^3}=\left(x+\dfrac1x\right)^3-3\left(x+\dfrac1x\right)=27-9={}$\kotae{$18$}\\[2pt]
 (3)\ (i)\ $(x+y+z)^2=x^2+y^2+z^2+2(xy+yz+zx)$ より\\
 \hspace*{1.5em}$x^2+y^2+z^2=(x+y+z)^2-2(xy+yz+zx)=2^2-2\cdot(-1)=6$\\[2pt]
 \kousiki[定理]{$x^2+y^2+z^2=(x+y+z)^2-2(xy+yz+zx)$}
 \hspace*{1.5em}(ii)\ $(xy+yz+zx)^2=x^2y^2+y^2z^2+z^2x^2+2(xy\cdot yz+yz\cdot zx+zx\cdot xy)$\\
 \hspace*{1.5em}ここで $xy\cdot yz+yz\cdot zx+zx\cdot xy=xyz(x+y+z)$ だから\\
-\hspace*{1.5em}$x^2y^2+y^2z^2+z^2x^2=(xy+yz+zx)^2-2xyz(x+y+z)=(-1)^2-2\cdot(-2)\cdot2=9$
+\hspace*{1.5em}$x^2y^2+y^2z^2+z^2x^2=(xy+yz+zx)^2-2xyz(x+y+z)=(-1)^2-2\cdot(-2)\cdot2={}$\kotae{$9$}
 \end{kai}
 
 \ans{6}{実数（有理数・無理数）}
@@ -1315,13 +1315,13 @@ $A-B=(2x^2-3x+1)-(x^2+5x-4)=2x^2-3x+1-x^2-5x+4$\\
 \textbf{3}\ (2)は周期を見つけ，余りで何番目かを決める
 \end{steps}
 (1)\ (i)\ $x=0.777\cdots$ とおくと $10x=7.777\cdots$．引いて $9x=7$．\quad $x=\dfrac79$\\[2pt]
-\hspace*{1.5em}(ii)\ $y=0.4545\cdots$ とおくと $100y=45.4545\cdots$．引いて $99y=45$．\quad $y=\dfrac{45}{99}=\dfrac5{11}$\\[2pt]
+\hspace*{1.5em}(ii)\ $y=0.4545\cdots$ とおくと $100y=45.4545\cdots$．引いて $99y=45$．\quad $y=\dfrac{45}{99}={}$\kotae{$\dfrac5{11}$}\\[2pt]
 \hspace*{1.5em}(iii)\ $z=0.216216\cdots$ とおくと $1000z=216.216\cdots$．引いて $999z=216$．\\
-\hspace*{1.5em}$z=\dfrac{216}{999}=\dfrac{8}{37}$\quad（分子分母を27で約分）\\[2pt]
+\hspace*{1.5em}$z=\dfrac{216}{999}={}$\kotae{$\dfrac{8}{37}$}\quad（分子分母を27で約分）\\[2pt]
 (2)\ (i)\ 実際に割り算すると $3\div7=0.428571\,428571\cdots$ となり，428571 がくり返される．\\
 \hspace*{1.5em}よって\quad $\dfrac37=0.\dot42857\dot1$\\[2pt]
 \hspace*{1.5em}(ii)\ \point{6個の数字のくり返し}．小数第 $n$ 位の数字は，$n$ を6で割った余りで決まる．\\
-\hspace*{1.5em}$2000=6\times333+2$ より余りは2なので，小数第2位の数字と同じで\quad $2$
+\hspace*{1.5em}$2000=6\times333+2$ より余りは2なので，小数第2位の数字と同じで\quad \kotae{$2$}
 \end{kai}
 
 \ans{7}{無理数の計算（有理化）}
@@ -1332,13 +1332,13 @@ $A-B=(2x^2-3x+1)-(x^2+5x-4)=2x^2-3x+1-x^2-5x+4$\\
 \textbf{2}\ 項が3つなら2つをまとめて1回目の有理化，残りの $\sqrt{\ }$ をもう一度有理化
 \end{steps}
 (1)\ 分母分子に $\sqrt7-2$ を掛けて\\
-\hspace*{1.5em}$\dfrac{1}{\sqrt7+2}=\dfrac{\sqrt7-2}{(\sqrt7+2)(\sqrt7-2)}=\dfrac{\sqrt7-2}{7-4}=\dfrac{\sqrt7-2}{3}$\\[4pt]
+\hspace*{1.5em}$\dfrac{1}{\sqrt7+2}=\dfrac{\sqrt7-2}{(\sqrt7+2)(\sqrt7-2)}=\dfrac{\sqrt7-2}{7-4}={}$\kotae{$\dfrac{\sqrt7-2}{3}$}\\[4pt]
 \kousiki[定理]{$(a+b)(a-b)=a^2-b^2$}
 (2)\ 項が3つあるので，\point{2つをひとまとめにして} $(2+\sqrt2)+\sqrt6$ と見る．\\
 \hspace*{1.5em}分母分子に $(2+\sqrt2)-\sqrt6$ を掛けると，分母は\\
 \hspace*{1.5em}$(2+\sqrt2)^2-(\sqrt6)^2=4+4\sqrt2+2-6=4\sqrt2$\quad（$\sqrt{\ }$ が1つ減る）\\
 \hspace*{1.5em}よって\quad $\dfrac{2+\sqrt2-\sqrt6}{4\sqrt2}$．さらに分母分子に $\sqrt2$ を掛けて\\[2pt]
-\hspace*{1.5em}$=\dfrac{(2+\sqrt2-\sqrt6)\sqrt2}{8}=\dfrac{2\sqrt2+2-2\sqrt3}{8}=\dfrac{1+\sqrt2-\sqrt3}{4}$
+\hspace*{1.5em}$=\dfrac{(2+\sqrt2-\sqrt6)\sqrt2}{8}=\dfrac{2\sqrt2+2-2\sqrt3}{8}={}$\kotae{$\dfrac{1+\sqrt2-\sqrt3}{4}$}
 \end{kai}
 
 \ans{8}{無理数の計算（数値代入）}
@@ -1350,11 +1350,11 @@ $A-B=(2x^2-3x+1)-(x^2+5x-4)=2x^2-3x+1-x^2-5x+4$\\
 \textbf{3}\ 1次式にしてから値を代入する
 \end{steps}
 (1)\ \point{$\sqrt5$ を単独にして2乗}\quad $x=\dfrac{\sqrt5+1}{2}$ より $2x-1=\sqrt5$．\\
-\hspace*{1.5em}両辺を2乗して $4x^2-4x+1=5$，\quad $4x^2-4x=4$．\quad よって\quad $x^2-x=1$\\[2pt]
+\hspace*{1.5em}両辺を2乗して $4x^2-4x+1=5$，\quad $4x^2-4x=4$．\quad よって\quad $x^2-x={}$\kotae{$1$}\\[2pt]
 (2)\ (1)より $x^2=x+1$．これを使って次数を下げる．\\
 \hspace*{1.5em}$x^3=x\cdot x^2=x(x+1)=x^2+x=(x+1)+x=2x+1$\\
 \hspace*{1.5em}よって\quad $2x^3-3x^2-x+4=2(2x+1)-3(x+1)-x+4$\\
-\hspace*{1.5em}$=4x+2-3x-3-x+4=3$\\
+\hspace*{1.5em}$=4x+2-3x-3-x+4={}$\kotae{$3$}\\
 \hspace*{1.5em}\point{別解：$2x^3-3x^2-x+4$ を $x^2-x-1$ で割ると，商 $2x-1$，余り $3$．$x^2-x-1=0$ だから値は余りの $3$}
 \end{kai}
 
@@ -1366,7 +1366,7 @@ $A-B=(2x^2-3x+1)-(x^2+5x-4)=2x^2-3x+1-x^2-5x+4$\\
 \textbf{2}\ (2)は分母を有理化して形をそろえる\\
 \textbf{3}\ 正の数どうしは2乗して比べる
 \end{steps}
-(1)\ $16<19<25$ より $\sqrt{16}<\sqrt{19}<\sqrt{25}$．\quad よって $4<\sqrt{19}<5$\\
+(1)\ $16<19<25$ より $\sqrt{16}<\sqrt{19}<\sqrt{25}$．\quad よって \kotae{$4<\sqrt{19}<5$}\\
 \kousiki[性質]{$0\leqq a<b$ のとき\quad $\sqrt a<\sqrt b$}
 \hspace*{1.5em}\point{示すべき式を先に書かない．根拠 → 結論の順に書く}\\[2pt]
 (2)\ それぞれ分母を有理化する．\\
@@ -1374,7 +1374,7 @@ $A-B=(2x^2-3x+1)-(x^2+5x-4)=2x^2-3x+1-x^2-5x+4$\\
 \hspace*{1.5em}$\dfrac{2}{\sqrt{11}-\sqrt7}=\dfrac{2(\sqrt{11}+\sqrt7)}{11-7}=\dfrac{\sqrt{11}+\sqrt7}{2}$\\[2pt]
 \hspace*{1.5em}あとは分子の $3$ と $\sqrt{11}$ を比べればよい．$3=\sqrt9$ で，$9<11$ より $3<\sqrt{11}$．\\
 \hspace*{1.5em}両辺に $\sqrt7$ を加えて2で割ると\quad $\dfrac{3+\sqrt7}{2}<\dfrac{\sqrt{11}+\sqrt7}{2}$\\[2pt]
-\hspace*{1.5em}よって\quad $\dfrac{1}{3-\sqrt7}<\dfrac{2}{\sqrt{11}-\sqrt7}$
+\hspace*{1.5em}よって\quad \kotae{$\dfrac{1}{3-\sqrt7}<\dfrac{2}{\sqrt{11}-\sqrt7}$}
 \end{kai}
 
 \ans{10}{整数部分・小数部分}
@@ -1386,14 +1386,14 @@ $A-B=(2x^2-3x+1)-(x^2+5x-4)=2x^2-3x+1-x^2-5x+4$\\
 \textbf{3}\ $b$ の式を変形し，$b+2=\sqrt7$ を利用する
 \end{steps}
 (1)\ $4<7<9$ より $2<\sqrt7<3$．よって整数部分は\quad $a=2$\\
-\hspace*{1.5em}小数部分は\quad $b=\sqrt7-2$\\
+\hspace*{1.5em}小数部分は\quad \kotae{$b=\sqrt7-2$}\\
 \kousiki[定義]{整数部分 $a$：$a\leqq x<a+1$ をみたす整数．\quad 小数部分：$x-a$\quad（$0\leqq x-a<1$）}
 \hspace*{1.5em}\point{「小数部分 $=0.6457\cdots$」のように答えない．$\sqrt7-a$ の形で表す}\\[2pt]
 (2)\ \point{$b+2=\sqrt7$ を利用}．$b(b+4)=b^2+4b=(b+2)^2-4$ だから\\
-\hspace*{1.5em}$b(b+4)=(\sqrt7)^2-4=7-4=3$\\[2pt]
+\hspace*{1.5em}$b(b+4)=(\sqrt7)^2-4=7-4={}$\kotae{$3$}\\[2pt]
 (3)\ $\dfrac1b=\dfrac1{\sqrt7-2}=\dfrac{\sqrt7+2}{(\sqrt7-2)(\sqrt7+2)}=\dfrac{\sqrt7+2}{3}$\\[2pt]
 \hspace*{1.5em}$2<\sqrt7<3$ より $4<\sqrt7+2<5$．各辺を3で割って\quad $\dfrac43<\dfrac1b<\dfrac53$\\[2pt]
-\hspace*{1.5em}$1.33\cdots<\dfrac1b<1.66\cdots$ だから，整数部分は\quad $1$
+\hspace*{1.5em}$1.33\cdots<\dfrac1b<1.66\cdots$ だから，整数部分は\quad \kotae{$1$}
 \end{kai}
 
 \ans{11}{絶対値記号}
@@ -1404,15 +1404,15 @@ $A-B=(2x^2-3x+1)-(x^2+5x-4)=2x^2-3x+1-x^2-5x+4$\\
 \textbf{2}\ 符号に応じて絶対値をはずす（$x$ を含むときは場合分け）
 \end{steps}
 (1)\ $\sqrt3=1.73\cdots$ だから，$\sqrt3-2<0$，\quad $1-\sqrt3<0$．\\
-\hspace*{1.5em}よって\quad $|\sqrt3-2|+|1-\sqrt3|=-(\sqrt3-2)-(1-\sqrt3)=-\sqrt3+2-1+\sqrt3=1$\\[2pt]
+\hspace*{1.5em}よって\quad $|\sqrt3-2|+|1-\sqrt3|=-(\sqrt3-2)-(1-\sqrt3)=-\sqrt3+2-1+\sqrt3={}$\kotae{$1$}\\[2pt]
 (2)\ 中身が0になるのは $x=-2,\ 3$．この2点で符号が変わる．\\
 \kousiki[定義]{$|A|=\begin{cases}A & (A\geqq0)\\ -A & (A<0)\end{cases}$}
 \hspace*{1.5em}(i)\ $x<-2$ のとき，$x+2<0$，$x-3<0$ だから\\
-\hspace*{3em}$P=-(x+2)-(x-3)=-2x+1$\\
+\hspace*{3em}$P=-(x+2)-(x-3)={}$\kotae{$-2x+1$}\\
 \hspace*{1.5em}(ii)\ $-2\leqq x\leqq3$ のとき，$x+2\geqq0$，$x-3\leqq0$ だから\\
-\hspace*{3em}$P=(x+2)-(x-3)=5$\\
+\hspace*{3em}$P=(x+2)-(x-3)={}$\kotae{$5$}\\
 \hspace*{1.5em}(iii)\ $3<x$ のとき，$x+2>0$，$x-3>0$ だから\\
-\hspace*{3em}$P=(x+2)+(x-3)=2x-1$
+\hspace*{3em}$P=(x+2)+(x-3)={}$\kotae{$2x-1$}
 \end{kai}
 
 \ans{12}{文字式の平方根}
@@ -1428,9 +1428,9 @@ $x^2-4x+4=(x-2)^2$，$x^2+6x+9=(x+3)^2$ だから\\
 \kousiki[性質]{$\sqrt{A^2}=|A|$\quad（$\sqrt{A^2}=A$ とは限らない）}
 中身が0になる $x=-3,\ 2$ で場合分けする．\\[2pt]
 \kousiki[定義]{$|A|=\begin{cases}A & (A\geqq0)\\ -A & (A<0)\end{cases}$}
-(i)\ $x<-3$ のとき\quad $x-2<0$，$x+3<0$ より\quad $-(x-2)-(x+3)=-2x-1$\\
-(ii)\ $-3\leqq x\leqq2$ のとき\quad $x-2\leqq0$，$x+3\geqq0$ より\quad $-(x-2)+(x+3)=5$\\
-(iii)\ $2<x$ のとき\quad $x-2>0$，$x+3>0$ より\quad $(x-2)+(x+3)=2x+1$
+(i)\ $x<-3$ のとき\quad $x-2<0$，$x+3<0$ より\quad $-(x-2)-(x+3)={}$\kotae{$-2x-1$}\\
+(ii)\ $-3\leqq x\leqq2$ のとき\quad $x-2\leqq0$，$x+3\geqq0$ より\quad $-(x-2)+(x+3)={}$\kotae{$5$}\\
+(iii)\ $2<x$ のとき\quad $x-2>0$，$x+3>0$ より\quad $(x-2)+(x+3)={}$\kotae{$2x+1$}
 \end{kai}
 
 \ans{13}{2重根号}
@@ -1444,14 +1444,14 @@ $x^2-4x+4=(x-2)^2$，$x^2+6x+9=(x+3)^2$ だから\\
 (1)\ たして7，かけて10 となる2数は 5 と 2．\\
 \kousiki[定理]{$\sqrt{(a+b)\pm2\sqrt{ab}}=\sqrt a\pm\sqrt b$\quad（$a>b>0$）}
 \hspace*{1.5em}$\sqrt{7+2\sqrt{10}}=\sqrt5+\sqrt2$，\quad $\sqrt{7-2\sqrt{10}}=\sqrt5-\sqrt2$\\
-\hspace*{1.5em}よって\quad 与式 $=(\sqrt5+\sqrt2)+(\sqrt5-\sqrt2)=2\sqrt5$\\[2pt]
+\hspace*{1.5em}よって\quad 与式 $=(\sqrt5+\sqrt2)+(\sqrt5-\sqrt2)={}$\kotae{$2\sqrt5$}\\[2pt]
 (2)\ $4\sqrt6=2\sqrt{24}$ と変形する．たして11，かけて24 となる2数は 8 と 3．\\
 \hspace*{1.5em}$\sqrt{11\mp2\sqrt{24}}=\sqrt8\mp\sqrt3=2\sqrt2\mp\sqrt3$（複号同順）\\
-\hspace*{1.5em}与式 $=(2\sqrt2-\sqrt3)-(2\sqrt2+\sqrt3)=-2\sqrt3$\\
+\hspace*{1.5em}与式 $=(2\sqrt2-\sqrt3)-(2\sqrt2+\sqrt3)={}$\kotae{$-2\sqrt3$}\\
 \hspace*{1.5em}\point{$\sqrt8-\sqrt3$ のように大きい方を前に書く．$\sqrt3-\sqrt8<0$ は根号の値として不適}\\[2pt]
 (3)\ \point{内側の $\sqrt{\ }$ の前に2をつくる}．分母分子に2を掛けて\\
 \hspace*{1.5em}$\sqrt{4\pm\sqrt{15}}=\sqrt{\dfrac{8\pm2\sqrt{15}}{2}}=\dfrac{\sqrt{8\pm2\sqrt{15}}}{\sqrt2}=\dfrac{\sqrt5\pm\sqrt3}{\sqrt2}$（複号同順）\\[2pt]
-\hspace*{1.5em}与式 $=\dfrac{(\sqrt5+\sqrt3)-(\sqrt5-\sqrt3)}{\sqrt2}=\dfrac{2\sqrt3}{\sqrt2}=\sqrt6$
+\hspace*{1.5em}与式 $=\dfrac{(\sqrt5+\sqrt3)-(\sqrt5-\sqrt3)}{\sqrt2}=\dfrac{2\sqrt3}{\sqrt2}={}$\kotae{$\sqrt6$}
 \end{kai}
 
 \ans{14}{文字係数の方程式}
@@ -1463,12 +1463,12 @@ $x^2-4x+4=(x-2)^2$，$x^2+6x+9=(x+3)^2$ だから\\
 \textbf{3}\ 係数 $=0$ なら右辺が0かどうかで場合分け
 \end{steps}
 $ax+2=x+b$ より\quad $(a-1)x=b-2$\\[2pt]
-(i)\ $a\neq1$ のとき，両辺を $a-1\ (\neq0)$ で割って\quad $x=\dfrac{b-2}{a-1}$\\[2pt]
+(i)\ $a\neq1$ のとき，両辺を $a-1\ (\neq0)$ で割って\quad \kotae{$x=\dfrac{b-2}{a-1}$}\\[2pt]
 (ii)\ $a=1$ のとき，方程式は $0\cdot x=b-2$ となる．左辺はつねに0．\\
 \hspace*{1.5em}$b\neq2$ のとき，右辺は0でないので，これをみたす $x$ は存在しない．\\
 \hspace*{1.5em}$b=2$ のとき，$0\cdot x=0$ となり，すべての $x$ がみたす．\\[2pt]
 以上より\quad
-$\begin{cases}a\neq1\ \text{のとき，}\ x=\dfrac{b-2}{a-1}\\ a=1,\ b\neq2\ \text{のとき，解なし}\\ a=1,\ b=2\ \text{のとき，すべての実数}\end{cases}$
+\kotae{$\begin{cases}a\neq1\ \text{のとき，}\ x=\dfrac{b-2}{a-1}\\ a=1,\ b\neq2\ \text{のとき，解なし}\\ a=1,\ b=2\ \text{のとき，すべての実数}\end{cases}$}
 \end{kai}
 
 \ans{15}{1次不等式}
@@ -1480,11 +1480,11 @@ $\begin{cases}a\neq1\ \text{のとき，}\ x=\dfrac{b-2}{a-1}\\ a=1,\ b\neq2\ \t
 \textbf{3}\ $a$ で割る（負なら向きを逆に）
 \end{steps}
 (1)\ $x$ の項を左辺，定数項を右辺に移項して\quad $3x-5x>-4-2$，\quad $-2x>-6$\\
-\hspace*{1.5em}両辺を $-2$ で割って（向きが逆）\quad $x<3$\\[2pt]
+\hspace*{1.5em}両辺を $-2$ で割って（向きが逆）\quad \kotae{$x<3$}\\[2pt]
 \kousiki[性質]{不等式の両辺に負の数を掛けたり負の数で割ったりすると，不等号の向きが変わる}
 (2)\ 分母 3，2，4 の最小公倍数12を両辺に掛けて\\
 \hspace*{1.5em}$8x-6\geqq9x-4$\\
-\hspace*{1.5em}移項して $8x-9x\geqq-4+6$，\quad $-x\geqq2$．\quad 両辺に $-1$ を掛けて\quad $x\leqq-2$
+\hspace*{1.5em}移項して $8x-9x\geqq-4+6$，\quad $-x\geqq2$．\quad 両辺に $-1$ を掛けて\quad \kotae{$x\leqq-2$}
 \end{kai}
 
 \ans{16}{連立不等式}
@@ -1496,7 +1496,7 @@ $\begin{cases}a\neq1\ \text{のとき，}\ x=\dfrac{b-2}{a-1}\\ a=1,\ b\neq2\ \t
 \end{steps}
 ①より\quad $2x>7-1$，$2x>6$，\quad $x>3$\\
 ②より\quad $3x\leqq10+5$，$3x\leqq15$，\quad $x\leqq5$\\[2pt]
-数直線で重なった部分をとって\quad $3<x\leqq5$\\
+数直線で重なった部分をとって\quad \kotae{$3<x\leqq5$}\\
 \point{端の点が含まれるか（$>$ か $\geqq$ か）に注意．$x=3$ は含まず，$x=5$ は含む}
 \end{kai}
 
@@ -1508,10 +1508,10 @@ $\begin{cases}a\neq1\ \text{のとき，}\ x=\dfrac{b-2}{a-1}\\ a=1,\ b\neq2\ \t
 \textbf{2}\ $a\neq0$ なら $a$ で割る（負なら向きが逆）\\
 \textbf{3}\ $a=0$ なら $0<b$ が成りたつかで判断
 \end{steps}
-(i)\ $a>0$ のとき，両辺を $a$ で割って（向きはそのまま）\quad $x<\dfrac ba$\\[2pt]
-(ii)\ $a<0$ のとき，両辺を $a$ で割って（向きが逆）\quad $x>\dfrac ba$\\[2pt]
+(i)\ $a>0$ のとき，両辺を $a$ で割って（向きはそのまま）\quad \kotae{$x<\dfrac ba$}\\[2pt]
+(ii)\ $a<0$ のとき，両辺を $a$ で割って（向きが逆）\quad \kotae{$x>\dfrac ba$}\\[2pt]
 (iii)\ $a=0$ のとき，不等式は $0\cdot x<b$，つまり $0<b$ となる．左辺はつねに0なので，\\
-\hspace*{1.5em}$b>0$ のとき，すべての実数．\quad $b\leqq0$ のとき，解なし．
+\hspace*{1.5em}$b>0$ のとき，\kotae{すべての実数}．\quad $b\leqq0$ のとき，\kotae{解なし}．
 \end{kai}
 
 \ans{18}{絶対値記号のついた1次方程式}
@@ -1522,7 +1522,7 @@ $\begin{cases}a\neq1\ \text{のとき，}\ x=\dfrac{b-2}{a-1}\\ a=1,\ b\neq2\ \t
 \textbf{2}\ 複数なら中身が0になる値で場合分けして絶対値をはずす\\
 \textbf{3}\ 求めた値が場合分けの範囲に入るか確かめる
 \end{steps}
-(1)\ $|x+2|=3$ より $x+2=3$ または $x+2=-3$．\quad よって\quad $x=1,\ -5$\\[2pt]
+(1)\ $|x+2|=3$ より $x+2=3$ または $x+2=-3$．\quad よって\quad \kotae{$x=1,\ -5$}\\[2pt]
 \kousiki[性質]{$c>0$ のとき\quad $|A|=c\iff A=\pm c$}
 (2)\ \point{絶対値の中身が0になる $x=0,\ 2$ で場合分け}\\
 \hspace*{1.5em}(i)\ $x<0$ のとき，$|x|=-x$，$|x-2|=-(x-2)$ だから\\
@@ -1531,7 +1531,7 @@ $\begin{cases}a\neq1\ \text{のとき，}\ x=\dfrac{b-2}{a-1}\\ a=1,\ b\neq2\ \t
 \hspace*{3em}$x-(x-2)=4$，\quad $0\cdot x=2$ となり，解なし．\\
 \hspace*{1.5em}(iii)\ $2<x$ のとき，$|x|=x$，$|x-2|=x-2$ だから\\
 \hspace*{3em}$x+(x-2)=4$，\quad $2x=6$，\quad $x=3$．これは $2<x$ をみたす．\\
-\hspace*{1.5em}よって\quad $x=-1,\ 3$\\
+\hspace*{1.5em}よって\quad \kotae{$x=-1,\ 3$}\\
 \hspace*{1.5em}\point{求めた値が，場合分けの範囲に入っているかを必ず確かめる}
 \end{kai}
 
@@ -1543,7 +1543,7 @@ $\begin{cases}a\neq1\ \text{のとき，}\ x=\dfrac{b-2}{a-1}\\ a=1,\ b\neq2\ \t
 \textbf{2}\ 複数なら場合分けし，各範囲との共通部分をとる\\
 \textbf{3}\ すべての場合をあわせる
 \end{steps}
-(1)\ $|x+1|<3$ より $-3<x+1<3$．各辺から1を引いて\quad $-4<x<2$\\[2pt]
+(1)\ $|x+1|<3$ より $-3<x+1<3$．各辺から1を引いて\quad \kotae{$-4<x<2$}\\[2pt]
 \kousiki[性質]{$c>0$ のとき\quad $|A|<c\iff-c<A<c$，\quad $|A|>c\iff A<-c,\ c<A$}
 (2)\ 中身が0になる $x=0,\ 2$ で場合分けする．\\
 \hspace*{1.5em}(i)\ $x<0$ のとき\quad $-x-(x-2)<4$，$-2x<2$，$x>-1$．\\
@@ -1552,7 +1552,7 @@ $\begin{cases}a\neq1\ \text{のとき，}\ x=\dfrac{b-2}{a-1}\\ a=1,\ b\neq2\ \t
 \hspace*{3em}よって\quad $0\leqq x\leqq2$ のすべて\\
 \hspace*{1.5em}(iii)\ $2<x$ のとき\quad $x+(x-2)<4$，$2x<6$，$x<3$．\\
 \hspace*{3em}$2<x$ との共通部分は\quad $2<x<3$\\
-\hspace*{1.5em}(i)〜(iii)をあわせて\quad $-1<x<3$
+\hspace*{1.5em}(i)〜(iii)をあわせて\quad \kotae{$-1<x<3$}
 \end{kai}
 
 \ans{20}{1次不等式の応用}
@@ -1571,7 +1571,7 @@ $\begin{cases}a\neq1\ \text{のとき，}\ x=\dfrac{b-2}{a-1}\\ a=1,\ b\neq2\ \t
 各辺を100倍して\quad $3600\leqq4x+6000-10x\leqq4800$，\quad $3600\leqq6000-6x\leqq4800$\\
 各辺から6000を引いて\quad $-2400\leqq-6x\leqq-1200$\\
 各辺を $-6$ で割って（向きが逆）\quad $200\leqq x\leqq400$．これは $0\leqq x\leqq600$ をみたす．\\[2pt]
-よって，4\,\% の食塩水を \textbf{200\,g 以上 400\,g 以下}にすればよい．
+よって，4\,\% の食塩水を \kotae{200\,g 以上 400\,g 以下}にすればよい．
 \end{kai}
 
 
@@ -1588,11 +1588,11 @@ $A=\{2,\ 4,\ 6,\ \cdots,\ 20\}$，\quad $B=\{3,\ 6,\ 9,\ 12,\ 15,\ 18\}$\\
 $A\cap B$ は2の倍数かつ3の倍数，つまり6の倍数だから\quad $A\cap B=\{6,\ 12,\ 18\}$\\[2pt]
 \kousiki[定義]{$A\subset B$：$A$ の要素がすべて $B$ の要素．\quad $\overline A$：全体集合のうち $A$ に属さない要素全体}
 (1)\ (i)\ 9は奇数なので $A$ の要素でない．\quad $9\notin A$\\
-\hspace*{1.5em}(ii)\ 12は6の倍数．\quad $12\in A\cap B$\\
-\hspace*{1.5em}(iii)\ $A\cap B$ の要素はすべて $A$ の要素．\quad $A\cap B\subset A$\\
-\hspace*{1.5em}(iv)\ $\{6,\ 12,\ 18\}$ の要素はすべて $B$ の要素．\quad $B\supset\{6,\ 12,\ 18\}$\\[2pt]
+\hspace*{1.5em}(ii)\ 12は6の倍数．\quad \kotae{$12\in A\cap B$}\\
+\hspace*{1.5em}(iii)\ $A\cap B$ の要素はすべて $A$ の要素．\quad \kotae{$A\cap B\subset A$}\\
+\hspace*{1.5em}(iv)\ $\{6,\ 12,\ 18\}$ の要素はすべて $B$ の要素．\quad \kotae{$B\supset\{6,\ 12,\ 18\}$}\\[2pt]
 (2)\ $\overline A$ は2の倍数でない数，つまり奇数の集合．\\
-\hspace*{1.5em}$\overline A\cap B$ は「奇数である3の倍数」だから\quad $\{3,\ 9,\ 15\}$
+\hspace*{1.5em}$\overline A\cap B$ は「奇数である3の倍数」だから\quad \kotae{$\{3,\ 9,\ 15\}$}
 \end{kai}
 
 \ans{22}{集合の関係}
@@ -1604,15 +1604,15 @@ $A\cap B$ は2の倍数かつ3の倍数，つまり6の倍数だから\quad $A\c
 \textbf{3}\ 共通部分（重なり）・和集合（合わせたもの）を読む
 \end{steps}
 $A$ は $-2$ 以上 $2$ 以下，$B$ は $0$ より小さいか $3$ より大きい範囲．\\[2pt]
-(1)\ $A$ に含まれない部分だから\quad $\overline A=\{x\,|\,x<-2,\ 2<x\}$\\
+(1)\ $A$ に含まれない部分だから\quad \kotae{$\overline A=\{x\,|\,x<-2,\ 2<x\}$}\\
 \hspace*{1.5em}\point{補集合では端の等号がつけかわる（$\leqq$ ↔ $<$）}\\[2pt]
-(2)\ $B$ に含まれない部分だから\quad $\overline B=\{x\,|\,0\leqq x\leqq3\}$\\[2pt]
-(3)\ $A$ と $B$ が重なる部分は $-2\leqq x<0$ だから\quad $A\cap B=\{x\,|\,-2\leqq x<0\}$\\[2pt]
+(2)\ $B$ に含まれない部分だから\quad \kotae{$\overline B=\{x\,|\,0\leqq x\leqq3\}$}\\[2pt]
+(3)\ $A$ と $B$ が重なる部分は $-2\leqq x<0$ だから\quad \kotae{$A\cap B=\{x\,|\,-2\leqq x<0\}$}\\[2pt]
 (4)\ $A$ と $B$ を合わせると，$x<0$ と $-2\leqq x\leqq2$ はつながって $x\leqq2$ となるから\\
-\hspace*{1.5em}$A\cup B=\{x\,|\,x\leqq2,\ 3<x\}$\\[2pt]
+\hspace*{1.5em}\kotae{$A\cup B=\{x\,|\,x\leqq2,\ 3<x\}$}\\[2pt]
 (5)\ $\overline A$（$x<-2,\ 2<x$）と $B$（$x<0,\ 3<x$）の重なりだから\\
-\hspace*{1.5em}$\overline A\cap B=\{x\,|\,x<-2,\ 3<x\}$\\[2pt]
-(6)\ $A$（$-2\leqq x\leqq2$）と $\overline B$（$0\leqq x\leqq3$）を合わせて\quad $A\cup\overline B=\{x\,|\,-2\leqq x\leqq3\}$\\[2pt]
+\hspace*{1.5em}$\overline A\cap B={}$\kotae{$\{x\,|\,x<-2,\ 3<x\}$}\\[2pt]
+(6)\ $A$（$-2\leqq x\leqq2$）と $\overline B$（$0\leqq x\leqq3$）を合わせて\quad $A\cup\overline B={}$\kotae{$\{x\,|\,-2\leqq x\leqq3\}$}\\[2pt]
 （(5)と(6)はド・モルガンの法則 $\overline{A\cup\overline B}=\overline A\cap B$ により，互いに補集合の関係になっている．）
 \kousiki[定理]{ド・モルガンの法則\quad $\overline{A\cup B}=\overline A\cap\overline B$，\quad $\overline{A\cap B}=\overline A\cup\overline B$}
 \end{kai}
@@ -1626,15 +1626,15 @@ $A$ は $-2$ 以上 $2$ 以下，$B$ は $0$ より小さいか $3$ より大き
 \textbf{3}\ 和集合は包含と排除の原理で求める
 \end{steps}
 (1)\ $200\div2=100$，\quad $200\div3=66$ 余り2，\quad $200\div7=28$ 余り4 より\\
-\hspace*{1.5em}$n(A)=100$，\quad $n(B)=66$，\quad $n(C)=28$\\[2pt]
+\hspace*{1.5em}$n(A)=100$，\quad $n(B)=66$，\quad \kotae{$n(C)=28$}\\[2pt]
 (2)\ 2と3，3と7，7と2はそれぞれ互いに素なので，最小公倍数はその積．\\
 \hspace*{1.5em}$A\cap B$ は6の倍数：$200\div6=33$ 余り2 より\quad $n(A\cap B)=33$\\
 \hspace*{1.5em}$B\cap C$ は21の倍数：$200\div21=9$ 余り11 より\quad $n(B\cap C)=9$\\
-\hspace*{1.5em}$C\cap A$ は14の倍数：$200\div14=14$ 余り4 より\quad $n(C\cap A)=14$\\[2pt]
+\hspace*{1.5em}$C\cap A$ は14の倍数：$200\div14=14$ 余り4 より\quad \kotae{$n(C\cap A)=14$}\\[2pt]
 (3)\ $A\cap B\cap C$ は42の倍数：$200\div42=4$ 余り32 より\quad $n(A\cap B\cap C)=4$\\[2pt]
 \hspace*{1.5em}\point{$n(A\cup B\cup C)=n(A)+n(B)+n(C)-n(A\cap B)-n(B\cap C)-n(C\cap A)+n(A\cap B\cap C)$}\\
 \kousiki[定理]{$n(A\cup B\cup C)=n(A)+n(B)+n(C)-n(A\cap B)-n(B\cap C)-n(C\cap A)+n(A\cap B\cap C)$}
-\hspace*{1.5em}$n(A\cup B\cup C)=100+66+28-33-9-14+4=142$
+\hspace*{1.5em}$n(A\cup B\cup C)=100+66+28-33-9-14+4={}$\kotae{$142$}
 \end{kai}
 
 \ans{24}{命題の真偽}
@@ -1653,11 +1653,11 @@ $A$ は $-2$ 以上 $2$ 以下，$B$ は $0$ より小さいか $3$ より大き
 \hspace*{1.5em}裏：$x<2$ または $y<2$ ならば $xy<4$．\\
 \hspace*{3em}$x=1,\ y=4$ のとき $x<2$ だが $xy=4$．成り立たないから\quad 偽\\
 \hspace*{1.5em}対偶：$xy<4$ ならば $x<2$ または $y<2$．\\
-\hspace*{3em}もとの命題が真だから，対偶も\quad 真\\
+\hspace*{3em}もとの命題が真だから，対偶も\quad \kotae{真}\\
 \kousiki[性質]{もとの命題と対偶の真偽は一致する}
 \hspace*{1.5em}\point{逆と裏は互いに対偶の関係なので，真偽が一致する}\\[2pt]
 (2)\ 与えられた命題の対偶は「$x=2$ ならば $x^2=4$」．\\
-\hspace*{1.5em}$x=2$ のとき $x^2=2^2=4$ だから，対偶は真．よって，もとの命題も真である．\\[2pt]
+\hspace*{1.5em}$x=2$ のとき $x^2=2^2=4$ だから，対偶は真．よって，\kotae{もとの命題も真}である．\\[2pt]
 (3)\ \point{結論を否定して始め，矛盾を導く}\\
 \hspace*{1.5em}$\sqrt3$ が有理数であると仮定すると，互いに素な自然数 $m,\ n$ を用いて $\sqrt3=\dfrac nm$ と表せる．\\
 \hspace*{1.5em}両辺を2乗して $3=\dfrac{n^2}{m^2}$，\quad $3m^2=n^2$ ……①．よって $n^2$ は3の倍数．\\
@@ -1679,19 +1679,19 @@ $A$ は $-2$ 以上 $2$ 以下，$B$ は $0$ より小さいか $3$ より大き
 \end{steps}
 (1)\ $x^2=9$ を解くと $x=\pm3$．\\
 \kousiki[定義]{$p\Rightarrow q$ が真のとき，$p$ は $q$ であるための十分条件，$q$ は $p$ であるための必要条件}
-\hspace*{1.5em}「$x=3\Rightarrow x^2=9$」は真．「$x^2=9\Rightarrow x=3$」は $x=-3$ が反例で偽．\quad \textbf{十分条件}\\[2pt]
+\hspace*{1.5em}「$x=3\Rightarrow x^2=9$」は真．「$x^2=9\Rightarrow x=3$」は $x=-3$ が反例で偽．\quad \kotae{十分条件}\\[2pt]
 (2)\ $|p-2|<3$ より $-3<p-2<3$，\quad $-1<p<5$．\quad $|p|<1$ より $-1<p<1$．\\
 \hspace*{1.5em}$\{p\,|\,-1<p<1\}\subset\{p\,|\,-1<p<5\}$ だから，「$|p|<1\Rightarrow|p-2|<3$」は真，逆は偽（反例 $p=3$）．\\
-\hspace*{1.5em}よって $|p-2|<3$ は\quad \textbf{必要条件}\\[2pt]
+\hspace*{1.5em}よって $|p-2|<3$ は\quad \kotae{必要条件}\\[2pt]
 (3)\ $5m+n=4m+(m+n)$ で，$4m$ は4の倍数．\\
 \hspace*{1.5em}$m+n$ が4の倍数なら $5m+n$ も4の倍数．逆に $5m+n$ が4の倍数なら $m+n=(5m+n)-4m$ も4の倍数．\\
-\hspace*{1.5em}両方向とも真だから\quad \textbf{必要十分条件}\\[2pt]
+\hspace*{1.5em}両方向とも真だから\quad \kotae{必要十分条件}\\[2pt]
 (4)\ $\mathrm{AB}=\mathrm{AC}$ なら $\triangle\mathrm{ABC}$ は二等辺三角形．\\
-\hspace*{1.5em}逆は，$\mathrm{BA}=\mathrm{BC}$ の二等辺三角形（$\mathrm{AB}\neq\mathrm{AC}$）が反例となり偽．\quad \textbf{十分条件}\\[2pt]
+\hspace*{1.5em}逆は，$\mathrm{BA}=\mathrm{BC}$ の二等辺三角形（$\mathrm{AB}\neq\mathrm{AC}$）が反例となり偽．\quad \kotae{十分条件}\\[2pt]
 (5)\ \point{否定を含む条件は対偶で考える}\\
 \hspace*{1.5em}「$x+y\neq5\Rightarrow(x\neq2$ または $y\neq3)$」の対偶は「$(x=2$ かつ $y=3)\Rightarrow x+y=5$」で真．\\
 \hspace*{1.5em}逆「$(x\neq2$ または $y\neq3)\Rightarrow x+y\neq5$」の対偶は「$x+y=5\Rightarrow(x=2$ かつ $y=3)$」で，\\
-\hspace*{1.5em}$x=1,\ y=4$ が反例．偽．\quad \textbf{十分条件}
+\hspace*{1.5em}$x=1,\ y=4$ が反例．偽．\quad \kotae{十分条件}
 \end{kai}
 
 \shouans{第3章}{2次関数}
@@ -1729,13 +1729,13 @@ $A$ は $-2$ 以上 $2$ 以下，$B$ は $0$ より小さいか $3$ より大き
 \node at (0,-3.4){\scriptsize (iv)};
 \end{tikzpicture}\\[4pt]
 (i)は点 $(0,\ -1)$ を通り $x$ 軸に平行な直線．(ii)は点 $(-2,\ 0)$ を通り $y$ 軸に平行な直線．\\
-(iii)は傾き1，$y$ 切片 $-2$．$x$ 軸との交点は $y=0$ として $x=2$．\\
-(iv)は傾き $-2$，$y$ 切片 $1$．$x$ 軸との交点は $-2x+1=0$ より $x=\dfrac12$．\\[4pt]
+(iii)は傾き1，$y$ 切片 $-2$．$x$ 軸との交点は $y=0$ として \kotae{$x=2$}．\\
+(iv)は傾き $-2$，$y$ 切片 $1$．$x$ 軸との交点は $-2x+1=0$ より \kotae{$x=\dfrac12$}．\\[4pt]
 (2)\ (i)\ $f(0)=|-2|+1=3$，\ $f(2)=0+1=1$，\ $f(5)=3+1=4$\\[2pt]
 \hspace*{1.5em}(ii)\ 絶対値をはずすと\quad $f(x)=\begin{cases}-x+3 & (x<2)\\ x-1 & (x\geqq2)\end{cases}$\\
 \kousiki[定義]{$|A|=\begin{cases}A & (A\geqq0)\\ -A & (A<0)\end{cases}$}
 \hspace*{1.5em}グラフは $x=2$ で折れ曲がるV字形で，$x=2$ のとき最小値 $f(2)=1$．\\
-\hspace*{1.5em}$0\leqq x\leqq3$ では，$f(0)=3$，$f(2)=1$，$f(3)=2$ より\quad 値域は\quad $1\leqq f(x)\leqq3$\\
+\hspace*{1.5em}$0\leqq x\leqq3$ では，$f(0)=3$，$f(2)=1$，$f(3)=2$ より\quad 値域は\quad \kotae{$1\leqq f(x)\leqq3$}\\
 \hspace*{1.5em}\point{両端の値 $f(0)=3$，$f(3)=2$ だけで「$2\leqq f(x)\leqq3$」としてはいけない}
 \end{kai}
 
@@ -1746,10 +1746,10 @@ $A$ は $-2$ 以上 $2$ 以下，$B$ は $0$ より小さいか $3$ より大き
 \textbf{1}\ 平行移動は座標に移動量を加える\\
 \textbf{2}\ 対称移動は，どの座標の符号が変わるかを考える
 \end{steps}
-(1)\ $x$ 座標に3，$y$ 座標に $-2$ を加えて\quad $(2+3,\ -3-2)=(5,\ -5)$\\[2pt]
-(2)\ $x$ 軸に関して対称：$y$ 座標の符号が変わる．\quad $(2,\ 3)$\\[2pt]
-(3)\ $y$ 軸に関して対称：$x$ 座標の符号が変わる．\quad $(-2,\ -3)$\\[2pt]
-(4)\ 原点に関して対称：両方の符号が変わる．\quad $(-2,\ 3)$\\
+(1)\ $x$ 座標に3，$y$ 座標に $-2$ を加えて\quad $(2+3,\ -3-2)={}$\kotae{$(5,\ -5)$}\\[2pt]
+(2)\ $x$ 軸に関して対称：$y$ 座標の符号が変わる．\quad \kotae{$(2,\ 3)$}\\[2pt]
+(3)\ $y$ 軸に関して対称：$x$ 座標の符号が変わる．\quad \kotae{$(-2,\ -3)$}\\[2pt]
+(4)\ 原点に関して対称：両方の符号が変わる．\quad \kotae{$(-2,\ 3)$}\\
 \kousiki[性質]{点 $(a,b)$ を　$x$ 軸対称 → $(a,-b)$，\quad $y$ 軸対称 → $(-a,b)$，\quad 原点対称 → $(-a,-b)$}
 \point{$x$ 軸対称は $y$ 座標の符号，$y$ 軸対称は $x$ 座標の符号，原点対称は両方の符号が変わる}
 \begin{center}
@@ -1781,12 +1781,12 @@ $A$ は $-2$ 以上 $2$ 以下，$B$ は $0$ より小さいか $3$ より大き
 (1)\ $y=-x^2+4x-1=-(x^2-4x)-1$\\
 \hspace*{1.5em}$x^2-4x=(x-2)^2-4$ だから\\
 \kousiki[定理]{$x^2+2px=(x+p)^2-p^2$}
-\hspace*{1.5em}$y=-\{(x-2)^2-4\}-1=-(x-2)^2+4-1=-(x-2)^2+3$\\
+\hspace*{1.5em}$y=-\{(x-2)^2-4\}-1=-(x-2)^2+4-1={}$\kotae{$-(x-2)^2+3$}\\
 \hspace*{1.5em}\point{$-\{\ \}$ をはずすとき，$-4$ が $+4$ になることに注意}\\[2pt]
 (2)\ $y=3x^2+6x+1=3(x^2+2x)+1$\\
 \hspace*{1.5em}$x^2+2x=(x+1)^2-1$ だから\\
 \hspace*{1.5em}$y=3\{(x+1)^2-1\}+1=3(x+1)^2-3+1=3(x+1)^2-2$\\
-\hspace*{1.5em}検算：$3(x+1)^2-2=3x^2+6x+3-2=3x^2+6x+1$\quad（一致）
+\hspace*{1.5em}検算：$3(x+1)^2-2=3x^2+6x+3-2={}$\kotae{$3x^2+6x+1$}\quad（一致）
 \end{kai}
 
 \ans{29}{2次関数 $y=a(x-p)^2+q$ のグラフ}
@@ -1848,13 +1848,13 @@ $A$ は $-2$ 以上 $2$ 以下，$B$ は $0$ より小さいか $3$ より大き
 \end{steps}
 (1)\ (i)\ $y=3x^2$ の頂点 $(0,\ 0)$ は $(2,\ -3)$ に移る．\quad $y=3(x-2)^2-3$\\
 \hspace*{1.5em}(ii)\ $y=x^2+4x+1=(x+2)^2-3$ より頂点は $(-2,\ -3)$．\\
-\hspace*{1.5em}これを移動すると $(-2+2,\ -3-3)=(0,\ -6)$．\quad $y=x^2-6$\\[2pt]
+\hspace*{1.5em}これを移動すると $(-2+2,\ -3-3)=(0,\ -6)$．\quad \kotae{$y=x^2-6$}\\[2pt]
 \kousiki[性質]{$y=f(x)$ を $x$ 軸方向に $p$，$y$ 軸方向に $q$ 平行移動 → $y-q=f(x-p)$}
 (2)\ どちらも $x^2$ の係数は2なので，頂点の移動を調べればよい．\\
 \hspace*{1.5em}①：$y=2(x^2-2x)+3=2(x-1)^2+1$ で頂点 $(1,\ 1)$\\
 \hspace*{1.5em}②：$y=2(x^2+4x)+5=2(x+2)^2-3$ で頂点 $(-2,\ -3)$\\
 \hspace*{1.5em}②の頂点から①の頂点へは，$x$ 方向に $1-(-2)=3$，$y$ 方向に $1-(-3)=4$．\\
-\hspace*{1.5em}よって，②を $x$ 軸方向に $3$，$y$ 軸方向に $4$ だけ平行移動すると①になる．\\
+\hspace*{1.5em}よって，②を \kotae{$x$ 軸方向に $3$，$y$ 軸方向に $4$} だけ平行移動すると①になる．\\
 \begin{center}
 \begin{tikzpicture}[x=5mm,y=3.5mm]
 \ax{-4.5}{3.5}{-4}{6.5}
@@ -1905,13 +1905,13 @@ $y=x^2+6x+5=(x+3)^2-4$ より，頂点は $(-3,\ -4)$，下に凸．\\[2pt]
 \end{center}
 \hspace*{1.5em}（点線がもとの放物線，実線が移動後）\\
 (i)\ $x$ 軸に関して対称移動：頂点 $(-3,\ 4)$，上に凸．\\
-\hspace*{1.5em}$y=-(x+3)^2+4$，すなわち\quad $y=-x^2-6x-5$\\
+\hspace*{1.5em}$y=-(x+3)^2+4$，すなわち\quad \kotae{$y=-x^2-6x-5$}\\
 \hspace*{1.5em}（$y$ を $-y$ におきかえて $-y=x^2+6x+5$ としても同じ）\\[2pt]
 (ii)\ $y$ 軸に関して対称移動：頂点 $(3,\ -4)$，下に凸．\\
-\hspace*{1.5em}$y=(x-3)^2-4$，すなわち\quad $y=x^2-6x+5$\\
+\hspace*{1.5em}$y=(x-3)^2-4$，すなわち\quad \kotae{$y=x^2-6x+5$}\\
 \hspace*{1.5em}（$x$ を $-x$ におきかえて $y=(-x)^2+6(-x)+5$ としても同じ）\\[2pt]
 (iii)\ 原点に関して対称移動：頂点 $(3,\ 4)$，上に凸．\\
-\hspace*{1.5em}$y=-(x-3)^2+4$，すなわち\quad $y=-x^2+6x-5$
+\hspace*{1.5em}$y=-(x-3)^2+4$，すなわち\quad \kotae{$y=-x^2+6x-5$}
 \end{kai}
 
 \ans{32}{放物線の移動}
@@ -1927,7 +1927,7 @@ $y=x^2+6x+5=(x+3)^2-4$ より，頂点は $(-3,\ -4)$，下に凸．\\[2pt]
 \hspace*{1.5em}頂点 $(2,\ -3)$ で下に凸．\\
 その前の移動「$x$ 軸方向に3」をもとにもどす（$x$ 軸方向に $-3$ 移動する）と，\\
 \hspace*{1.5em}頂点 $(-1,\ -3)$ で下に凸の放物線 $y=(x+1)^2-3=x^2+2x-2$．\\[2pt]
-これが $y=x^2+ax+b$ と一致するので\quad $a=2$，$b=-2$\\[2pt]
+これが $y=x^2+ax+b$ と一致するので\quad \kotae{$a=2$，$b=-2$}\\[2pt]
 \begin{center}
 \begin{tikzpicture}[x=5mm,y=4mm]
 \ax{-4}{5}{-4.5}{4.5}
@@ -1957,20 +1957,20 @@ $y=x^2+6x+5=(x+3)^2-4$ より，頂点は $(-3,\ -4)$，下に凸．\\[2pt]
 \end{steps}
 (1)\ 頂点が $(1,\ -2)$ だから $y=a(x-1)^2-2$ とおく．\\
 \kousiki[性質]{頂点 $(p,q)$ → $y=a(x-p)^2+q$，\quad $x$ 軸と $\alpha,\beta$ で交わる → $y=a(x-\alpha)(x-\beta)$}
-\hspace*{1.5em}点 $(3,\ 6)$ を通るので $6=a(3-1)^2-2$，\quad $4a=8$，\quad $a=2$．\quad $y=2(x-1)^2-2$\\[2pt]
+\hspace*{1.5em}点 $(3,\ 6)$ を通るので $6=a(3-1)^2-2$，\quad $4a=8$，\quad $a=2$．\quad \kotae{$y=2(x-1)^2-2$}\\[2pt]
 (2)\ $x$ 軸と $x=-1,\ 3$ で交わるから $y=a(x+1)(x-3)$ とおく．\\
-\hspace*{1.5em}点 $(0,\ 6)$ を通るので $6=a\cdot1\cdot(-3)$，\quad $a=-2$．\quad $y=-2(x+1)(x-3)$\\[2pt]
+\hspace*{1.5em}点 $(0,\ 6)$ を通るので $6=a\cdot1\cdot(-3)$，\quad $a=-2$．\quad \kotae{$y=-2(x+1)(x-3)$}\\[2pt]
 (3)\ $y=ax^2+bx+c$ とおく．3点を通るので\\
 \hspace*{1.5em}$a-b+c=6$ ……①，\quad $a+b+c=2$ ……②，\quad $4a+2b+c=6$ ……③\\
 \hspace*{1.5em}②$-$①より $2b=-4$，$b=-2$．①より $a+c=4$ ……④\\
 \hspace*{1.5em}③に $b=-2$ を代入して $4a+c=10$ ……⑤．\quad ⑤$-$④より $3a=6$，$a=2$，$c=2$\\
-\hspace*{1.5em}よって\quad $y=2x^2-2x+2$\\[2pt]
+\hspace*{1.5em}よって\quad \kotae{$y=2x^2-2x+2$}\\[2pt]
 (4)\ \point{$y$ 座標が等しい2点 $(-2,\ 7)$，$(2,\ 7)$ の中点の $x$ 座標が軸}．軸は $x=0$（$y$ 軸）．\\
 \hspace*{1.5em}よって $y=ax^2+c$ とおける．$(2,\ 7)$，$(1,\ 4)$ を通るので\\
-\hspace*{1.5em}$4a+c=7$，\quad $a+c=4$．\quad 引いて $3a=3$，$a=1$，$c=3$．\quad $y=x^2+3$\\[2pt]
+\hspace*{1.5em}$4a+c=7$，\quad $a+c=4$．\quad 引いて $3a=3$，$a=1$，$c=3$．\quad \kotae{$y=x^2+3$}\\[2pt]
 (5)\ 2点 $(0,\ 8)$，$(4,\ 8)$ の $y$ 座標が等しいので，軸は $x=\dfrac{0+4}{2}=2$．\\
 \hspace*{1.5em}$x$ 軸に接するので，頂点は $x$ 軸上にあり $(2,\ 0)$．\\
-\hspace*{1.5em}$y=a(x-2)^2$ とおく．$(0,\ 8)$ を通るので $8=4a$，$a=2$．\quad $y=2(x-2)^2$
+\hspace*{1.5em}$y=a(x-2)^2$ とおく．$(0,\ 8)$ を通るので $8=4a$，$a=2$．\quad \kotae{$y=2(x-2)^2$}
 \end{kai}
 
 \ans{34}{絶対値記号のついた関数のグラフ}
@@ -2028,7 +2028,7 @@ $y=x^2+6x+5=(x+3)^2-4$ より，頂点は $(-3,\ -4)$，下に凸．\\[2pt]
 \textbf{3}\ 両端と頂点の $y$ 座標を比べる（端が含まれるかに注意）
 \end{steps}
 (1)\ 傾きが負なので右下がりの直線．$x=-1$ のとき $y=5$，$x=2$ のとき $y=-4$．\\
-\hspace*{1.5em}$x=-1$ のとき最大値 $5$，\quad $x=2$ のとき最小値 $-4$
+\hspace*{1.5em}$x=-1$ のとき最大値 \kotae{$5$}，\quad $x=2$ のとき最小値 \kotae{$-4$}
 \begin{center}
 \begin{tikzpicture}[x=6mm,y=3mm]
 \ax{-2}{3}{-5.5}{6.5}
@@ -2053,7 +2053,7 @@ $y=x^2+6x+5=(x+3)^2-4$ より，頂点は $(-3,\ -4)$，下に凸．\\[2pt]
 \hspace*{1.5em}$0\leqq x<1$ のとき\quad $y=x+1-(2x-2)=-x+3$\\
 \hspace*{1.5em}$1\leqq x\leqq3$ のとき\quad $y=x+1+(2x-2)=3x-1$\\
 \hspace*{1.5em}$y(0)=3$，$y(1)=2$，$y(3)=8$．グラフは $x=1$ で折れ曲がり，$x=1$ まで減少，その後増加．\\
-\hspace*{1.5em}$x=3$ のとき最大値 $8$，\quad $x=1$ のとき最小値 $2$\\[2pt]
+\hspace*{1.5em}$x=3$ のとき最大値 \kotae{$8$}，\quad $x=1$ のとき最小値 \kotae{$2$}\\[2pt]
 (3)\ $y=x^2-4x+1=(x-2)^2-3$．頂点 $(2,\ -3)$ で下に凸．軸は $x=2$．\\
 \kousiki[性質]{2次関数の最大・最小は，定義域の両端か頂点でとる}
 \hspace*{1.5em}定義域（色の帯）の部分のグラフ（太線）で，いちばん高い点・低い点を読む．白丸はその点を含まないことを表す．
@@ -2126,17 +2126,17 @@ $y=x^2+6x+5=(x+3)^2-4$ より，頂点は $(-3,\ -4)$，下に凸．\\[2pt]
 \node[below] at (current bounding box.south){\scriptsize (vi)};
 \end{tikzpicture}
 \end{center}
-\hspace*{1.5em}(i)\ $y$ はいくらでも大きくなる．\quad 最大値なし，最小値 $-3$（$x=2$）\\
+\hspace*{1.5em}(i)\ $y$ はいくらでも大きくなる．\quad 最大値なし，最小値 \kotae{$-3$}（$x=2$）\\
 \hspace*{1.5em}(ii)\ $-1\leqq x\leqq1$ は軸より左なので減少する．$y(-1)=6$，$y(1)=-2$．\\
-\hspace*{3em}最大値 $6$（$x=-1$），最小値 $-2$（$x=1$）\\
+\hspace*{3em}最大値 \kotae{$6$}（$x=-1$），最小値 \kotae{$-2$}（$x=1$）\\
 \hspace*{1.5em}(iii)\ $3\leqq x\leqq5$ は軸より右なので増加する．$y(3)=-2$，$y(5)=6$．\\
-\hspace*{3em}最大値 $6$（$x=5$），最小値 $-2$（$x=3$）\\
+\hspace*{3em}最大値 \kotae{$6$}（$x=5$），最小値 \kotae{$-2$}（$x=3$）\\
 \hspace*{1.5em}(iv)\ 軸 $x=2$ を含む．$y(1)=-2$，$y(2)=-3$，$y(4)=1$．\\
-\hspace*{3em}軸から遠い $x=4$ で最大．\quad 最大値 $1$（$x=4$），最小値 $-3$（$x=2$）\\
+\hspace*{3em}軸から遠い $x=4$ で最大．\quad 最大値 \kotae{$1$}（$x=4$），最小値 \kotae{$-3$}（$x=2$）\\
 \hspace*{1.5em}(v)\ $0<x<3$ では，$x=2$ で $y=-3$．端の値 $y(0)=1$，$y(3)=-2$ はとらない．\\
-\hspace*{3em}値域は $-3\leqq y<1$ となり，最大値なし，最小値 $-3$（$x=2$）\\
+\hspace*{3em}値域は $-3\leqq y<1$ となり，最大値なし，最小値 \kotae{$-3$}（$x=2$）\\
 \hspace*{1.5em}(vi)\ $4<x<5$ では増加し，$y(4)=1$，$y(5)=6$ はとらない．値域は $1<y<6$．\\
-\hspace*{3em}最大値，最小値ともになし\\
+\hspace*{3em}\kotae{最大値，最小値ともになし}\\
 \hspace*{1.5em}\point{「最大値なし」は，いくらでも近づくがその値にはならない場合も含む}
 \end{kai}
 
@@ -2227,7 +2227,7 @@ $f(0)=3$，\quad $f(2)=4-4a+3=7-4a$，\quad $f(a)=3-a^2$\\[2pt]
 \hspace*{1.5em}$x=1$ は $0\leqq x\leqq2$ に含まれるので，$x=1$，$y=2$ のとき最大値 $2$．\\[2pt]
 \hspace*{1.5em}$x^2+y^2=x^2+(4-2x)^2=5x^2-16x+16=5\left(x-\dfrac85\right)^2-\dfrac{64}5+16=5\left(x-\dfrac85\right)^2+\dfrac{16}{5}$\\
 \hspace*{1.5em}$x=\dfrac85$ は $0\leqq x\leqq2$ に含まれ，このとき $y=4-\dfrac{16}5=\dfrac45$．\\
-\hspace*{1.5em}$x=\dfrac85$，$y=\dfrac45$ のとき最小値 $\dfrac{16}5$\\[2pt]
+\hspace*{1.5em}$x=\dfrac85$，$y=\dfrac45$ のとき最小値 \kotae{$\dfrac{16}5$}\\[2pt]
 \begin{center}
 \begin{tikzpicture}[x=6mm,y=6mm]
 \fill[blue!10] (0,-0.5) rectangle (2,2.8);
@@ -2288,7 +2288,7 @@ $f(0)=3$，\quad $f(2)=4-4a+3=7-4a$，\quad $f(a)=3-a^2$\\[2pt]
 \hspace*{3em}$-2\leqq x\leqq1$ より $x=-1+\sqrt2$（$-1-\sqrt2<-2$ なので不適）\\
 \hspace*{1.5em}最大値：$t=-1,\ 3$ のとき，ともに $y=6$．\\
 \hspace*{3em}$t=-1$ のとき $x=-1$，\quad $t=3$ のとき $x^2+2x-3=0$，$x=1$（$x=-3$ は不適）\\[2pt]
-\hspace*{1.5em}よって\quad 最大値 $6$（$x=-1,\ 1$），\quad 最小値 $2$（$x=-1+\sqrt2$）
+\hspace*{1.5em}よって\quad 最大値 \kotae{$6$}（$x=-1,\ 1$），\quad 最小値 \kotae{$2$}（$x=-1+\sqrt2$）
 \end{kai}
 
 \ans{38}{最大・最小（Ⅳ）}
@@ -2304,12 +2304,12 @@ $f(0)=3$，\quad $f(2)=4-4a+3=7-4a$，\quad $f(a)=3-a^2$\\[2pt]
 \hspace*{1.5em}$=\{x-(2y-1)\}^2-(2y-1)^2+5y^2-6y+4$\\
 \hspace*{1.5em}$=\{x-(2y-1)\}^2-4y^2+4y-1+5y^2-6y+4$\\
 \hspace*{1.5em}$=\{x-(2y-1)\}^2+y^2-2y+3$\\
-\hspace*{1.5em}$y$ を固定すると，$x=2y-1$ のとき最小．\quad $m=y^2-2y+3$\\[2pt]
+\hspace*{1.5em}$y$ を固定すると，$x=2y-1$ のとき最小．\quad \kotae{$m=y^2-2y+3$}\\[2pt]
 (2)\ $m=y^2-2y+3=(y-1)^2+2$ だから\\
 \hspace*{1.5em}$z=\{x-(2y-1)\}^2+(y-1)^2+2\geqq2$\\
 \kousiki[性質]{$A,\ B$ が実数のとき\quad $A^2+B^2\geqq0$，等号は $A=B=0$ のとき}
 \hspace*{1.5em}等号は $x-(2y-1)=0$ かつ $y-1=0$，すなわち $y=1$，$x=2\cdot1-1=1$ のとき成り立つ．\\
-\hspace*{1.5em}最小値 $2$\quad（$x=1$，$y=1$）
+\hspace*{1.5em}最小値 \kotae{$2$}\quad（$x=1$，$y=1$）
 \end{kai}
 
 \ans{39}{最大・最小（Ⅴ）}
@@ -2341,10 +2341,10 @@ $\angle\mathrm{ACB}=90^\circ$ だから，三平方の定理より\quad $\mathrm
 \hspace*{1.5em}DE $\perp$ BC，AC $\perp$ BC だから DE $/\!/$ AC．よって $\triangle\mathrm{BDE}\backsim\triangle\mathrm{BAC}$ で，$\mathrm{BD}=10-x$ より\\
 \hspace*{1.5em}$\mathrm{BD}:\mathrm{DE}=\mathrm{BA}:\mathrm{AC}=10:8$，\quad $\mathrm{DE}=\dfrac{8}{10}(10-x)=\dfrac45(10-x)$\\[2pt]
 \hspace*{1.5em}長方形 DECF の縦と横は DE と DF（$\mathrm{FC}=\mathrm{DE}$，$\mathrm{CE}=\mathrm{DF}$）だから\\
-\hspace*{1.5em}$S=\mathrm{DF}\cdot\mathrm{DE}=\dfrac35x\cdot\dfrac45(10-x)=\dfrac{12}{25}x(10-x)$\\[2pt]
+\hspace*{1.5em}$S=\mathrm{DF}\cdot\mathrm{DE}=\dfrac35x\cdot\dfrac45(10-x)={}$\kotae{$\dfrac{12}{25}x(10-x)$}\\[2pt]
 (2)\ D は辺 AB 上にあり，長方形ができるためには $0<x<10$．\\
 \hspace*{1.5em}$S=-\dfrac{12}{25}(x^2-10x)=-\dfrac{12}{25}\{(x-5)^2-25\}=-\dfrac{12}{25}(x-5)^2+12$\\
-\hspace*{1.5em}$x=5$ は $0<x<10$ に含まれるので，$x=5$ のとき最大値 $12$
+\hspace*{1.5em}$x=5$ は $0<x<10$ に含まれるので，$x=5$ のとき最大値 \kotae{$12$}
 \end{kai}
 
 \ans{40}{2次方程式の解とその判別}
@@ -2359,17 +2359,17 @@ $\angle\mathrm{ACB}=90^\circ$ だから，三平方の定理より\quad $\mathrm
 \hspace*{1.5em}$x=-3\pm\sqrt{3^2-1\cdot(-3)}=-3\pm\sqrt{12}=-3\pm2\sqrt3$\\[2pt]
 \kousiki[定理]{$ax^2+2b'x+c=0$ の解は\quad $x=\dfrac{-b'\pm\sqrt{b'^2-ac}}{a}$}
 \hspace*{1.5em}(ii)\ $x^2=X$ とおくと $X^2-13X+36=0$，$(X-4)(X-9)=0$．\\
-\hspace*{1.5em}よって $x^2=4,\ 9$．\quad $x=\pm2,\ \pm3$\\[2pt]
+\hspace*{1.5em}よって $x^2=4,\ 9$．\quad \kotae{$x=\pm2,\ \pm3$}\\[2pt]
 \hspace*{1.5em}(iii)\ $x^2+2x=t$ とおく．$t=(x+1)^2-1$ だから，$x$ が実数のとき $t\geqq-1$．\\
 \hspace*{1.5em}$(t-3)(t+2)-14=0$，\quad $t^2-t-20=0$，\quad $(t-5)(t+4)=0$\\
 \hspace*{1.5em}$t\geqq-1$ より $t=5$（$t=-4$ のとき $x^2+2x+4=0$ は実数解をもたない）．\\
-\hspace*{1.5em}$x^2+2x-5=0$ より\quad $x=-1\pm\sqrt{1+5}=-1\pm\sqrt6$\\[2pt]
+\hspace*{1.5em}$x^2+2x-5=0$ より\quad $x=-1\pm\sqrt{1+5}={}$\kotae{$-1\pm\sqrt6$}\\[2pt]
 (2)\ \point{$ax^2+2b'x+c=0$ の判別式は $\dfrac D4=b'^2-ac$ が使える}\\
 \hspace*{1.5em}$\dfrac D4=3^2-1\cdot k=9-k$．\\
 \kousiki[性質]{$D>0$：異なる2つの実数解，\quad $D=0$：重解，\quad $D<0$：実数解をもたない}
 \hspace*{1.5em}$D>0$，すなわち $k<9$ のとき\quad 異なる2つの実数解\\
 \hspace*{1.5em}$D=0$，すなわち $k=9$ のとき\quad 重解\\
-\hspace*{1.5em}$D<0$，すなわち $k>9$ のとき\quad 実数解をもたない
+\hspace*{1.5em}$D<0$，すなわち \kotae{$k>9$} のとき\quad 実数解をもたない
 \end{kai}
 
 \ans{41}{放物線と $x$ 軸との位置関係}
@@ -2382,12 +2382,12 @@ $\angle\mathrm{ACB}=90^\circ$ だから，三平方の定理より\quad $\mathrm
 \end{steps}
 (1)\ $y=(x-1)^2-4$．下に凸で頂点の $y$ 座標 $-4<0$ だから，$x$ 軸と異なる2点で交わる．\\
 \kousiki[性質]{$y=ax^2+bx+c$ と $x$ 軸の共有点の個数は，$ax^2+bx+c=0$ の判別式 $D$ の符号で決まる}
-\hspace*{1.5em}$x^2-2x-3=0$，$(x+1)(x-3)=0$ より\quad $x=-1,\ 3$\\[2pt]
+\hspace*{1.5em}$x^2-2x-3=0$，$(x+1)(x-3)=0$ より\quad \kotae{$x=-1,\ 3$}\\[2pt]
 (2)\ $y=-(x^2-6x)-7=-(x-3)^2+2$．上に凸で頂点の $y$ 座標 $2>0$ だから，異なる2点で交わる．\\
-\hspace*{1.5em}$-(x-3)^2+2=0$，$(x-3)^2=2$ より\quad $x=3\pm\sqrt2$\\[2pt]
-(3)\ $y=(x-3)^2$．頂点 $(3,\ 0)$ が $x$ 軸上にあるので，$x$ 軸と接する．\quad 接点の $x$ 座標は $3$\\[2pt]
+\hspace*{1.5em}$-(x-3)^2+2=0$，$(x-3)^2=2$ より\quad \kotae{$x=3\pm\sqrt2$}\\[2pt]
+(3)\ $y=(x-3)^2$．頂点 $(3,\ 0)$ が $x$ 軸上にあるので，$x$ 軸と接する．\quad 接点の $x$ 座標は \kotae{$3$}\\[2pt]
 (4)\ $y=-(x^2-2x)-3=-(x-1)^2-2$．上に凸で頂点の $y$ 座標 $-2<0$ だから，グラフ全体が $x$ 軸より下にある．\\
-\hspace*{1.5em}$x$ 軸と共有点をもたない．\\
+\hspace*{1.5em}\kotae{$x$ 軸と共有点をもたない}．\\
 \hspace*{1.5em}（判別式でも：$-x^2+2x-3=0$ すなわち $x^2-2x+3=0$ の $\dfrac D4=1-3<0$）
 \begin{center}
 \begin{tikzpicture}[x=3mm,y=3mm]
@@ -2432,10 +2432,10 @@ $\angle\mathrm{ACB}=90^\circ$ だから，三平方の定理より\quad $\mathrm
 \textbf{2}\ 判別式の符号を調べる\\
 \textbf{3}\ $D>0$ で2個，$D=0$ で1個，$D<0$ で0個
 \end{steps}
-(1)\ $x^2-4x+5=2x$ より $x^2-6x+5=0$．\quad $\dfrac D4=(-3)^2-5=4>0$．\quad 共有点は2個\\
+(1)\ $x^2-4x+5=2x$ より $x^2-6x+5=0$．\quad $\dfrac D4=(-3)^2-5=4>0$．\quad \kotae{共有点は2個}\\
 \hspace*{1.5em}（実際，$(x-1)(x-5)=0$ より共有点の $x$ 座標は $1,\ 5$）\\[2pt]
-(2)\ $x^2-4x+5=2x-4$ より $x^2-6x+9=0$．\quad $\dfrac D4=(-3)^2-9=0$．\quad 共有点は1個（接する）\\[2pt]
-(3)\ $x^2-4x+5=-x+1$ より $x^2-3x+4=0$．\quad $D=(-3)^2-4\cdot1\cdot4=-7<0$．\quad 共有点は0個
+(2)\ $x^2-4x+5=2x-4$ より $x^2-6x+9=0$．\quad $\dfrac D4=(-3)^2-9=0$．\quad \kotae{共有点は1個}（接する）\\[2pt]
+(3)\ $x^2-4x+5=-x+1$ より $x^2-3x+4=0$．\quad $D=(-3)^2-4\cdot1\cdot4=-7<0$．\quad \kotae{共有点は0個}
 \begin{center}
 \begin{tikzpicture}[x=5mm,y=3mm]
 \ax{-1.5}{6.5}{-3}{9.5}
@@ -2462,7 +2462,7 @@ $\angle\mathrm{ACB}=90^\circ$ だから，三平方の定理より\quad $\mathrm
 \end{steps}
 $y$ を消去して $x^2+4x+1=-2x+a$．整理して\quad $x^2+6x+(1-a)=0$ ……①\\
 放物線と直線が接するのは①が重解をもつときだから\\
-\hspace*{1.5em}$\dfrac D4=3^2-1\cdot(1-a)=8+a=0$．\quad $a=-8$\\[2pt]
+\hspace*{1.5em}$\dfrac D4=3^2-1\cdot(1-a)=8+a=0$．\quad \kotae{$a=-8$}\\[2pt]
 （このとき①は $x^2+6x+9=0$，$(x+3)^2=0$ で $x=-3$．接点は $y=-2\cdot(-3)-8=-2$ より $(-3,\ -2)$．）
 \begin{center}
 \begin{tikzpicture}[x=5mm,y=3.5mm]
@@ -2484,7 +2484,7 @@ $y$ を消去して $x^2+4x+1=-2x+a$．整理して\quad $x^2+6x+(1-a)=0$ ……
 \textbf{2}\ 左辺$=0$ の解を求める（因数分解か解の公式）\\
 \textbf{3}\ グラフで $x$ 軸より上（下）の範囲を読む
 \end{steps}
-(1)\ $(x-1)(x-4)<0$ より\quad $1<x<4$\\[2pt]
+(1)\ $(x-1)(x-4)<0$ より\quad \kotae{$1<x<4$}\\[2pt]
 \kousiki[性質]{$\alpha<\beta$ のとき\quad $(x-\alpha)(x-\beta)<0\iff\alpha<x<\beta$，\quad $(x-\alpha)(x-\beta)>0\iff x<\alpha,\ \beta<x$}
 \begin{center}
 \begin{tikzpicture}[x=3.2mm,y=2.5mm]
@@ -2499,7 +2499,7 @@ $y$ を消去して $x^2+4x+1=-2x+a$．整理して\quad $x^2+6x+(1-a)=0$ ……
 \end{tikzpicture}
 \end{center}
 (2)\ 因数分解できないので，$x^2+4x+1=0$ を解くと $x=-2\pm\sqrt{4-1}=-2\pm\sqrt3$．\\
-\hspace*{1.5em}$\geqq0$ なので2つの解の外側（等号を含む）．\quad $x\leqq-2-\sqrt3,\ -2+\sqrt3\leqq x$\\[2pt]
+\hspace*{1.5em}$\geqq0$ なので2つの解の外側（等号を含む）．\quad \kotae{$x\leqq-2-\sqrt3,\ -2+\sqrt3\leqq x$}\\[2pt]
 \begin{center}
 \begin{tikzpicture}[x=3.2mm,y=2.5mm]
 \ax{-5.199999999999999}{1.2}{-4}{4}
@@ -2511,11 +2511,11 @@ $y$ を消去して $x^2+4x+1=-2x+a$．整理して\quad $x^2+6x+(1-a)=0$ ……
 \end{tikzpicture}
 \end{center}
 (3)\ $9x^2+6x+1=(3x+1)^2\leqq0$．\\
-\hspace*{1.5em}$(3x+1)^2\geqq0$ はつねに成り立つので，成り立つのは $(3x+1)^2=0$ のときだけ．\quad $x=-\dfrac13$\\[2pt]
-(4)\ 移項して $x^2+4x+5>0$．$x^2+4x+5=(x+2)^2+1\geqq1>0$ はつねに成り立つ．\\
+\hspace*{1.5em}$(3x+1)^2\geqq0$ はつねに成り立つので，成り立つのは $(3x+1)^2=0$ のときだけ．\quad \kotae{$x=-\dfrac13$}\\[2pt]
+(4)\ 移項して $x^2+4x+5>0$．$x^2+4x+5=(x+2)^2+1\geqq1>0$ はつねに成り立つ．\quad よって\quad \kotae{すべての実数}\\
 \hspace*{1.5em}（判別式 $\dfrac D4=4-5<0$ で，グラフは $x$ 軸より上にある．）\quad すべての実数\\[2pt]
 (5)\ \point{$x^2$ の係数を正にする（両辺に $-1$ を掛けると向きが変わる）}\\
-\hspace*{1.5em}$3x^2-5x-2<0$，\quad $(3x+1)(x-2)<0$．\quad $-\dfrac13<x<2$\\[2pt]
+\hspace*{1.5em}$3x^2-5x-2<0$，\quad $(3x+1)(x-2)<0$．\quad \kotae{$-\dfrac13<x<2$}\\[2pt]
 \begin{center}
 \begin{tikzpicture}[x=3.2mm,y=2.5mm]
 \ax{-1.5}{3.2}{-4}{4}
@@ -2529,7 +2529,7 @@ $y$ を消去して $x^2+4x+1=-2x+a$．整理して\quad $x^2+6x+(1-a)=0$ ……
 \end{center}
 (6)\ 第1式：$x(x-2)\leqq0$ より\quad $0\leqq x\leqq2$\\
 \hspace*{1.5em}第2式：$(2x-1)(x-3)>0$ より\quad $x<\dfrac12,\ 3<x$\\
-\hspace*{1.5em}数直線で共通部分をとって\quad $0\leqq x<\dfrac12$
+\hspace*{1.5em}数直線で共通部分をとって\quad \kotae{$0\leqq x<\dfrac12$}
 \begin{center}
 \begin{tikzpicture}[x=12mm]
 \draw[->] (-1,0)--(4,0);
@@ -2550,16 +2550,16 @@ $y$ を消去して $x^2+4x+1=-2x+a$．整理して\quad $x^2+6x+(1-a)=0$ ……
 \textbf{2}\ 各式をグラフの特徴（凸の向き・軸・$y$ 切片・判別式・$f(1)$ など）に言いかえる\\
 \textbf{3}\ グラフから符号を読む
 \end{steps}
-(1)\ グラフは上に凸だから\quad $a<0$\\[2pt]
+(1)\ グラフは上に凸だから\quad \kotae{$a<0$}\\[2pt]
 (2)\ 軸は $x=-\dfrac{b}{2a}$ で，これが $y$ 軸より左にあるから $-\dfrac{b}{2a}<0$，すなわち $\dfrac{b}{2a}>0$．\\
-\hspace*{1.5em}$a<0$ だから $b$ も負．\quad $b<0$\\[2pt]
-(3)\ $c=f(0)$ は $y$ 切片で，グラフから正．\quad $c>0$\\[2pt]
-(4)\ $x$ 軸と異なる2点で交わるから，$ax^2+bx+c=0$ の判別式は正．\quad $b^2-4ac>0$\\[2pt]
+\hspace*{1.5em}$a<0$ だから $b$ も負．\quad \kotae{$b<0$}\\[2pt]
+(3)\ $c=f(0)$ は $y$ 切片で，グラフから正．\quad \kotae{$c>0$}\\[2pt]
+(4)\ $x$ 軸と異なる2点で交わるから，$ax^2+bx+c=0$ の判別式は正．\quad \kotae{$b^2-4ac>0$}\\[2pt]
 (5)\ $a+b+c=f(1)$．$x$ 軸との交点は $1<x<2$ にあり，$x=1$ はまだ交点より左（グラフが $x$ 軸より上）．\\
-\hspace*{1.5em}よって $f(1)>0$．\quad $a+b+c>0$\\[2pt]
-(6)\ $4a+2b+c=f(2)$．$x=2$ は右側の交点より右で，グラフは $x$ 軸より下．\quad $4a+2b+c<0$\\[2pt]
+\hspace*{1.5em}よって $f(1)>0$．\quad \kotae{$a+b+c>0$}\\[2pt]
+(6)\ $4a+2b+c=f(2)$．$x=2$ は右側の交点より右で，グラフは $x$ 軸より下．\quad \kotae{$4a+2b+c<0$}\\[2pt]
 (7)\ $a-b+c=f(-1)$．$x=-1$ は2つの交点（$-3<x<-2$ と $1<x<2$）の間にあり，グラフは $x$ 軸より上．\\
-\hspace*{1.5em}$a-b+c>0$
+\hspace*{1.5em}\kotae{$a-b+c>0$}
 \end{kai}
 
 \ans{46}{解の配置}
@@ -2577,7 +2577,7 @@ $f(x)=x^2+2ax+a+2=(x+a)^2-a^2+a+2$ より，軸は直線 $x=-a$．\\
 \hspace*{1.5em}(i)\ $x$ 軸と異なる2点で交わる：$\dfrac D4=(a+1)(a-2)>0$ より\quad $a<-1,\ 2<a$\\[2pt]
 \hspace*{1.5em}(ii)\ 軸が $x>0$ の部分にある：$-a>0$ より\quad $a<0$\\[2pt]
 \hspace*{1.5em}(iii)\ $f(0)>0$：$a+2>0$ より\quad $a>-2$\\[2pt]
-\hspace*{1.5em}(i)〜(iii) の共通部分をとって\quad $-2<a<-1$\\
+\hspace*{1.5em}(i)〜(iii) の共通部分をとって\quad \kotae{$-2<a<-1$}\\
 \hspace*{1.5em}\point{(iii) がないと，交点の1つが $x\leqq0$ にある場合を除けない}\\[4pt]
 \begin{center}
 \begin{tikzpicture}[x=4.5mm,y=4mm]
@@ -2590,7 +2590,7 @@ $f(x)=x^2+2ax+a+2=(x+a)^2-a^2+a+2$ より，軸は直線 $x=-a$．\\
 \end{tikzpicture}
 \end{center}
 (2)\ 下に凸の放物線では，$f(0)<0$ ならグラフは $x=0$ の左右で1回ずつ $x$ 軸と交わる．\\
-\hspace*{1.5em}よって条件は $f(0)=a+2<0$ だけでよく\quad $a<-2$\\
+\hspace*{1.5em}よって条件は $f(0)=a+2<0$ だけでよく\quad \kotae{$a<-2$}\\
 \kousiki[性質]{下に凸で $f(k)<0$ ⇔ $k$ をはさんで2つの解をもつ}
 \begin{center}
 \begin{tikzpicture}[x=4.5mm,y=4mm]
@@ -2614,10 +2614,10 @@ $f(x)=x^2+2ax+a+2=(x+a)^2-a^2+a+2$ より，軸は直線 $x=-a$．\\
 \node[below] at (current bounding box.south){\scriptsize  (3) 2つとも $x>-1$};
 \end{tikzpicture}
 \end{center}
-\hspace*{1.5em}(i)\ $\dfrac D4>0$ より\quad $a<-1,\ 2<a$\\[2pt]
-\hspace*{1.5em}(ii)\ 軸 $x=-a$ が $x>-1$ の部分にある：$-a>-1$ より\quad $a<1$\\[2pt]
+\hspace*{1.5em}(i)\ $\dfrac D4>0$ より\quad \kotae{$a<-1,\ 2<a$}\\[2pt]
+\hspace*{1.5em}(ii)\ 軸 $x=-a$ が $x>-1$ の部分にある：$-a>-1$ より\quad \kotae{$a<1$}\\[2pt]
 \hspace*{1.5em}(iii)\ $f(-1)>0$：$f(-1)=1-2a+a+2=3-a>0$ より\quad $a<3$\\[2pt]
-\hspace*{1.5em}共通部分をとって\quad $a<-1$
+\hspace*{1.5em}共通部分をとって\quad \kotae{$a<-1$}
 \end{kai}
 
 \ans{47}{絶対不等式（Ⅰ）}
@@ -2643,7 +2643,7 @@ $f(x)=2x+a$ とおく．傾きが正なので，$x\geqq2$ で $f(x)$ は増加�
 \end{tikzpicture}
 \end{center}
 すべての $x\geqq2$ で $f(x)\geqq0$ となる条件は，最小値 $\geqq0$ だから\\
-\hspace*{1.5em}$4+a\geqq0$\quad より\quad $a\geqq-4$
+\hspace*{1.5em}$4+a\geqq0$\quad より\quad \kotae{$a\geqq-4$}
 \end{kai}
 
 \ans{48}{絶対不等式（Ⅱ）}
@@ -2658,7 +2658,7 @@ $f(x)=x^2+2ax+2a+8=(x+a)^2-a^2+2a+8$\\
 頂点の $y$ 座標は $-a^2+2a+8$．すべての $x$ で $f(x)>0$ となる条件は\\
 \kousiki[性質]{下に凸の $f(x)$ がつねに正 ⇔ 頂点の $y$ 座標 $>0$ ⇔ $D<0$}
 \hspace*{1.5em}$-a^2+2a+8>0$，\quad $a^2-2a-8<0$，\quad $(a+2)(a-4)<0$\\
-\hspace*{1.5em}よって\quad $-2<a<4$\\[2pt]
+\hspace*{1.5em}よって\quad \kotae{$-2<a<4$}\\[2pt]
 \begin{center}
 \begin{tikzpicture}[x=4mm,y=4mm]
 \ax{-3}{3}{-0.8}{4}
@@ -2680,9 +2680,9 @@ $f(x)=x^2+2ax+2a+8=(x+a)^2-a^2+2a+8$\\
 \textbf{3}\ 数直線で整数解の個数を数え，端の等号を確かめる
 \end{steps}
 (1)\ $x^2-(a+2)x+2a=(x-2)(x-a)$ だから，①は $(x-2)(x-a)<0$．\\
-\hspace*{1.5em}(i)\ $a<2$ のとき\quad $a<x<2$\\
-\hspace*{1.5em}(ii)\ $a=2$ のとき，$(x-2)^2<0$ となり\quad 解なし\\
-\hspace*{1.5em}(iii)\ $a>2$ のとき\quad $2<x<a$\\[2pt]
+\hspace*{1.5em}(i)\ $a<2$ のとき\quad \kotae{$a<x<2$}\\
+\hspace*{1.5em}(ii)\ $a=2$ のとき，$(x-2)^2<0$ となり\quad \kotae{解なし}\\
+\hspace*{1.5em}(iii)\ $a>2$ のとき\quad \kotae{$2<x<a$}\\[2pt]
 (2)\ (ii)の $a=2$ では整数解はない．\\
 \hspace*{1.5em}(iii)\ $a>2$ のとき，解は $2<x<a$．整数解は小さい方から 3，4，5，…．\\
 \hspace*{1.5em}ちょうど 3，4 の2個となるのは，4 は含み 5 は含まないときだから\quad $4<a\leqq5$\\
@@ -2699,7 +2699,7 @@ $f(x)=x^2+2ax+2a+8=(x+a)^2-a^2+2a+8$\\
 \draw[->] (-2.6,0)--(2.6,0);\draw (-1,0.08)--(-1,-0.08) node[below]{\tiny -1};\draw (0,0.08)--(0,-0.08) node[below]{\tiny 0};\draw (1,0.08)--(1,-0.08) node[below]{\tiny 1};\fill[red!70!black] (0,0) circle (2pt);\fill[red!70!black] (1,0) circle (2pt);\fill[blue!20] (-1,0.12) rectangle (0,0.32); \node[above] at (-0.5,0.32){\tiny $a$ の範囲};\node[below] at (current bounding box.south){\scriptsize $a<2$：解 $a<x<2$ に 0，1 だけが入る};
 \end{tikzpicture}
 \end{center}
-\hspace*{1.5em}よって\quad $-1\leqq a<0,\ 4<a\leqq5$
+\hspace*{1.5em}よって\quad \kotae{$-1\leqq a<0,\ 4<a\leqq5$}
 \end{kai}
 
 \ans{50}{絶対値記号のついた2次方程式}
@@ -2712,7 +2712,7 @@ $f(x)=x^2+2ax+2a+8=(x+a)^2-a^2+2a+8$\\
 \end{steps}
 (1)\ $x^2=|x|^2$ だから，①は $|x|^2-3|x|-4=0$，\quad $(|x|+1)(|x|-4)=0$\\
 \kousiki[性質]{$x^2=|x|^2$}
-\hspace*{1.5em}$|x|\geqq0$ より $|x|+1>0$ だから $|x|=4$．\quad $x=\pm4$\\[2pt]
+\hspace*{1.5em}$|x|\geqq0$ より $|x|+1>0$ だから $|x|=4$．\quad \kotae{$x=\pm4$}\\[2pt]
 (2)\ $x^2-x-6=(x+2)(x-3)$ は，$x\leqq-2,\ 3\leqq x$ で $0$ 以上，$-2<x<3$ で負．\\[2pt]
 \hspace*{1.5em}(i)\ $x\leqq-2,\ 3\leqq x$ のとき：②は $x^2-x-6=2x+4$\\
 \hspace*{3em}$x^2-3x-10=0$，\quad $(x+2)(x-5)=0$，\quad $x=-2,\ 5$\\
@@ -2720,7 +2720,7 @@ $f(x)=x^2+2ax+2a+8=(x+a)^2-a^2+2a+8$\\
 \hspace*{1.5em}(ii)\ $-2<x<3$ のとき：②は $-(x^2-x-6)=2x+4$\\
 \hspace*{3em}$x^2+x-2=0$，\quad $(x+2)(x-1)=0$，\quad $x=-2,\ 1$\\
 \hspace*{3em}$-2<x<3$ より $x=1$．\\[2pt]
-\hspace*{1.5em}(i)，(ii)より\quad $x=-2,\ 1,\ 5$\\
+\hspace*{1.5em}(i)，(ii)より\quad \kotae{$x=-2,\ 1,\ 5$}\\
 \begin{center}
 \begin{tikzpicture}[x=5mm,y=1.2mm]
 \ax{-3}{6.5}{-1}{15.5}
@@ -2748,7 +2748,7 @@ $f(x)=x^2+2ax+2a+8=(x+a)^2-a^2+2a+8$\\
 \textbf{3}\ 各場合の範囲との共通部分をとり，最後に合わせる
 \end{steps}
 (1)\ $x^2=|x|^2$ だから，①は $|x|^2-|x|-6\leqq0$，\quad $(|x|+2)(|x|-3)\leqq0$\\
-\hspace*{1.5em}$|x|+2>0$ だから $|x|-3\leqq0$，\quad $|x|\leqq3$．\quad よって\quad $-3\leqq x\leqq3$\\[2pt]
+\hspace*{1.5em}$|x|+2>0$ だから $|x|-3\leqq0$，\quad $|x|\leqq3$．\quad よって\quad \kotae{$-3\leqq x\leqq3$}\\[2pt]
 (2)\ $x^2+4x+3=(x+1)(x+3)$ は，$x\leqq-3,\ -1\leqq x$ で $0$ 以上，$-3<x<-1$ で負．\\[2pt]
 \hspace*{1.5em}(i)\ $x\leqq-3,\ -1\leqq x$ のとき：$x^2+4x+3<2x+5$，\quad $x^2+2x-2<0$\\
 \hspace*{3em}$x^2+2x-2=0$ の解は $x=-1\pm\sqrt3$ だから\quad $-1-\sqrt3<x<-1+\sqrt3$\\
@@ -2756,7 +2756,7 @@ $f(x)=x^2+2ax+2a+8=(x+a)^2-a^2+2a+8$\\
 \hspace*{3em}範囲と合わせると\quad $-1\leqq x<-1+\sqrt3$\\
 \hspace*{1.5em}(ii)\ $-3<x<-1$ のとき：$-(x^2+4x+3)<2x+5$，\quad $x^2+6x+8>0$\\
 \hspace*{3em}$(x+2)(x+4)>0$ より $x<-4,\ -2<x$．範囲と合わせると\quad $-2<x<-1$\\[2pt]
-\hspace*{1.5em}(i)，(ii)をあわせて\quad $-2<x<-1+\sqrt3$\\
+\hspace*{1.5em}(i)，(ii)をあわせて\quad \kotae{$-2<x<-1+\sqrt3$}\\
 \begin{center}
 \begin{tikzpicture}[x=5mm,y=1.6mm]
 \fill[blue!10] (-2,-1) rectangle (0.732,9.5);
@@ -2787,9 +2787,9 @@ $f(x)=x^2+2ax+2a+8=(x+a)^2-a^2+2a+8$\\
 \kousiki[性質]{垂直二等分線上の点は線分の両端から等距離，角の二等分線上の点は角の2辺から等距離}
 (2)\ 3つの内角の二等分線の交点は\quad \textbf{内心}\\
 \hspace*{1.5em}角の二等分線上の点は2辺から等距離なので，交点は3辺から等距離 → 内接円の中心．\\[2pt]
-(3)\ 3本の中線の交点は\quad \textbf{重心}\quad （各中線を頂点の側から $2:1$ に内分する）\\[2pt]
+(3)\ 3本の中線の交点は\quad \kotae{重心}\quad （各中線を頂点の側から $2:1$ に内分する）\\[2pt]
 (4)\ 3つの頂点から対辺（またはその延長）に下ろした垂線の交点は\quad \textbf{垂心}\\[2pt]
-外接円の中心は\textbf{外心}，内接円の中心は\textbf{内心}．\\
+外接円の中心は\kotae{外心}，内接円の中心は\kotae{内心}．\\
 \point{重心：3中線の交点\quad 外心：3辺の垂直2等分線の交点\quad 内心：3内角の2等分線の交点\quad 垂心：3垂線の交点}
 \end{kai}
 
@@ -2806,15 +2806,15 @@ $f(x)=x^2+2ax+2a+8=(x+a)^2-a^2+2a+8$\\
 \draw[thick] (4.500,3.969)--(0.000,0.000)--(5.000,0.000)--cycle; \draw (4.500,3.969)--(3.000,0.000); \draw (0.000,0.000)--(4.773,1.804);\fill (3.000,0.000) circle (1.5pt);\fill (4.773,1.804) circle (1.5pt);\fill (3.500,1.323) circle (1.5pt);\node[above] at (4.500,3.969){\scriptsize A};\node[below left] at (0.000,0.000){\scriptsize B};\node[below right] at (5.000,0.000){\scriptsize C};\node[below] at (3.000,0.000){\scriptsize D};\node[right] at (4.773,1.804){\scriptsize E};\node[above left] at (3.500,1.323){\scriptsize I};\node[above left] at (2.250,1.984){\scriptsize 6};\node[right] at (4.625,2.976){\scriptsize 4};\node[below] at (1.500,0.000){\scriptsize 3};\node[below] at (4.000,0.000){\scriptsize 2};
 \end{tikzpicture}
 \end{center}
-(1)\ AD は $\angle\mathrm{BAC}$ の二等分線だから\quad $\mathrm{BD}:\mathrm{DC}=\mathrm{AB}:\mathrm{AC}=6:4=3:2$\\[2pt]
+(1)\ AD は $\angle\mathrm{BAC}$ の二等分線だから\quad $\mathrm{BD}:\mathrm{DC}=\mathrm{AB}:\mathrm{AC}=6:4={}$\kotae{$3:2$}\\[2pt]
 \kousiki[定理]{$\angle\mathrm A$ の二等分線と BC の交点を D とすると\quad $\mathrm{BD}:\mathrm{DC}=\mathrm{AB}:\mathrm{AC}$}
 (2)\ (1)より\quad $\mathrm{BD}=\mathrm{BC}\times\dfrac{3}{3+2}=5\times\dfrac35=3$\\
 \hspace*{1.5em}$\triangle\mathrm{ABD}$ に注目すると，BI は $\angle\mathrm{ABD}$ の二等分線で，対辺 AD と I で交わる．よって\\
-\hspace*{1.5em}$\mathrm{AI}:\mathrm{ID}=\mathrm{BA}:\mathrm{BD}=6:3=2:1$\\[2pt]
+\hspace*{1.5em}$\mathrm{AI}:\mathrm{ID}=\mathrm{BA}:\mathrm{BD}=6:3={}$\kotae{$2:1$}\\[2pt]
 (3)\ BE は $\angle\mathrm{ABC}$ の二等分線だから\quad $\mathrm{AE}:\mathrm{EC}=\mathrm{BA}:\mathrm{BC}=6:5$\\
 \hspace*{1.5em}よって\quad $\mathrm{AE}=\mathrm{CA}\times\dfrac{6}{11}=4\times\dfrac6{11}=\dfrac{24}{11}$\\[2pt]
 \hspace*{1.5em}I は内心なので，AI は $\angle\mathrm A$ の二等分線．$\triangle\mathrm{ABE}$ に注目して\\
-\hspace*{1.5em}$\mathrm{BI}:\mathrm{IE}=\mathrm{AB}:\mathrm{AE}=6:\dfrac{24}{11}=66:24=11:4$
+\hspace*{1.5em}$\mathrm{BI}:\mathrm{IE}=\mathrm{AB}:\mathrm{AE}=6:\dfrac{24}{11}=66:24={}$\kotae{$11:4$}
 \end{kai}
 
 \ans{54}{チェバの定理}
@@ -2830,7 +2830,7 @@ $f(x)=x^2+2ax+2a+8=(x+a)^2-a^2+2a+8$\\
 チェバの定理より\quad $\dfrac{\mathrm{AF}}{\mathrm{FB}}\cdot\dfrac{\mathrm{BD}}{\mathrm{DC}}\cdot\dfrac{\mathrm{CE}}{\mathrm{EA}}=1$，\quad
 \kousiki[定理]{チェバの定理\quad $\dfrac{\mathrm{AF}}{\mathrm{FB}}\cdot\dfrac{\mathrm{BD}}{\mathrm{DC}}\cdot\dfrac{\mathrm{CE}}{\mathrm{EA}}=1$}
 $\dfrac{\mathrm{AF}}{\mathrm{FB}}\cdot\dfrac23\cdot\dfrac43=1$，\quad $\dfrac{\mathrm{AF}}{\mathrm{FB}}\cdot\dfrac89=1$，\quad $\dfrac{\mathrm{AF}}{\mathrm{FB}}=\dfrac98$\\
-よって\quad $\mathrm{AF}:\mathrm{FB}=9:8$
+よって\quad $\mathrm{AF}:\mathrm{FB}={}$\kotae{$9:8$}
 \end{kai}
 
 \ans{55}{メネラウスの定理}
@@ -2847,13 +2847,13 @@ $\dfrac{\mathrm{AF}}{\mathrm{FB}}\cdot\dfrac23\cdot\dfrac43=1$，\quad $\dfrac{\
 \hspace*{1.5em}
 $\dfrac{\mathrm{AE}}{\mathrm{EB}}\cdot\dfrac{\mathrm{BC}}{\mathrm{CD}}\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$，\quad
 $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
-\hspace*{1.5em}$\dfrac{\mathrm{DP}}{\mathrm{PA}}=\dfrac23$．\quad よって\quad $\mathrm{AP}:\mathrm{PD}=3:2$\\[2pt]
+\hspace*{1.5em}$\dfrac{\mathrm{DP}}{\mathrm{PA}}=\dfrac23$．\quad よって\quad $\mathrm{AP}:\mathrm{PD}={}$\kotae{$3:2$}\\[2pt]
 (2)\ \point{高さが共通な三角形の面積比は底辺の比}\\
 \kousiki[性質]{高さが共通な三角形の面積比は，底辺の比に等しい}
 \hspace*{1.5em}$\triangle\mathrm{ADC}$ と $\triangle\mathrm{ABC}$ は頂点 A を共有し，底辺の比は $\mathrm{DC}:\mathrm{BC}=1:3$ だから\quad $\triangle\mathrm{ADC}=\dfrac13\triangle\mathrm{ABC}$\\
 \hspace*{1.5em}$\triangle\mathrm{PDC}$ と $\triangle\mathrm{ADC}$ は頂点 C を共有し，底辺の比は $\mathrm{PD}:\mathrm{AD}=2:5$ だから\\
 \hspace*{1.5em}\quad $\triangle\mathrm{PDC}=\dfrac25\triangle\mathrm{ADC}=\dfrac25\cdot\dfrac13\triangle\mathrm{ABC}=\dfrac{2}{15}\triangle\mathrm{ABC}$\\
-\hspace*{1.5em}よって\quad $\triangle\mathrm{PDC}:\triangle\mathrm{ABC}=2:15$
+\hspace*{1.5em}よって\quad $\triangle\mathrm{PDC}:\triangle\mathrm{ABC}={}$\kotae{$2:15$}
 \end{kai}
 
 \ans{56}{円周角}
@@ -2889,15 +2889,15 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 \hspace*{1.5em}同じ印の角は，同じ弧に対する円周角．$40^\circ$ は弧 AD，$25^\circ$ は弧 BC に対する角．\\[2pt]
 \kousiki[定理]{円周角の定理：同じ弧に対する円周角は等しく，中心角の半分}
 (1)\ $\angle\mathrm{ACD}$ と $\angle\mathrm{ABD}$ はともに弧 AD に対する円周角だから\quad $\angle\mathrm{ACD}=\angle\mathrm{ABD}=40^\circ$\\
-\hspace*{1.5em}$\angle\mathrm{BAC}$ と $\angle\mathrm{BDC}$ はともに弧 BC に対する円周角だから\quad $\angle\mathrm{BAC}=\angle\mathrm{BDC}=25^\circ$\\[2pt]
+\hspace*{1.5em}$\angle\mathrm{BAC}$ と $\angle\mathrm{BDC}$ はともに弧 BC に対する円周角だから\quad $\angle\mathrm{BAC}=\angle\mathrm{BDC}={}$\kotae{$25^\circ$}\\[2pt]
 (2)\ $\angle\mathrm{AOD}$ は弧 AD に対する中心角で，同じ弧に対する円周角は $\angle\mathrm{ABD}=40^\circ$．\\
-\hspace*{1.5em}中心角は円周角の2倍だから\quad $\angle\mathrm{AOD}=2\times40^\circ=80^\circ$\\[2pt]
+\hspace*{1.5em}中心角は円周角の2倍だから\quad $\angle\mathrm{AOD}=2\times40^\circ={}$\kotae{$80^\circ$}\\[2pt]
 (3)\ $\triangle\mathrm{ABP}$ において，$\angle\mathrm{BAP}=\angle\mathrm{BAC}=25^\circ$，$\angle\mathrm{ABP}=\angle\mathrm{ABD}=40^\circ$ だから\\
-\hspace*{1.5em}$\angle\mathrm{APB}=180^\circ-(25^\circ+40^\circ)=115^\circ$\\[2pt]
+\hspace*{1.5em}$\angle\mathrm{APB}=180^\circ-(25^\circ+40^\circ)={}$\kotae{$115^\circ$}\\[2pt]
 (4)\ $\triangle\mathrm{ABP}$ と $\triangle\mathrm{DCP}$ において\\
 \hspace*{1.5em}$\angle\mathrm{BAP}=\angle\mathrm{CDP}$\quad（弧 BC に対する円周角）\\
 \hspace*{1.5em}$\angle\mathrm{APB}=\angle\mathrm{DPC}$\quad（対頂角）\\
-\hspace*{1.5em}2組の角がそれぞれ等しいので\quad $\triangle\mathrm{ABP}\backsim\triangle\mathrm{DCP}$\\
+\hspace*{1.5em}2組の角がそれぞれ等しいので\quad \kotae{$\triangle\mathrm{ABP}\backsim\triangle\mathrm{DCP}$}\\
 \hspace*{1.5em}\point{相似の証明では，対応する頂点の順に書く（A↔D，B↔C，P↔P）}
 \end{kai}
 
@@ -2917,11 +2917,11 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 \hspace*{1.5em}接線と弦 AB のなす角（青）と，弧 AB に対する円周角 $\angle\mathrm{ACB}$（青）が等しい．\\
 \kousiki[定理]{接弦定理：接線と弦のつくる角は，その角の内部にある弧に対する円周角に等しい}
 (1)\ $\angle\mathrm{TAB}$ は接線 AT と弦 AB のつくる角．その内部にある弧 AB（C を含まない方）に対する円周角は $\angle\mathrm{ACB}$．\\
-\hspace*{1.5em}接弦定理より\quad $\angle\mathrm{ACB}=\angle\mathrm{TAB}=55^\circ$\\[2pt]
+\hspace*{1.5em}接弦定理より\quad $\angle\mathrm{ACB}=\angle\mathrm{TAB}={}$\kotae{$55^\circ$}\\[2pt]
 (2)\ $\triangle\mathrm{ABC}$ の内角の和は $180^\circ$ だから\\
-\hspace*{1.5em}$\angle\mathrm{BAC}=180^\circ-(\angle\mathrm{ABC}+\angle\mathrm{ACB})=180^\circ-(70^\circ+55^\circ)=55^\circ$\\[2pt]
+\hspace*{1.5em}$\angle\mathrm{BAC}=180^\circ-(\angle\mathrm{ABC}+\angle\mathrm{ACB})=180^\circ-(70^\circ+55^\circ)={}$\kotae{$55^\circ$}\\[2pt]
 (3)\ $\angle\mathrm{BAC}=\angle\mathrm{BCA}=55^\circ$ だから，2つの底角が等しい．\\
-\hspace*{1.5em}よって $\triangle\mathrm{ABC}$ は\quad \textbf{$\mathrm{BA}=\mathrm{BC}$ の二等辺三角形}
+\hspace*{1.5em}よって $\triangle\mathrm{ABC}$ は\quad \kotae{$\mathrm{BA}=\mathrm{BC}$ の二等辺三角形}
 \end{kai}
 
 \ans{58}{方べきの定理}
@@ -2935,11 +2935,11 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 (1)\ $\triangle\mathrm{OAC}$ と $\triangle\mathrm{ODB}$ において，$\angle\mathrm{AOC}=\angle\mathrm{DOB}$（共通）．\\
 \hspace*{1.5em}四角形 ABDC は円に内接しているので $\angle\mathrm{OAC}=180^\circ-\angle\mathrm{CAB}=\angle\mathrm{CDB}=\angle\mathrm{ODB}$．\\
 \kousiki[性質]{円に内接する四角形では，1つの内角はその対角の外角に等しい}
-\hspace*{1.5em}2角がそれぞれ等しいので\quad $\triangle\mathrm{OAC}\backsim\triangle\mathrm{ODB}$\\[2pt]
+\hspace*{1.5em}2角がそれぞれ等しいので\quad \kotae{$\triangle\mathrm{OAC}\backsim\triangle\mathrm{ODB}$}\\[2pt]
 (2)\ (1)の相似で対応する辺の比は等しいから $\mathrm{OA}:\mathrm{OD}=\mathrm{OC}:\mathrm{OB}$．\\
 \hspace*{1.5em}よって\quad $\mathrm{OA}\cdot\mathrm{OB}=\mathrm{OC}\cdot\mathrm{OD}$\quad （方べきの定理）\\
 \kousiki[定理]{方べきの定理\quad $\mathrm{OA}\cdot\mathrm{OB}=\mathrm{OC}\cdot\mathrm{OD}$}
-\hspace*{1.5em}$\mathrm{CD}=x$ とおくと $\mathrm{OD}=4+x$．$3\cdot8=4(4+x)$，\quad $24=16+4x$ より $x=2$．\quad $\mathrm{CD}=2$
+\hspace*{1.5em}$\mathrm{CD}=x$ とおくと $\mathrm{OD}=4+x$．$3\cdot8=4(4+x)$，\quad $24=16+4x$ より $x=2$．\quad \kotae{$\mathrm{CD}=2$}
 \end{kai}
 
 \ans{59}{2円の位置関係}
@@ -2956,9 +2956,9 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 \hspace*{1.5em}よって $\mathrm{AH}=\mathrm T_1\mathrm T_2$，\quad $\mathrm{HT}_2=\mathrm{AT}_1=4$ より $\mathrm{BH}=9-4=5$．\\
 \hspace*{1.5em}外接しているので，中心間の距離は半径の和で $\mathrm{AB}=4+9=13$．\\
 \kousiki[性質]{2円が外接 ⇔ 中心間の距離 $=$ 半径の和}
-\hspace*{1.5em}直角三角形 ABH に三平方の定理を用いて\quad $\mathrm T_1\mathrm T_2=\mathrm{AH}=\sqrt{13^2-5^2}=\sqrt{144}=12$\\[2pt]
+\hspace*{1.5em}直角三角形 ABH に三平方の定理を用いて\quad $\mathrm T_1\mathrm T_2=\mathrm{AH}=\sqrt{13^2-5^2}=\sqrt{144}={}$\kotae{$12$}\\[2pt]
 (2)\ 同様に $\mathrm{BH}=b-a$，$\mathrm{AB}=a+b$ だから\\
-\hspace*{1.5em}$\mathrm T_1\mathrm T_2{}^2=\mathrm{AB}^2-\mathrm{BH}^2=(a+b)^2-(b-a)^2=4ab$．\quad $\mathrm T_1\mathrm T_2=2\sqrt{ab}$
+\hspace*{1.5em}$\mathrm T_1\mathrm T_2{}^2=\mathrm{AB}^2-\mathrm{BH}^2=(a+b)^2-(b-a)^2=4ab$．\quad $\mathrm T_1\mathrm T_2={}$\kotae{$2\sqrt{ab}$}
 \end{kai}
 
 \ans{60}{平面幾何（Ⅰ）}
@@ -2976,13 +2976,13 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 \end{center}
 (1)\ 条件より $\mathrm{AD}:\mathrm{DB}=3:2$，\quad $\mathrm{AE}:\mathrm{EC}=1:2$．\\
 \hspace*{1.5em}$\triangle\mathrm{ABC}$ と直線 DF にメネラウスの定理を用いて\quad $\dfrac{\mathrm{AD}}{\mathrm{DB}}\cdot\dfrac{\mathrm{BF}}{\mathrm{FC}}\cdot\dfrac{\mathrm{CE}}{\mathrm{EA}}=1$\\[2pt]
-\hspace*{1.5em}$\dfrac32\cdot\dfrac{\mathrm{BF}}{\mathrm{FC}}\cdot\dfrac21=1$ より $\dfrac{\mathrm{BF}}{\mathrm{FC}}=\dfrac13$．\quad よって\quad $\mathrm{BF}:\mathrm{FC}=1:3$\\
+\hspace*{1.5em}$\dfrac32\cdot\dfrac{\mathrm{BF}}{\mathrm{FC}}\cdot\dfrac21=1$ より $\dfrac{\mathrm{BF}}{\mathrm{FC}}=\dfrac13$．\quad よって\quad $\mathrm{BF}:\mathrm{FC}={}$\kotae{$1:3$}\\
 \hspace*{1.5em}（$\mathrm{BF}<\mathrm{FC}$ なので，F は辺 CB の B 側の延長上にある．）\\[2pt]
 (2)\ $\mathrm{AD}=10\times\dfrac35=6$，\quad $\mathrm{AE}=\dfrac13\mathrm{AC}$．\\
 \hspace*{1.5em}4点 B，C，E，D が同一円周上にあり，点 A を通る2直線 AB，AC がこの円とそれぞれ D，B および E，C で交わる．\\
 \hspace*{1.5em}方べきの定理より\quad $\mathrm{AD}\cdot\mathrm{AB}=\mathrm{AE}\cdot\mathrm{AC}$\\
 \kousiki[定理]{方べきの定理\quad $\mathrm{AD}\cdot\mathrm{AB}=\mathrm{AE}\cdot\mathrm{AC}$}
-\hspace*{1.5em}$6\cdot10=\dfrac13\mathrm{AC}\cdot\mathrm{AC}$，\quad $\mathrm{AC}^2=180$．$\mathrm{AC}>0$ より\quad $\mathrm{AC}=6\sqrt5$
+\hspace*{1.5em}$6\cdot10=\dfrac13\mathrm{AC}\cdot\mathrm{AC}$，\quad $\mathrm{AC}^2=180$．$\mathrm{AC}>0$ より\quad \kotae{$\mathrm{AC}=6\sqrt5$}
 \end{kai}
 
 \ans{61}{平面幾何（Ⅱ）}
@@ -3001,15 +3001,15 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 (1)\ 三平方の定理より\quad $\mathrm{BC}=\sqrt{6^2+8^2}=\sqrt{100}=10$\\
 \hspace*{1.5em}$\triangle\mathrm{ABC}$ の面積を2通りに表して\quad $\dfrac12\cdot6\cdot8=\dfrac12\cdot10\cdot\mathrm{AH}$，\quad $\mathrm{AH}=\dfrac{24}{5}$\\[2pt]
 \hspace*{1.5em}$\triangle\mathrm{ABH}$ と $\triangle\mathrm{CBA}$ は，$\angle\mathrm B$ 共通，$\angle\mathrm{AHB}=\angle\mathrm{CAB}=90^\circ$ で相似．\\
-\hspace*{1.5em}$\mathrm{BH}:\mathrm{BA}=\mathrm{BA}:\mathrm{BC}$ より\quad $\mathrm{BH}=\dfrac{\mathrm{AB}^2}{\mathrm{BC}}=\dfrac{36}{10}=\dfrac{18}{5}$\\
+\hspace*{1.5em}$\mathrm{BH}:\mathrm{BA}=\mathrm{BA}:\mathrm{BC}$ より\quad $\mathrm{BH}=\dfrac{\mathrm{AB}^2}{\mathrm{BC}}=\dfrac{36}{10}={}$\kotae{$\dfrac{18}{5}$}\\
 \hspace*{1.5em}（三平方の定理で $\mathrm{BH}=\sqrt{6^2-\left(\dfrac{24}5\right)^2}=\sqrt{\dfrac{324}{25}}=\dfrac{18}5$ としてもよい．）\\[2pt]
 (2)\ $\angle\mathrm{BAC}=90^\circ$ だから，円周角の定理の逆より，A は BC を直径とする円周上にある．\\
 \kousiki[性質]{$\angle\mathrm A=90^\circ$ ⇔ A は BC を直径とする円周上にある}
 \hspace*{1.5em}この円は3頂点 A，B，C を通り，その中心は BC の中点 M．よって M は $\triangle\mathrm{ABC}$ の外心．\\
-\hspace*{1.5em}AM は外接円の半径だから\quad $\mathrm{AM}=\mathrm{BM}=\dfrac12\mathrm{BC}=5$\\[2pt]
+\hspace*{1.5em}AM は外接円の半径だから\quad $\mathrm{AM}=\mathrm{BM}=\dfrac12\mathrm{BC}={}$\kotae{$5$}\\[2pt]
 (3)\ $\mathrm{BH}=\dfrac{18}5<5=\mathrm{BM}$ だから，H は B と M の間にある．\\
 \hspace*{1.5em}$\mathrm{HM}=\mathrm{BM}-\mathrm{BH}=5-\dfrac{18}{5}=\dfrac75$\\
-\hspace*{1.5em}AH は底辺 HM に対する高さだから\quad $\triangle\mathrm{AHM}=\dfrac12\cdot\dfrac75\cdot\dfrac{24}{5}=\dfrac{84}{25}$
+\hspace*{1.5em}AH は底辺 HM に対する高さだから\quad $\triangle\mathrm{AHM}=\dfrac12\cdot\dfrac75\cdot\dfrac{24}{5}={}$\kotae{$\dfrac{84}{25}$}
 \end{kai}
 
 \ans{62}{四角形への応用（トレミーの定理）}
@@ -3027,10 +3027,10 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 \end{center}
 (1)\ AC は直径だから\quad $\angle\mathrm{ABC}=\angle\mathrm{ADC}=90^\circ$\\
 \hspace*{1.5em}直角三角形 ABC，ADC に三平方の定理を用いて\\
-\hspace*{1.5em}$\mathrm{BC}=\sqrt{\mathrm{AC}^2-\mathrm{AB}^2}=\sqrt{25-9}=4$，\quad 同様に\quad $\mathrm{CD}=4$\\[2pt]
+\hspace*{1.5em}$\mathrm{BC}=\sqrt{\mathrm{AC}^2-\mathrm{AB}^2}=\sqrt{25-9}={}$\kotae{$4$}，\quad 同様に\quad \kotae{$\mathrm{CD}=4$}\\[2pt]
 (2)\ トレミーの定理より\quad $\mathrm{AB}\cdot\mathrm{CD}+\mathrm{BC}\cdot\mathrm{DA}=\mathrm{AC}\cdot\mathrm{BD}$\\
 \kousiki[定理]{トレミーの定理：円に内接する四角形 ABCD で\quad $\mathrm{AB}\cdot\mathrm{CD}+\mathrm{BC}\cdot\mathrm{DA}=\mathrm{AC}\cdot\mathrm{BD}$}
-\hspace*{1.5em}$3\cdot4+4\cdot3=5\cdot\mathrm{BD}$，\quad $24=5\,\mathrm{BD}$ より\quad $\mathrm{BD}=\dfrac{24}{5}$\\[2pt]
+\hspace*{1.5em}$3\cdot4+4\cdot3=5\cdot\mathrm{BD}$，\quad $24=5\,\mathrm{BD}$ より\quad \kotae{$\mathrm{BD}=\dfrac{24}{5}$}\\[2pt]
 (3)\ $\mathrm{AB}=\mathrm{AD}$ より A は BD の垂直二等分線上，$\mathrm{CB}=\mathrm{CD}$ より C も BD の垂直二等分線上にある．\\
 \hspace*{1.5em}よって AC は BD の垂直二等分線．AC と BD の交点を K とすると，$\mathrm{BK}\perp\mathrm{AC}$，$\mathrm{BD}=2\mathrm{BK}$．\\
 \hspace*{1.5em}BK は直角三角形 ABC の斜辺 AC への垂線だから，面積を2通りに表して\\
@@ -3049,11 +3049,11 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 (1)\ O は AD 上にあり，$\mathrm{OD}=\mathrm{OE}=R$，$\mathrm{AO}=12-R$．また $\mathrm{OE}\perp\mathrm{AB}$．\\
 \hspace*{1.5em}$\triangle\mathrm{ABD}$ と $\triangle\mathrm{AOE}$ は，$\angle\mathrm A$ 共通，$\angle\mathrm{ADB}=\angle\mathrm{AEO}=90^\circ$ で相似．\\
 \hspace*{1.5em}$\mathrm{AB}:\mathrm{BD}=\mathrm{AO}:\mathrm{OE}$ より\quad $13:5=(12-R):R$\\
-\hspace*{1.5em}$13R=60-5R$ より\quad $R=\dfrac{10}{3}$\\[2pt]
+\hspace*{1.5em}$13R=60-5R$ より\quad \kotae{$R=\dfrac{10}{3}$}\\[2pt]
 (2)\ $\mathrm{AO}=12-\dfrac{10}3=\dfrac{26}3$，\quad $\mathrm{AE}=\sqrt{\left(\dfrac{26}3\right)^2-\left(\dfrac{10}3\right)^2}=8$．\\
 \hspace*{1.5em}AC と球の接点を F とすると，対称性から $\mathrm{AF}=\mathrm{AE}=8$ で EF $/\!/$ BC．\\
 \hspace*{1.5em}$\triangle\mathrm{AEF}\backsim\triangle\mathrm{ABC}$ で相似比は $8:13$．$\mathrm{EF}=10\times\dfrac{8}{13}=\dfrac{80}{13}$．\\
-\hspace*{1.5em}求める円の半径は\quad $r=\dfrac12\mathrm{EF}=\dfrac{40}{13}$
+\hspace*{1.5em}求める円の半径は\quad $r=\dfrac12\mathrm{EF}={}$\kotae{$\dfrac{40}{13}$}
 \end{kai}
 
 \ans{64}{特殊な四面体（Ⅰ）}
@@ -3076,9 +3076,9 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 (2)\ AH は正三角形 ABC の外接円の半径．正弦定理より\\
 \hspace*{1.5em}$2\mathrm{AH}=\dfrac{\mathrm{BC}}{\sin\mathrm A}=\dfrac{6}{\sin60^\circ}=\dfrac{6}{\frac{\sqrt3}2}=4\sqrt3$，\quad $\mathrm{AH}=2\sqrt3$\\
 \kousiki[定理]{正弦定理\quad $\dfrac{a}{\sin A}=2R$}
-\hspace*{1.5em}直角三角形 OAH に三平方の定理を用いて\quad $\mathrm{OH}=\sqrt{\mathrm{OA}^2-\mathrm{AH}^2}=\sqrt{25-12}=\sqrt{13}$\\[2pt]
+\hspace*{1.5em}直角三角形 OAH に三平方の定理を用いて\quad $\mathrm{OH}=\sqrt{\mathrm{OA}^2-\mathrm{AH}^2}=\sqrt{25-12}={}$\kotae{$\sqrt{13}$}\\[2pt]
 (3)\ 底面積は\quad $\triangle\mathrm{ABC}=\dfrac12\cdot6\cdot6\cdot\sin60^\circ=\dfrac{\sqrt3}4\cdot6^2=9\sqrt3$\\
-\hspace*{1.5em}$V=\dfrac13\times(\text{底面積})\times(\text{高さ})=\dfrac13\cdot9\sqrt3\cdot\sqrt{13}=3\sqrt{39}$
+\hspace*{1.5em}$V=\dfrac13\times(\text{底面積})\times(\text{高さ})=\dfrac13\cdot9\sqrt3\cdot\sqrt{13}={}$\kotae{$3\sqrt{39}$}
 \end{kai}
 
 \ans{65}{特殊な四面体（Ⅱ）}
@@ -3096,13 +3096,13 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 \end{center}
 (1)\ A から平面 BCD に下ろした垂線の足を G とすると，$\mathrm{AB}=\mathrm{AC}=\mathrm{AD}$ より，類題64と同様に G は正三角形 BCD の外心．\\
 \hspace*{1.5em}正弦定理より $2\mathrm{BG}=\dfrac{6}{\sin60^\circ}=4\sqrt3$，\quad $\mathrm{BG}=2\sqrt3$\\
-\hspace*{1.5em}直角三角形 ABG に三平方の定理を用いて\quad $h=\mathrm{AG}=\sqrt{6^2-(2\sqrt3)^2}=\sqrt{24}=2\sqrt6$\\[2pt]
-(2)\ $\triangle\mathrm{BCD}=\dfrac{\sqrt3}4\cdot6^2=9\sqrt3$．\quad $V=\dfrac13\cdot9\sqrt3\cdot2\sqrt6=6\sqrt{18}=18\sqrt2$\\[2pt]
+\hspace*{1.5em}直角三角形 ABG に三平方の定理を用いて\quad $h=\mathrm{AG}=\sqrt{6^2-(2\sqrt3)^2}=\sqrt{24}={}$\kotae{$2\sqrt6$}\\[2pt]
+(2)\ $\triangle\mathrm{BCD}=\dfrac{\sqrt3}4\cdot6^2=9\sqrt3$．\quad $V=\dfrac13\cdot9\sqrt3\cdot2\sqrt6=6\sqrt{18}={}$\kotae{$18\sqrt2$}\\[2pt]
 (3)\ \point{内接球の中心 I と4頂点を結んで4つの四面体に分ける}\\
 \hspace*{1.5em}I から各面までの距離はすべて $r$ で，4つの面の面積はすべて $9\sqrt3$．よって\\
 \hspace*{1.5em}$V=\dfrac13\cdot9\sqrt3\cdot r\times4=12\sqrt3\,r$\\
 \kousiki[性質]{内接球の半径を $r$，表面積を $S$ とすると\quad $V=\dfrac13Sr$}
-\hspace*{1.5em}$12\sqrt3\,r=18\sqrt2$ より\quad $r=\dfrac{18\sqrt2}{12\sqrt3}=\dfrac{3\sqrt2}{2\sqrt3}=\dfrac{3\sqrt6}{6}=\dfrac{\sqrt6}{2}$\\
+\hspace*{1.5em}$12\sqrt3\,r=18\sqrt2$ より\quad $r=\dfrac{18\sqrt2}{12\sqrt3}=\dfrac{3\sqrt2}{2\sqrt3}=\dfrac{3\sqrt6}{6}={}$\kotae{$\dfrac{\sqrt6}{2}$}\\
 \hspace*{1.5em}（$r=\dfrac14h$ になっている．正四面体の内接球の半径は高さの $\dfrac14$．）
 \end{kai}
 
@@ -3118,9 +3118,9 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 \end{steps}
 (1)\ 底辺 15，高さ 8 だから，斜辺は\quad $\sqrt{15^2+8^2}=\sqrt{289}=17$\\
 \kousiki[定義]{$\sin\theta=\dfrac{\text{高さ}}{\text{斜辺}}$，\quad $\cos\theta=\dfrac{\text{底辺}}{\text{斜辺}}$，\quad $\tan\theta=\dfrac{\text{高さ}}{\text{底辺}}$}
-\hspace*{1.5em}$\sin\theta=\dfrac8{17}$，\quad $\cos\theta=\dfrac{15}{17}$，\quad $\tan\theta=\dfrac8{15}$\\[2pt]
+\hspace*{1.5em}$\sin\theta=\dfrac8{17}$，\quad $\cos\theta=\dfrac{15}{17}$，\quad \kotae{$\tan\theta=\dfrac8{15}$}\\[2pt]
 (2)\ 斜辺 25，高さ 7 だから，底辺は\quad $\sqrt{25^2-7^2}=\sqrt{576}=24$\\
-\hspace*{1.5em}$\sin\theta=\dfrac7{25}$，\quad $\cos\theta=\dfrac{24}{25}$，\quad $\tan\theta=\dfrac7{24}$\\
+\hspace*{1.5em}$\sin\theta=\dfrac7{25}$，\quad $\cos\theta=\dfrac{24}{25}$，\quad \kotae{$\tan\theta=\dfrac7{24}$}\\
 \point{図の向きが違うときは，$\theta$ が左下・直角が右下になるように見る向きを変える}
 \end{kai}
 
@@ -3140,11 +3140,11 @@ $\dfrac12\cdot\dfrac31\cdot\dfrac{\mathrm{DP}}{\mathrm{PA}}=1$\\
 \end{tikzpicture}
 \end{center}
 $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\sqrt3}2$，\quad $\sin45^\circ=\cos45^\circ=\dfrac1{\sqrt2}$，\quad $\tan30^\circ=\dfrac1{\sqrt3}$\\[4pt]
-(1)\ $\sin^260^\circ=(\sin60^\circ)^2=\left(\dfrac{\sqrt3}2\right)^2=\dfrac34$\\
+(1)\ $\sin^260^\circ=(\sin60^\circ)^2=\left(\dfrac{\sqrt3}2\right)^2={}$\kotae{$\dfrac34$}\\
 \hspace*{1.5em}\point{$\sin^2\theta$ は $(\sin\theta)^2$ のこと．$\sin(\theta^2)$ ではない}\\[2pt]
-(2)\ $2\cos45^\circ-4\sin30^\circ=2\cdot\dfrac1{\sqrt2}-4\cdot\dfrac12=\sqrt2-2$\\[2pt]
-(3)\ $\tan30^\circ+\sin60^\circ=\dfrac1{\sqrt3}+\dfrac{\sqrt3}2=\dfrac{\sqrt3}3+\dfrac{\sqrt3}2=\dfrac{2\sqrt3+3\sqrt3}{6}=\dfrac{5\sqrt3}{6}$\\[2pt]
-(4)\ $\cos60^\circ\cos30^\circ+\sin60^\circ\sin30^\circ=\dfrac12\cdot\dfrac{\sqrt3}2+\dfrac{\sqrt3}2\cdot\dfrac12=\dfrac{\sqrt3}4+\dfrac{\sqrt3}4=\dfrac{\sqrt3}2$
+(2)\ $2\cos45^\circ-4\sin30^\circ=2\cdot\dfrac1{\sqrt2}-4\cdot\dfrac12={}$\kotae{$\sqrt2-2$}\\[2pt]
+(3)\ $\tan30^\circ+\sin60^\circ=\dfrac1{\sqrt3}+\dfrac{\sqrt3}2=\dfrac{\sqrt3}3+\dfrac{\sqrt3}2=\dfrac{2\sqrt3+3\sqrt3}{6}={}$\kotae{$\dfrac{5\sqrt3}{6}$}\\[2pt]
+(4)\ $\cos60^\circ\cos30^\circ+\sin60^\circ\sin30^\circ=\dfrac12\cdot\dfrac{\sqrt3}2+\dfrac{\sqrt3}2\cdot\dfrac12=\dfrac{\sqrt3}4+\dfrac{\sqrt3}4={}$\kotae{$\dfrac{\sqrt3}2$}
 \end{kai}
 
 \ans{68}{鈍角の三角比}
@@ -3169,11 +3169,11 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 \hspace*{1.5em}（半径1の半円で描いた．半径を $r$ にすると座標は $r$ 倍になるが，三角比の値は同じ．）\\
 (1)\ $150^\circ$ は $x$ 軸の負の向きと $30^\circ$ をなす．$1:\sqrt3:2$ の三角形が使えるので半径2の半円をとると\\
 \kousiki[定義]{半径 $r$ の半円上の点 $\mathrm P(x,y)$ について\quad $\sin\theta=\dfrac yr$，\ $\cos\theta=\dfrac xr$，\ $\tan\theta=\dfrac yx$}
-\hspace*{1.5em}点は $\mathrm P(-\sqrt3,\ 1)$．\quad $\cos150^\circ=\dfrac{-\sqrt3}{2}=-\dfrac{\sqrt3}2$\\[2pt]
+\hspace*{1.5em}点は $\mathrm P(-\sqrt3,\ 1)$．\quad $\cos150^\circ=\dfrac{-\sqrt3}{2}={}$\kotae{$-\dfrac{\sqrt3}2$}\\[2pt]
 (2)\ $135^\circ$ は $x$ 軸の負の向きと $45^\circ$ をなす．$1:1:\sqrt2$ の三角形が使えるので半径 $\sqrt2$ の半円をとると\\
-\hspace*{1.5em}点は $\mathrm P(-1,\ 1)$．\quad $\sin135^\circ=\dfrac1{\sqrt2}=\dfrac{\sqrt2}{2}$\\[2pt]
+\hspace*{1.5em}点は $\mathrm P(-1,\ 1)$．\quad $\sin135^\circ=\dfrac1{\sqrt2}={}$\kotae{$\dfrac{\sqrt2}{2}$}\\[2pt]
 (3)\ $120^\circ$ は $x$ 軸の負の向きと $60^\circ$ をなす．半径2の半円をとると\\
-\hspace*{1.5em}点は $\mathrm P(-1,\ \sqrt3)$．\quad $\tan120^\circ=\dfrac{\sqrt3}{-1}=-\sqrt3$\\
+\hspace*{1.5em}点は $\mathrm P(-1,\ \sqrt3)$．\quad $\tan120^\circ=\dfrac{\sqrt3}{-1}={}$\kotae{$-\sqrt3$}\\
 \point{鈍角では $x$ 座標が負なので，$\cos$，$\tan$ は負，$\sin$ は正}
 \end{kai}
 
@@ -3189,10 +3189,10 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 \draw[->] (-1.35,0)--(1.4,0) node[right]{\tiny $x$}; \draw[->] (0,-0.1)--(0,1.35) node[above]{\tiny $y$}; \draw[gray] (1,0) arc (0:180:1); \node[below left] at (0,0){\tiny O};\node[below] at (1,0){\tiny 1}; \node[below] at (-1,0){\tiny $-1$};\draw[] (0.000,0.000)--(0.866,0.500);\fill (0.866,0.500) circle (1.4pt);\node[right] at (0.866,0.500){\scriptsize $\theta$};\draw[] (0.000,0.000)--(-0.866,0.500);\fill (-0.866,0.500) circle (1.4pt);\node[left] at (-0.866,0.500){\scriptsize $180^\circ-\theta$};\draw[dashed] (0.866,0.500)--(-0.866,0.500); \draw[dashed] (0.866,0.500)--(0.866,0); \draw[dashed] (-0.866,0.500)--(-0.866,0);\node[below] at (current bounding box.south){\scriptsize $y$ 座標は同じ，$x$ 座標は符号だけ逆};
 \end{tikzpicture}
 \end{center}
-(1)\ $\sin150^\circ=\sin(180^\circ-30^\circ)=\sin30^\circ=\dfrac12$\\[2pt]
+(1)\ $\sin150^\circ=\sin(180^\circ-30^\circ)=\sin30^\circ={}$\kotae{$\dfrac12$}\\[2pt]
 \kousiki[定理]{$\sin(180^\circ-\theta)=\sin\theta$，\quad $\cos(180^\circ-\theta)=-\cos\theta$，\quad $\tan(180^\circ-\theta)=-\tan\theta$}
-(2)\ $\cos120^\circ=\cos(180^\circ-60^\circ)=-\cos60^\circ=-\dfrac12$\\[2pt]
-(3)\ $\tan135^\circ=\tan(180^\circ-45^\circ)=-\tan45^\circ=-1$
+(2)\ $\cos120^\circ=\cos(180^\circ-60^\circ)=-\cos60^\circ={}$\kotae{$-\dfrac12$}\\[2pt]
+(3)\ $\tan135^\circ=\tan(180^\circ-45^\circ)=-\tan45^\circ={}$\kotae{$-1$}
 \end{kai}
 
 \ans{70}{三角比の相互関係}
@@ -3205,10 +3205,10 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 \end{steps}
 (1)\ $\sin^2\theta=1-\cos^2\theta=1-\dfrac49=\dfrac59$．$0^\circ\leqq\theta\leqq180^\circ$ では $\sin\theta\geqq0$ だから\quad $\sin\theta=\dfrac{\sqrt5}3$\\[2pt]
 \kousiki[定理]{$\sin^2\theta+\cos^2\theta=1$，\quad $\tan\theta=\dfrac{\sin\theta}{\cos\theta}$，\quad $1+\tan^2\theta=\dfrac1{\cos^2\theta}$}
-\hspace*{1.5em}$\tan\theta=\dfrac{\sin\theta}{\cos\theta}=\dfrac{\sqrt5}3\div\left(-\dfrac23\right)=-\dfrac{\sqrt5}{2}$\\[2pt]
+\hspace*{1.5em}$\tan\theta=\dfrac{\sin\theta}{\cos\theta}=\dfrac{\sqrt5}3\div\left(-\dfrac23\right)={}$\kotae{$-\dfrac{\sqrt5}{2}$}\\[2pt]
 (2)\ $\dfrac1{\cos^2\theta}=1+\tan^2\theta=1+4=5$ より $\cos^2\theta=\dfrac15$．\\
 \hspace*{1.5em}\point{$\tan\theta<0$ だから $\theta$ は鈍角で，$\cos\theta<0$}．よって\quad $\cos\theta=-\dfrac1{\sqrt5}=-\dfrac{\sqrt5}5$\\[2pt]
-\hspace*{1.5em}$\sin\theta=\tan\theta\cos\theta=(-2)\cdot\left(-\dfrac1{\sqrt5}\right)=\dfrac2{\sqrt5}=\dfrac{2\sqrt5}5$\\[2pt]
+\hspace*{1.5em}$\sin\theta=\tan\theta\cos\theta=(-2)\cdot\left(-\dfrac1{\sqrt5}\right)=\dfrac2{\sqrt5}={}$\kotae{$\dfrac{2\sqrt5}5$}\\[2pt]
 (3)\ $\cos^2\theta=1-\sin^2\theta=1-\dfrac{25}{169}=\dfrac{144}{169}$．\\
 \hspace*{1.5em}\point{$\sin\theta>0$ だけでは，$\theta$ は鋭角とも鈍角ともありうる}ので，両方の場合を答える．\\
 \begin{center}
@@ -3217,7 +3217,7 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 \end{tikzpicture}
 \end{center}
 \hspace*{1.5em}$\theta$ が鋭角のとき\quad $\cos\theta=\dfrac{12}{13}$，\quad $\tan\theta=\dfrac{5}{12}$\\
-\hspace*{1.5em}$\theta$ が鈍角のとき\quad $\cos\theta=-\dfrac{12}{13}$，\quad $\tan\theta=-\dfrac{5}{12}$
+\hspace*{1.5em}$\theta$ が鈍角のとき\quad $\cos\theta=-\dfrac{12}{13}$，\quad \kotae{$\tan\theta=-\dfrac{5}{12}$}
 \end{kai}
 
 \ans{71}{三角比の計算（Ⅰ）}
@@ -3230,11 +3230,11 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 \end{steps}
 (1)\ $(\sin\theta+\cos\theta)^2=\sin^2\theta+2\sin\theta\cos\theta+\cos^2\theta$\\
 \hspace*{1.5em}$(\sin\theta-\cos\theta)^2=\sin^2\theta-2\sin\theta\cos\theta+\cos^2\theta$\\
-\hspace*{1.5em}たすと $2\sin\theta\cos\theta$ の項は消えて\quad 与式 $=2(\sin^2\theta+\cos^2\theta)=2$\\[2pt]
+\hspace*{1.5em}たすと $2\sin\theta\cos\theta$ の項は消えて\quad 与式 $=2(\sin^2\theta+\cos^2\theta)={}$\kotae{$2$}\\[2pt]
 (2)\ \point{$\tan\theta$ を $\sin\theta$，$\cos\theta$ で表す}．$\dfrac1{\tan\theta}=\dfrac{\cos\theta}{\sin\theta}$ だから\\[2pt]
 \hspace*{1.5em}与式 $=\dfrac{\sin\theta}{1+\cos\theta}+\dfrac{\cos\theta}{\sin\theta}=\dfrac{\sin^2\theta+\cos\theta(1+\cos\theta)}{(1+\cos\theta)\sin\theta}$\\[2pt]
 \hspace*{1.5em}分子は $\sin^2\theta+\cos\theta+\cos^2\theta=1+\cos\theta$ だから\\
-\hspace*{1.5em}与式 $=\dfrac{1+\cos\theta}{(1+\cos\theta)\sin\theta}=\dfrac1{\sin\theta}$
+\hspace*{1.5em}与式 $=\dfrac{1+\cos\theta}{(1+\cos\theta)\sin\theta}={}$\kotae{$\dfrac1{\sin\theta}$}
 \end{kai}
 
 \ans{72}{三角比の計算（Ⅱ）}
@@ -3247,11 +3247,11 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 \end{steps}
 (1)\ $\sin\theta-\cos\theta=\dfrac12$ の両辺を2乗して\\
 \hspace*{1.5em}$\sin^2\theta-2\sin\theta\cos\theta+\cos^2\theta=\dfrac14$，\quad $1-2\sin\theta\cos\theta=\dfrac14$\\
-\hspace*{1.5em}よって\quad $\sin\theta\cos\theta=\dfrac38$\\[2pt]
+\hspace*{1.5em}よって\quad $\sin\theta\cos\theta={}$\kotae{$\dfrac38$}\\[2pt]
 (2)\ $a^3-b^3=(a-b)(a^2+ab+b^2)$ を使って\\
 \kousiki[定理]{$a^3-b^3=(a-b)(a^2+ab+b^2)$}
 \hspace*{1.5em}$\sin^3\theta-\cos^3\theta=(\sin\theta-\cos\theta)(\sin^2\theta+\sin\theta\cos\theta+\cos^2\theta)$\\
-\hspace*{1.5em}$=(\sin\theta-\cos\theta)(1+\sin\theta\cos\theta)=\dfrac12\left(1+\dfrac38\right)=\dfrac12\cdot\dfrac{11}8=\dfrac{11}{16}$
+\hspace*{1.5em}$=(\sin\theta-\cos\theta)(1+\sin\theta\cos\theta)=\dfrac12\left(1+\dfrac38\right)=\dfrac12\cdot\dfrac{11}8={}$\kotae{$\dfrac{11}{16}$}
 \end{kai}
 
 \ans{73}{三角方程式（Ⅰ）}
@@ -3263,9 +3263,9 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 \textbf{3}\ $2\theta$ のときは $2\theta$ の範囲で求めてから2で割る
 \end{steps}
 (1)\ (i)\ $\cos\theta=\dfrac12$．$x$ 座標が $\dfrac12$ の点は1つで\quad $\theta=60^\circ$\\[2pt]
-\hspace*{1.5em}(ii)\ $\sin\theta=\dfrac1{\sqrt2}$．$y$ 座標が $\dfrac1{\sqrt2}$ の点は2つあり\quad $\theta=45^\circ,\ 135^\circ$\\
+\hspace*{1.5em}(ii)\ $\sin\theta=\dfrac1{\sqrt2}$．$y$ 座標が $\dfrac1{\sqrt2}$ の点は2つあり\quad \kotae{$\theta=45^\circ,\ 135^\circ$}\\
 \hspace*{1.5em}\point{$\sin\theta=k\ (0<k<1)$ の解は $\theta$ と $180^\circ-\theta$ の2つ}\\[2pt]
-\hspace*{1.5em}(iii)\ $\tan\theta=-\sqrt3$．$\tan\theta<0$ なので鈍角で，$\tan(180^\circ-\theta)=\sqrt3$ より $180^\circ-\theta=60^\circ$．\quad $\theta=120^\circ$\\[2pt]
+\hspace*{1.5em}(iii)\ $\tan\theta=-\sqrt3$．$\tan\theta<0$ なので鈍角で，$\tan(180^\circ-\theta)=\sqrt3$ より $180^\circ-\theta=60^\circ$．\quad \kotae{$\theta=120^\circ$}\\[2pt]
 \begin{center}
 \begin{tikzpicture}[scale=1,x=13mm,y=13mm]
 \draw[->] (-1.35,0)--(1.4,0) node[right]{\tiny $x$}; \draw[->] (0,-0.1)--(0,1.35) node[above]{\tiny $y$}; \draw[gray] (1,0) arc (0:180:1); \node[below left] at (0,0){\tiny O};\node[below] at (1,0){\tiny 1}; \node[below] at (-1,0){\tiny $-1$};\draw[] (0.000,0.000)--(0.500,0.866);\fill (0.500,0.866) circle (1.4pt);\node[above right] at (0.500,0.866){\scriptsize $60^\circ$};\draw[dashed,red!70!black] (0.5,0)--(0.5,1.2);\node[below] at (current bounding box.south){\scriptsize (i) $x=\frac12$};
@@ -3278,9 +3278,9 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 \end{tikzpicture}
 \end{center}
 (2)\ \point{$0^\circ\leqq\theta\leqq90^\circ$ より $0^\circ\leqq2\theta\leqq180^\circ$．この範囲で $2\theta$ を求めてから2で割る}\\
-\hspace*{1.5em}(i)\ $\cos2\theta=-\dfrac12$ より $2\theta=120^\circ$．\quad $\theta=60^\circ$\\[2pt]
-\hspace*{1.5em}(ii)\ $\sin2\theta=\dfrac{\sqrt3}2$ より $2\theta=60^\circ,\ 120^\circ$．\quad $\theta=30^\circ,\ 60^\circ$\\[2pt]
-\hspace*{1.5em}(iii)\ $\tan2\theta=\dfrac1{\sqrt3}$ より $2\theta=30^\circ$．\quad $\theta=15^\circ$
+\hspace*{1.5em}(i)\ $\cos2\theta=-\dfrac12$ より $2\theta=120^\circ$．\quad \kotae{$\theta=60^\circ$}\\[2pt]
+\hspace*{1.5em}(ii)\ $\sin2\theta=\dfrac{\sqrt3}2$ より $2\theta=60^\circ,\ 120^\circ$．\quad \kotae{$\theta=30^\circ,\ 60^\circ$}\\[2pt]
+\hspace*{1.5em}(iii)\ $\tan2\theta=\dfrac1{\sqrt3}$ より $2\theta=30^\circ$．\quad \kotae{$\theta=15^\circ$}
 \end{kai}
 
 \ans{74}{三角不等式（Ⅰ）}
@@ -3296,7 +3296,7 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 \hspace*{1.5em}(ii)\ $\sin\theta<\dfrac{\sqrt3}2$．$\sin\theta=\dfrac{\sqrt3}2$ となるのは $\theta=60^\circ,\ 120^\circ$．\\
 \hspace*{3em}$y$ 座標が $\dfrac{\sqrt3}2$ より小さい部分（両端側）を読んで\quad $0^\circ\leqq\theta<60^\circ,\ 120^\circ<\theta\leqq180^\circ$\\[2pt]
 \hspace*{1.5em}(iii)\ $\tan\theta\geqq1$．$\tan\theta=1$ となるのは $\theta=45^\circ$．$\tan\theta$ は $0^\circ\leqq\theta<90^\circ$ で増加し，鈍角では負．\\
-\hspace*{3em}よって\quad $45^\circ\leqq\theta<90^\circ$\quad（$\tan90^\circ$ は定義されない）\\[2pt]
+\hspace*{3em}よって\quad \kotae{$45^\circ\leqq\theta<90^\circ$}\quad（$\tan90^\circ$ は定義されない）\\[2pt]
 \begin{center}
 \begin{tikzpicture}[scale=1,x=13mm,y=13mm]
 \draw[->] (-1.35,0)--(1.4,0) node[right]{\tiny $x$}; \draw[->] (0,-0.1)--(0,1.35) node[above]{\tiny $y$}; \draw[gray] (1,0) arc (0:180:1); \node[below left] at (0,0){\tiny O};\node[below] at (1,0){\tiny 1}; \node[below] at (-1,0){\tiny $-1$};\draw[line width=2.5pt,blue!50] (1,0) arc (0:60:1); \draw[dashed,red!70!black] (0.5,0)--(0.5,1.2);\node[below] at (current bounding box.south){\scriptsize (i) $0^\circ\leqq\theta\leqq60^\circ$};
@@ -3312,7 +3312,7 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 \hspace*{1.5em}(i)\ $\cos2\theta>\dfrac12$ より $0^\circ\leqq2\theta<60^\circ$．\quad $0^\circ\leqq\theta<30^\circ$\\[2pt]
 \hspace*{1.5em}(ii)\ $\sin2\theta\geqq\dfrac{\sqrt3}2$ より $60^\circ\leqq2\theta\leqq120^\circ$．\quad $30^\circ\leqq\theta\leqq60^\circ$\\[2pt]
 \hspace*{1.5em}(iii)\ $\tan2\theta<-\sqrt3$．$\tan2\theta<0$ となるのは $90^\circ<2\theta\leqq180^\circ$ で，このとき $\tan2\theta$ は増加し，\\
-\hspace*{3em}$\tan120^\circ=-\sqrt3$．よって $90^\circ<2\theta<120^\circ$．\quad $45^\circ<\theta<60^\circ$
+\hspace*{3em}$\tan120^\circ=-\sqrt3$．よって $90^\circ<2\theta<120^\circ$．\quad \kotae{$45^\circ<\theta<60^\circ$}
 \end{kai}
 
 \ans{75}{三角方程式（Ⅱ）}
@@ -3327,8 +3327,8 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 \kousiki[定理]{$\sin^2x+\cos^2x=1$}
 \hspace*{1.5em}$\sin x=t$ とおくと，$0^\circ\leqq x\leqq180^\circ$ より $0\leqq t\leqq1$．\\
 \hspace*{1.5em}$2t^2+3t-2=0$，\quad $(2t-1)(t+2)=0$ より $t=\dfrac12,\ -2$．\\
-\hspace*{1.5em}$0\leqq t\leqq1$ より $t=\dfrac12$．\quad よって\quad $\sin x=\dfrac12$\\[2pt]
-(2)\ $\sin x=\dfrac12$ となるのは，$0^\circ\leqq x\leqq180^\circ$ で\quad $x=30^\circ,\ 150^\circ$
+\hspace*{1.5em}$0\leqq t\leqq1$ より $t=\dfrac12$．\quad よって\quad \kotae{$\sin x=\dfrac12$}\\[2pt]
+(2)\ $\sin x=\dfrac12$ となるのは，$0^\circ\leqq x\leqq180^\circ$ で\quad \kotae{$x=30^\circ,\ 150^\circ$}
 \begin{center}
 \begin{tikzpicture}[scale=1,x=13mm,y=13mm]
 \draw[->] (-1.35,0)--(1.4,0) node[right]{\tiny $x$}; \draw[->] (0,-0.1)--(0,1.35) node[above]{\tiny $y$}; \draw[gray] (1,0) arc (0:180:1); \node[below left] at (0,0){\tiny O};\node[below] at (1,0){\tiny 1}; \node[below] at (-1,0){\tiny $-1$};\draw[] (0.000,0.000)--(0.866,0.500);\fill (0.866,0.500) circle (1.4pt);\node[right] at (0.866,0.500){\scriptsize $30^\circ$};\draw[] (0.000,0.000)--(-0.866,0.500);\fill (-0.866,0.500) circle (1.4pt);\node[left] at (-0.866,0.500){\scriptsize $150^\circ$};\draw[dashed,red!70!black] (-1.3,0.5)--(1.3,0.5);
@@ -3347,14 +3347,14 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 (1)\ $\sin^2x=1-\cos^2x$ を代入して\quad $2(1-\cos^2x)+\cos x>2$，\quad $-2\cos^2x+\cos x>0$\\
 \hspace*{1.5em}$\cos x=t$ とおくと，$0^\circ\leqq x\leqq180^\circ$ より $-1\leqq t\leqq1$．\\
 \hspace*{1.5em}$2t^2-t<0$，\quad $t(2t-1)<0$ より $0<t<\dfrac12$．これは $-1\leqq t\leqq1$ をみたす．\\
-\hspace*{1.5em}よって\quad $0<\cos x<\dfrac12$\\[2pt]
+\hspace*{1.5em}よって\quad \kotae{$0<\cos x<\dfrac12$}\\[2pt]
 (2)\ $\cos x=0$ となるのは $x=90^\circ$，$\cos x=\dfrac12$ となるのは $x=60^\circ$．\\
 \begin{center}
 \begin{tikzpicture}[scale=1,x=13mm,y=13mm]
 \draw[->] (-1.35,0)--(1.4,0) node[right]{\tiny $x$}; \draw[->] (0,-0.1)--(0,1.35) node[above]{\tiny $y$}; \draw[gray] (1,0) arc (0:180:1); \node[below left] at (0,0){\tiny O};\node[below] at (1,0){\tiny 1}; \node[below] at (-1,0){\tiny $-1$};\draw[] (0.000,0.000)--(0.500,0.866);\fill (0.500,0.866) circle (1.4pt);\node[above right] at (0.500,0.866){\scriptsize $60^\circ$};\draw[] (0.000,0.000)--(0.000,1.000);\fill (0.000,1.000) circle (1.4pt);\node[above left] at (0.000,1.000){\scriptsize $90^\circ$};\fill[blue!15] (0,0)--(0.5,0.866) arc (60:90:1)--cycle; \draw[dashed,red!70!black] (0.5,0)--(0.5,1.2);\node[below] at (current bounding box.south){\scriptsize $0<x$ 座標$<\frac12$ の部分};
 \end{tikzpicture}
 \end{center}
-\hspace*{1.5em}$\cos x$ は $0^\circ\leqq x\leqq180^\circ$ で減少するので，$x$ 座標が $0$ と $\dfrac12$ の間にある部分を読んで\quad $60^\circ<x<90^\circ$
+\hspace*{1.5em}$\cos x$ は $0^\circ\leqq x\leqq180^\circ$ で減少するので，$x$ 座標が $0$ と $\dfrac12$ の間にある部分を読んで\quad \kotae{$60^\circ<x<90^\circ$}
 \end{kai}
 
 \ans{77}{最大値・最小値}
@@ -3365,8 +3365,8 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 \textbf{2}\ $t$ の範囲を求める\\
 \textbf{3}\ 最大・最小を求め，$x$ にもどす
 \end{steps}
-(1)\ $\cos^2x=1-\sin^2x$ だから\quad $y=(1-\sin^2x)+\sin x=-t^2+t+1$\\[2pt]
-(2)\ $0^\circ\leqq x\leqq180^\circ$ では $0\leqq\sin x\leqq1$ だから\quad $0\leqq t\leqq1$\\[2pt]
+(1)\ $\cos^2x=1-\sin^2x$ だから\quad $y=(1-\sin^2x)+\sin x={}$\kotae{$-t^2+t+1$}\\[2pt]
+(2)\ $0^\circ\leqq x\leqq180^\circ$ では $0\leqq\sin x\leqq1$ だから\quad \kotae{$0\leqq t\leqq1$}\\[2pt]
 (3)\ $y=-(t^2-t)+1=-\left(t-\dfrac12\right)^2+\dfrac14+1=-\left(t-\dfrac12\right)^2+\dfrac54$\\
 \hspace*{1.5em}上に凸で軸は $t=\dfrac12$（範囲の中央）．\\
 \begin{center}
@@ -3388,7 +3388,7 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 \hspace*{1.5em}最大値：$t=\dfrac12$ のとき $\dfrac54$．$\sin x=\dfrac12$ より $x=30^\circ,\ 150^\circ$\\
 \hspace*{1.5em}最小値：$t=0,\ 1$ のとき，ともに $y=1$．\\
 \hspace*{3em}$\sin x=0$ より $x=0^\circ,\ 180^\circ$，\quad $\sin x=1$ より $x=90^\circ$\\[2pt]
-\hspace*{1.5em}よって\quad $x=30^\circ,\ 150^\circ$ のとき最大値 $\dfrac54$，\quad $x=0^\circ,\ 90^\circ,\ 180^\circ$ のとき最小値 $1$
+\hspace*{1.5em}よって\quad $x=30^\circ,\ 150^\circ$ のとき最大値 \kotae{$\dfrac54$}，\quad $x=0^\circ,\ 90^\circ,\ 180^\circ$ のとき最小値 \kotae{$1$}
 \end{kai}
 
 \ans{78}{正弦定理}
@@ -3407,8 +3407,8 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 (1)\ 内角の和より\quad $\angle\mathrm B=180^\circ-(75^\circ+60^\circ)=45^\circ$\\
 \kousiki[定理]{正弦定理\quad $\dfrac{a}{\sin A}=\dfrac{b}{\sin B}=\dfrac{c}{\sin C}=2R$}
 \hspace*{1.5em}CA は $\angle\mathrm B$ の対辺，AB は $\angle\mathrm C$ の対辺．正弦定理より\quad $\dfrac{\mathrm{AB}}{\sin60^\circ}=\dfrac{3}{\sin45^\circ}$\\[2pt]
-\hspace*{1.5em}$\mathrm{AB}=\dfrac{3\sin60^\circ}{\sin45^\circ}=3\cdot\dfrac{\sqrt3}2\div\dfrac1{\sqrt2}=\dfrac{3\sqrt3\cdot\sqrt2}2=\dfrac{3\sqrt6}2$\\[2pt]
-(2)\ 正弦定理より\quad $2R=\dfrac{\mathrm{CA}}{\sin B}=\dfrac3{\sin45^\circ}=3\sqrt2$．\quad $R=\dfrac{3\sqrt2}{2}$
+\hspace*{1.5em}$\mathrm{AB}=\dfrac{3\sin60^\circ}{\sin45^\circ}=3\cdot\dfrac{\sqrt3}2\div\dfrac1{\sqrt2}=\dfrac{3\sqrt3\cdot\sqrt2}2={}$\kotae{$\dfrac{3\sqrt6}2$}\\[2pt]
+(2)\ 正弦定理より\quad $2R=\dfrac{\mathrm{CA}}{\sin B}=\dfrac3{\sin45^\circ}=3\sqrt2$．\quad \kotae{$R=\dfrac{3\sqrt2}{2}$}
 \end{kai}
 
 \ans{79}{余弦定理}
@@ -3426,7 +3426,7 @@ $\sin30^\circ=\cos60^\circ=\dfrac12$，\quad $\sin60^\circ=\cos30^\circ=\dfrac{\
 AB は $\angle\mathrm C$ の対辺だから，余弦定理より\\
 \kousiki[定理]{余弦定理\quad $c^2=a^2+b^2-2ab\cos C$}
 \hspace*{1.5em}$\mathrm{AB}^2=\mathrm{BC}^2+\mathrm{CA}^2-2\cdot\mathrm{BC}\cdot\mathrm{CA}\cos60^\circ=2^2+3^2-2\cdot2\cdot3\cdot\dfrac12=4+9-6=7$\\
-$\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
+$\mathrm{AB}>0$ より\quad \kotae{$\mathrm{AB}=\sqrt7$}
 \end{kai}
 
 \ans{80}{正弦定理・余弦定理の使い分け}
@@ -3444,10 +3444,10 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 \end{center}
 (1)\ $\angle\mathrm B$ をはさむ辺は AB と BC．$\mathrm{BC}=x$ とおき，$\angle\mathrm B$ の対辺 CA について余弦定理を用いると\\
 \hspace*{1.5em}$7^2=5^2+x^2-2\cdot5\cdot x\cos60^\circ$，\quad $49=25+x^2-5x$\\
-\hspace*{1.5em}$x^2-5x-24=0$，\quad $(x-8)(x+3)=0$．$x>0$ より\quad $\mathrm{BC}=8$\\[2pt]
+\hspace*{1.5em}$x^2-5x-24=0$，\quad $(x-8)(x+3)=0$．$x>0$ より\quad \kotae{$\mathrm{BC}=8$}\\[2pt]
 (2)\ $\angle\mathrm C$ の対辺は AB $=5$，$\angle\mathrm B$ の対辺は CA $=7$．正弦定理より\quad $\dfrac{5}{\sin C}=\dfrac{7}{\sin60^\circ}$\\[2pt]
-\hspace*{1.5em}$\sin C=\dfrac{5\sin60^\circ}{7}=\dfrac{5}{7}\cdot\dfrac{\sqrt3}{2}=\dfrac{5\sqrt3}{14}$\\[2pt]
-(3)\ 正弦定理より\quad $2R=\dfrac{7}{\sin60^\circ}=7\div\dfrac{\sqrt3}2=\dfrac{14}{\sqrt3}$．\quad $R=\dfrac{7}{\sqrt3}=\dfrac{7\sqrt3}{3}$
+\hspace*{1.5em}$\sin C=\dfrac{5\sin60^\circ}{7}=\dfrac{5}{7}\cdot\dfrac{\sqrt3}{2}={}$\kotae{$\dfrac{5\sqrt3}{14}$}\\[2pt]
+(3)\ 正弦定理より\quad $2R=\dfrac{7}{\sin60^\circ}=7\div\dfrac{\sqrt3}2=\dfrac{14}{\sqrt3}$．\quad $R=\dfrac{7}{\sqrt3}={}$\kotae{$\dfrac{7\sqrt3}{3}$}
 \end{kai}
 
 \ans{81}{中線定理}
@@ -3464,13 +3464,13 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 \end{tikzpicture}
 \end{center}
 (1)\ $\triangle\mathrm{ABC}$ に余弦定理を用いて（$\angle\mathrm C$ をはさむ辺は $\mathrm{BC}=2a$，$\mathrm{CA}=b$，対辺は $\mathrm{AB}=c$）\\
-\hspace*{1.5em}$\cos C=\dfrac{(2a)^2+b^2-c^2}{2\cdot2a\cdot b}=\dfrac{4a^2+b^2-c^2}{4ab}$\\[2pt]
+\hspace*{1.5em}$\cos C=\dfrac{(2a)^2+b^2-c^2}{2\cdot2a\cdot b}={}$\kotae{$\dfrac{4a^2+b^2-c^2}{4ab}$}\\[2pt]
 (2)\ \point{$\angle\mathrm C$ を $\triangle\mathrm{AMC}$ の内角として2度使う}．$\mathrm{MC}=a$，$\mathrm{CA}=b$ だから\\
 \hspace*{1.5em}$\mathrm{AM}^2=a^2+b^2-2ab\cos C=a^2+b^2-2ab\cdot\dfrac{4a^2+b^2-c^2}{4ab}$\\
-\hspace*{1.5em}$=a^2+b^2-\dfrac{4a^2+b^2-c^2}{2}=\dfrac{2a^2+2b^2-4a^2-b^2+c^2}{2}=\dfrac{b^2+c^2-2a^2}{2}$\\[2pt]
+\hspace*{1.5em}$=a^2+b^2-\dfrac{4a^2+b^2-c^2}{2}=\dfrac{2a^2+2b^2-4a^2-b^2+c^2}{2}={}$\kotae{$\dfrac{b^2+c^2-2a^2}{2}$}\\[2pt]
 (3)\ (2)より $2\mathrm{AM}^2=b^2+c^2-2a^2$，すなわち $b^2+c^2=2\mathrm{AM}^2+2a^2$．\\
 \kousiki[定理]{中線定理\quad $\mathrm{AB}^2+\mathrm{AC}^2=2(\mathrm{AM}^2+\mathrm{BM}^2)$}
-\hspace*{1.5em}$a=\mathrm{BM}$，$b=\mathrm{AC}$，$c=\mathrm{AB}$ だから\quad $\mathrm{AB}^2+\mathrm{AC}^2=2(\mathrm{AM}^2+\mathrm{BM}^2)$\quad （中線定理）
+\hspace*{1.5em}$a=\mathrm{BM}$，$b=\mathrm{AC}$，$c=\mathrm{AB}$ だから\quad $\mathrm{AB}^2+\mathrm{AC}^2={}$\kotae{$2(\mathrm{AM}^2+\mathrm{BM}^2)$}\quad （中線定理）
 \end{kai}
 
 \ans{82}{三角形の重心}
@@ -3487,10 +3487,10 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 \end{center}
 (1)\ M は BC の中点だから $\mathrm{BM}=4$．中線定理より\\
 \hspace*{1.5em}$\mathrm{AB}^2+\mathrm{AC}^2=2(\mathrm{AM}^2+\mathrm{BM}^2)$，\quad $49+25=2(\mathrm{AM}^2+16)$\\
-\hspace*{1.5em}$74=2\mathrm{AM}^2+32$，\quad $\mathrm{AM}^2=21$．$\mathrm{AM}>0$ より\quad $\mathrm{AM}=\sqrt{21}$\\[2pt]
+\hspace*{1.5em}$74=2\mathrm{AM}^2+32$，\quad $\mathrm{AM}^2=21$．$\mathrm{AM}>0$ より\quad \kotae{$\mathrm{AM}=\sqrt{21}$}\\[2pt]
 (2)\ G は中線 AM を $2:1$ に内分するから\\
 \kousiki[性質]{重心は各中線を頂点の側から $2:1$ に内分する}
-\hspace*{1.5em}$\mathrm{AG}=\dfrac23\mathrm{AM}=\dfrac{2\sqrt{21}}3$，\quad $\mathrm{GM}=\dfrac13\mathrm{AM}=\dfrac{\sqrt{21}}3$
+\hspace*{1.5em}$\mathrm{AG}=\dfrac23\mathrm{AM}=\dfrac{2\sqrt{21}}3$，\quad $\mathrm{GM}=\dfrac13\mathrm{AM}={}$\kotae{$\dfrac{\sqrt{21}}3$}
 \end{kai}
 
 \ans{83}{三角形の形状決定}
@@ -3505,11 +3505,11 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 \kousiki[定理]{$\sin A=\dfrac a{2R}$，\quad $\cos A=\dfrac{b^2+c^2-a^2}{2bc}$}
 \hspace*{1.5em}$\dfrac{a^2}{4R^2}=\dfrac{b^2}{4R^2}+\dfrac{c^2}{4R^2}$．両辺に $4R^2$ を掛けて\quad $a^2=b^2+c^2$\\
 \hspace*{1.5em}三平方の定理の逆より，$\angle\mathrm A=90^\circ$．\\
-\hspace*{1.5em}よって\quad \textbf{$\angle\mathrm A=90^\circ$ の直角三角形}（BC が斜辺）\\[2pt]
+\hspace*{1.5em}よって\quad \kotae{$\angle\mathrm A=90^\circ$ の直角三角形}（BC が斜辺）\\[2pt]
 (2)\ 余弦定理より $\cos B=\dfrac{c^2+a^2-b^2}{2ca}$，$\cos A=\dfrac{b^2+c^2-a^2}{2bc}$．代入して\\
 \hspace*{1.5em}$a\cdot\dfrac{c^2+a^2-b^2}{2ca}=b\cdot\dfrac{b^2+c^2-a^2}{2bc}$，\quad $\dfrac{c^2+a^2-b^2}{2c}=\dfrac{b^2+c^2-a^2}{2c}$\\[2pt]
 \hspace*{1.5em}両辺に $2c$ を掛けて $c^2+a^2-b^2=b^2+c^2-a^2$，\quad $2a^2=2b^2$，\quad $a^2=b^2$\\
-\hspace*{1.5em}$a>0$，$b>0$ より $a=b$．よって\quad \textbf{$\mathrm{BC}=\mathrm{CA}$ の二等辺三角形}\\
+\hspace*{1.5em}$a>0$，$b>0$ より $a=b$．よって\quad \kotae{$\mathrm{BC}=\mathrm{CA}$ の二等辺三角形}\\
 \hspace*{1.5em}\point{「$a=b$ の二等辺三角形」だけでなく，どの辺が等しいかを書く}
 \end{kai}
 
@@ -3521,15 +3521,15 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 \textbf{2}\ 最大辺がどれかで場合分けする\\
 \textbf{3}\ 最大辺の対角が鋭角・鈍角になる条件を立てる
 \end{steps}
-(1)\ $5-4<x<5+4$ より\quad $1<x<9$\\[2pt]
+(1)\ $5-4<x<5+4$ より\quad \kotae{$1<x<9$}\\[2pt]
 \kousiki[性質]{3辺 $a,\ b,\ c$ の三角形が存在 ⇔ $|b-c|<a<b+c$}
 (2)\ 最大辺がどれかで場合分けする．\\
 \kousiki[性質]{最大辺を $l$，他の2辺を $m,\ n$ とすると\quad $l^2<m^2+n^2$ ⇔ 鋭角三角形，\quad $l^2>m^2+n^2$ ⇔ 鈍角三角形}
 \hspace*{1.5em}(i)\ $1<x\leqq5$ のとき，最大辺は5．$5^2<4^2+x^2$ より $x^2>9$，$x>3$．よって $3<x\leqq5$\\
-\hspace*{1.5em}(ii)\ $5\leqq x<9$ のとき，最大辺は $x$．$x^2<4^2+5^2=41$ より $x<\sqrt{41}$．よって $5\leqq x<\sqrt{41}$\\
+\hspace*{1.5em}(ii)\ $5\leqq x<9$ のとき，最大辺は $x$．$x^2<4^2+5^2=41$ より $x<\sqrt{41}$．よって \kotae{$5\leqq x<\sqrt{41}$}\\
 \hspace*{1.5em}（$\sqrt{41}=6.4\cdots<9$）．(i)，(ii)をあわせて\quad $3<x<\sqrt{41}$\\[2pt]
 (3)\ $x=3$ のとき $5^2=4^2+3^2$，$x=\sqrt{41}$ のとき $x^2=4^2+5^2$ でどちらも直角三角形．\\
-\hspace*{1.5em}(1)の範囲から，鋭角三角形と直角三角形の場合を除いて\quad $1<x<3,\ \sqrt{41}<x<9$
+\hspace*{1.5em}(1)の範囲から，鋭角三角形と直角三角形の場合を除いて\quad \kotae{$1<x<3,\ \sqrt{41}<x<9$}
 \end{kai}
 
 \ans{85}{三角形の面積}
@@ -3546,10 +3546,10 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 \end{center}
 (1)\ $\angle\mathrm B$ をはさむ2辺は AB と BC だから\\
 \kousiki[定理]{$S=\dfrac12ab\sin C$}
-\hspace*{1.5em}$S=\dfrac12\cdot\mathrm{AB}\cdot\mathrm{BC}\sin120^\circ=\dfrac12\cdot4\cdot5\cdot\dfrac{\sqrt3}2=5\sqrt3$\\[2pt]
+\hspace*{1.5em}$S=\dfrac12\cdot\mathrm{AB}\cdot\mathrm{BC}\sin120^\circ=\dfrac12\cdot4\cdot5\cdot\dfrac{\sqrt3}2={}$\kotae{$5\sqrt3$}\\[2pt]
 (2)\ ヘロンの公式 $S=\sqrt{s(s-a)(s-b)(s-c)}$\quad （$s=\dfrac{a+b+c}2$）を使う．\\
 \kousiki[定理]{ヘロンの公式\quad $S=\sqrt{s(s-a)(s-b)(s-c)}$\quad（$s=\dfrac{a+b+c}2$）}
-\hspace*{1.5em}$s=\dfrac{4+13+15}2=16$．\quad $S=\sqrt{16(16-4)(16-13)(16-15)}=\sqrt{16\cdot12\cdot3\cdot1}=\sqrt{576}=24$\\[2pt]
+\hspace*{1.5em}$s=\dfrac{4+13+15}2=16$．\quad $S=\sqrt{16(16-4)(16-13)(16-15)}=\sqrt{16\cdot12\cdot3\cdot1}=\sqrt{576}={}$\kotae{$24$}\\[2pt]
 \hspace*{1.5em}（別解：余弦定理より $\cos B=\dfrac{4^2+13^2-15^2}{2\cdot4\cdot13}=-\dfrac{40}{104}=-\dfrac5{13}$，$\sin B=\dfrac{12}{13}$．\\
 \hspace*{1.5em}$S=\dfrac12\cdot4\cdot13\cdot\dfrac{12}{13}=24$）
 \end{kai}
@@ -3569,11 +3569,11 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 \end{center}
 (1)\ 三平方の定理より\quad $\mathrm{BC}=\sqrt{3^2+6^2}=\sqrt{45}=3\sqrt5$\\
 \hspace*{1.5em}AD は $\angle\mathrm A$ の二等分線だから\quad $\mathrm{BD}:\mathrm{DC}=\mathrm{AB}:\mathrm{AC}=3:6=1:2$\\
-\hspace*{1.5em}よって\quad $\mathrm{BD}=\dfrac13\mathrm{BC}=\sqrt5$\\[2pt]
+\hspace*{1.5em}よって\quad $\mathrm{BD}=\dfrac13\mathrm{BC}={}$\kotae{$\sqrt5$}\\[2pt]
 (2)\ $\mathrm{AD}=x$ とおく．$\angle\mathrm{BAD}=\angle\mathrm{CAD}=\dfrac{90^\circ}{2}=45^\circ$ だから\\
 \hspace*{1.5em}$\triangle\mathrm{ABD}=\dfrac12\cdot3\cdot x\sin45^\circ$，\quad $\triangle\mathrm{ACD}=\dfrac12\cdot6\cdot x\sin45^\circ$，\quad $\triangle\mathrm{ABC}=\dfrac12\cdot3\cdot6=9$\\[2pt]
 \hspace*{1.5em}$\dfrac12\cdot3x\cdot\dfrac{\sqrt2}2+\dfrac12\cdot6x\cdot\dfrac{\sqrt2}2=9$，\quad $\dfrac{9\sqrt2}{4}x=9$\\
-\hspace*{1.5em}$x=\dfrac{4}{\sqrt2}=2\sqrt2$．\quad よって\quad $\mathrm{AD}=2\sqrt2$
+\hspace*{1.5em}$x=\dfrac{4}{\sqrt2}=2\sqrt2$．\quad よって\quad \kotae{$\mathrm{AD}=2\sqrt2$}
 \end{kai}
 
 \ans{87}{内接円の半径（Ⅰ）}
@@ -3590,10 +3590,10 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 \end{tikzpicture}
 \end{center}
 (1)\ $s=\dfrac{7+8+9}2=12$．ヘロンの公式より\\
-\hspace*{1.5em}$S=\sqrt{12(12-7)(12-8)(12-9)}=\sqrt{12\cdot5\cdot4\cdot3}=\sqrt{720}=12\sqrt5$\\[2pt]
+\hspace*{1.5em}$S=\sqrt{12(12-7)(12-8)(12-9)}=\sqrt{12\cdot5\cdot4\cdot3}=\sqrt{720}={}$\kotae{$12\sqrt5$}\\[2pt]
 (2)\ 内心を I とすると，$\triangle\mathrm{ABC}=\triangle\mathrm{IBC}+\triangle\mathrm{ICA}+\triangle\mathrm{IAB}$ で，3つの三角形の高さはすべて $r$．\\
 \kousiki[定理]{内接円の半径を $r$ とすると\quad $S=\dfrac12r(a+b+c)$}
-\hspace*{1.5em}$S=\dfrac12r(7+8+9)=12r$．\quad $12\sqrt5=12r$ より\quad $r=\sqrt5$
+\hspace*{1.5em}$S=\dfrac12r(7+8+9)=12r$．\quad $12\sqrt5=12r$ より\quad \kotae{$r=\sqrt5$}
 \end{kai}
 
 \ans{88}{内接円の半径（Ⅱ）}
@@ -3605,7 +3605,7 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 \textbf{3}\ 辺の長さを $r$ で表して等式をつくる
 \end{steps}
 (1)\ $c=\sqrt{5^2+12^2}=\sqrt{169}=13$．面積は $\dfrac12\cdot5\cdot12=30$．\\
-\hspace*{1.5em}$S=\dfrac12r(a+b+c)$ より $30=\dfrac12r(5+12+13)=15r$．\quad $r=2$\\[2pt]
+\hspace*{1.5em}$S=\dfrac12r(a+b+c)$ より $30=\dfrac12r(5+12+13)=15r$．\quad \kotae{$r=2$}\\[2pt]
 (2)\ 内接円と BC，CA，AB の接点を D，E，F，内心を I とする．\\
 \begin{center}
 \begin{tikzpicture}[scale=0.32]
@@ -3616,7 +3616,7 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 \hspace*{1.5em}よって\quad $\mathrm{CD}=\mathrm{CE}=r$\\
 \hspace*{1.5em}接線の長さは等しいから\quad $\mathrm{BF}=\mathrm{BD}=a-r$，\quad $\mathrm{AF}=\mathrm{AE}=b-r$\\
 \kousiki[性質]{円外の点から引いた2本の接線の長さは等しい}
-\hspace*{1.5em}$c=\mathrm{AF}+\mathrm{FB}=(b-r)+(a-r)=a+b-2r$ より\quad $r=\dfrac{a+b-c}{2}$\\
+\hspace*{1.5em}$c=\mathrm{AF}+\mathrm{FB}=(b-r)+(a-r)=a+b-2r$ より\quad \kotae{$r=\dfrac{a+b-c}{2}$}\\
 \hspace*{1.5em}（(1)では $\dfrac{5+12-13}2=2$ で一致する．）
 \end{kai}
 
@@ -3634,17 +3634,17 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 \end{tikzpicture}
 \end{center}
 (1)\ $\triangle\mathrm{ABC}$ に余弦定理を用いて\\
-\hspace*{1.5em}$\mathrm{AC}^2=5^2+8^2-2\cdot5\cdot8\cos60^\circ=25+64-40=49$．\quad $\mathrm{AC}=7$\\[2pt]
+\hspace*{1.5em}$\mathrm{AC}^2=5^2+8^2-2\cdot5\cdot8\cos60^\circ=25+64-40=49$．\quad \kotae{$\mathrm{AC}=7$}\\[2pt]
 (2)\ 四角形 ABCD は円に内接するから\quad $\angle\mathrm{ADC}=180^\circ-\angle\mathrm{ABC}=120^\circ$\\
 \kousiki[性質]{円に内接する四角形の対角の和は $180^\circ$}
 \hspace*{1.5em}$\mathrm{CD}=\mathrm{DA}=x$ とおき，$\triangle\mathrm{ACD}$ に余弦定理を用いて\\
 \hspace*{1.5em}$49=x^2+x^2-2x^2\cos120^\circ=2x^2+x^2=3x^2$，\quad $x^2=\dfrac{49}3$\\
-\hspace*{1.5em}$x>0$ より\quad $\mathrm{CD}=\dfrac{7}{\sqrt3}=\dfrac{7\sqrt3}{3}$\\[2pt]
+\hspace*{1.5em}$x>0$ より\quad $\mathrm{CD}=\dfrac{7}{\sqrt3}={}$\kotae{$\dfrac{7\sqrt3}{3}$}\\[2pt]
 (3)\ $\triangle\mathrm{ABC}=\dfrac12\cdot5\cdot8\sin60^\circ=10\sqrt3$\\
 \hspace*{1.5em}$\triangle\mathrm{ACD}=\dfrac12x^2\sin120^\circ=\dfrac12\cdot\dfrac{49}{3}\cdot\dfrac{\sqrt3}2=\dfrac{49\sqrt3}{12}$\\
-\hspace*{1.5em}四角形 ABCD $=10\sqrt3+\dfrac{49\sqrt3}{12}=\dfrac{120\sqrt3+49\sqrt3}{12}=\dfrac{169\sqrt3}{12}$\\[2pt]
+\hspace*{1.5em}四角形 ABCD $=10\sqrt3+\dfrac{49\sqrt3}{12}=\dfrac{120\sqrt3+49\sqrt3}{12}={}$\kotae{$\dfrac{169\sqrt3}{12}$}\\[2pt]
 (4)\ 四角形 ABCD の外接円は $\triangle\mathrm{ABC}$ の外接円でもある．正弦定理より\\
-\hspace*{1.5em}$2R=\dfrac{\mathrm{AC}}{\sin\angle\mathrm{ABC}}=\dfrac{7}{\sin60^\circ}=\dfrac{14}{\sqrt3}$．\quad $R=\dfrac{7}{\sqrt3}=\dfrac{7\sqrt3}{3}$
+\hspace*{1.5em}$2R=\dfrac{\mathrm{AC}}{\sin\angle\mathrm{ABC}}=\dfrac{7}{\sin60^\circ}=\dfrac{14}{\sqrt3}$．\quad $R=\dfrac{7}{\sqrt3}={}$\kotae{$\dfrac{7\sqrt3}{3}$}
 \end{kai}
 
 
@@ -3664,7 +3664,7 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 \hspace*{1.5em}よって，枚数の組が違えば金額も異なる．\\[2pt]
 積の法則より $5\times3\times3=45$ 通り．このうち全部0枚（0円）は金額にならないので除いて\\
 \kousiki[定理]{積の法則：A の起こり方が $m$ 通り，そのそれぞれに B が $n$ 通りなら，A と B がともに起こるのは $mn$ 通り}
-\hspace*{1.5em}$45-1=44$（種類）\\
+\hspace*{1.5em}$45-1={}$\kotae{$44$}（種類）\\
 \point{100円玉が5枚あるなど，両替できる組み合わせがあるときはこの方法では数えすぎる}
 \end{kai}
 
@@ -3678,12 +3678,12 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 \end{steps}
 (1)\ 1，2 の2種類（各2枚）で3桁をつくる．\\
 \hspace*{1.5em}各位に1か2を入れると $2^3=8$ 通りだが，同じ数字は2枚までなので 111，222 は不可．\\
-\hspace*{1.5em}$8-2=6$ 個（112，121，122，211，212，221）\\[2pt]
+\hspace*{1.5em}$8-2={}$\kotae{$6$} 個（112，121，122，211，212，221）\\[2pt]
 (2)\ 百の位は1か2．\\
 \hspace*{1.5em}百の位が1のとき，下2桁は0を少なくとも1つ含むので\quad 00，01，02，10，20\\
 \hspace*{1.5em}よって 100，101，102，110，120 の5個．\\
-\hspace*{1.5em}百の位が2のときも同様に 200，201，202，210，220 の5個．\quad 合計\quad 10個\\[2pt]
-(3)\ \fbox{0} を使うか使わないかのどちらかなので，(1)，(2)より\quad $6+10=16$（個）
+\hspace*{1.5em}百の位が2のときも同様に 200，201，202，210，220 の5個．\quad 合計\quad \kotae{10個}\\[2pt]
+(3)\ \fbox{0} を使うか使わないかのどちらかなので，(1)，(2)より\quad $6+10={}$\kotae{$16$}（個）
 \end{kai}
 
 \ans{92}{場合の数（Ⅲ）}
@@ -3696,7 +3696,7 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 百の位：1〜4 の4通り\\
 十の位：0〜4 の5通り（くりかえし使えるので百の位と同じ数字でもよい）\\
 一の位：0〜4 の5通り\\[2pt]
-よって\quad $4\times5\times5=100$（個）
+よって\quad $4\times5\times5={}$\kotae{$100$}（個）
 \end{kai}
 
 \ans{93}{約数の個数・総和}
@@ -3710,9 +3710,9 @@ $\mathrm{AB}>0$ より\quad $\mathrm{AB}=\sqrt7$
 $108=2^2\times3^3$\\[2pt]
 (1)\ 108 の正の約数は $2^i\times3^j$（$i=0,1,2$；$j=0,1,2,3$）の形．\\
 \kousiki[定理]{$N=p^aq^b$ の正の約数の個数は\quad $(a+1)(b+1)$，\quad 総和は\quad $(1+p+\cdots+p^a)(1+q+\cdots+q^b)$}
-\hspace*{1.5em}$i$ の選び方3通り，$j$ の選び方4通りだから\quad $3\times4=12$（個）\\[2pt]
+\hspace*{1.5em}$i$ の選び方3通り，$j$ の選び方4通りだから\quad $3\times4={}$\kotae{$12$}（個）\\[2pt]
 (2)\ $(2^0+2^1+2^2)(3^0+3^1+3^2+3^3)$ を展開すると，12個の約数がちょうど1回ずつ現れる．よって\\
-\hspace*{1.5em}約数の総和 $=(1+2+4)(1+3+9+27)=7\times40=280$
+\hspace*{1.5em}約数の総和 $=(1+2+4)(1+3+9+27)=7\times40={}$\kotae{$280$}
 \end{kai}
 
 \ans{94}{階乗，${}_n\mathrm P_r$，${}_n\mathrm C_r$ の計算}
@@ -3724,15 +3724,15 @@ $108=2^2\times3^3$\\[2pt]
 \end{steps}
 (1)\ (i)\ $7!=7\cdot6\cdot5!$ だから\quad $7!-5!=5!(7\cdot6-1)=120\times41=4920$\\[2pt]
 \kousiki[定義]{${}_n\mathrm P_r=\dfrac{n!}{(n-r)!}$，\quad ${}_n\mathrm C_r=\dfrac{n!}{r!(n-r)!}$}
-\hspace*{1.5em}(ii)\ $\dfrac{12!}{10!}=\dfrac{12\cdot11\cdot10!}{10!}=12\times11=132$\\[2pt]
-\hspace*{1.5em}(iii)\ ${}_8\mathrm P_3=8\cdot7\cdot6=336$\quad （8から1ずつ減らして3個掛ける）\\[2pt]
-\hspace*{1.5em}(iv)\ ${}_9\mathrm C_6={}_9\mathrm C_3=\dfrac{9\cdot8\cdot7}{3\cdot2\cdot1}=84$\\[2pt]
+\hspace*{1.5em}(ii)\ $\dfrac{12!}{10!}=\dfrac{12\cdot11\cdot10!}{10!}=12\times11={}$\kotae{$132$}\\[2pt]
+\hspace*{1.5em}(iii)\ ${}_8\mathrm P_3=8\cdot7\cdot6={}$\kotae{$336$}\quad （8から1ずつ減らして3個掛ける）\\[2pt]
+\hspace*{1.5em}(iv)\ ${}_9\mathrm C_6={}_9\mathrm C_3=\dfrac{9\cdot8\cdot7}{3\cdot2\cdot1}={}$\kotae{$84$}\\[2pt]
 (2)\ (i)\ $r!\times{}_n\mathrm C_r=r!\times\dfrac{n!}{r!(n-r)!}=\dfrac{n!}{(n-r)!}={}_n\mathrm P_r$\\
 \hspace*{1.5em}（意味：$n$ 個から $r$ 個を並べるには，$r$ 個を選んで（${}_n\mathrm C_r$），それを並べる（$r!$）．）\\[2pt]
 \hspace*{1.5em}(ii)\ 右辺の2つの分数を通分する．分母を $r!(n-r)!$ にそろえると\\
 \hspace*{1.5em}${}_{n-1}\mathrm C_{r-1}=\dfrac{(n-1)!}{(r-1)!(n-r)!}=\dfrac{(n-1)!\cdot r}{r!(n-r)!}$，\quad
 ${}_{n-1}\mathrm C_r=\dfrac{(n-1)!}{r!(n-r-1)!}=\dfrac{(n-1)!\cdot(n-r)}{r!(n-r)!}$\\[2pt]
-\hspace*{1.5em}よって\quad ${}_{n-1}\mathrm C_{r-1}+{}_{n-1}\mathrm C_r=\dfrac{(n-1)!\{r+(n-r)\}}{r!(n-r)!}=\dfrac{n\cdot(n-1)!}{r!(n-r)!}=\dfrac{n!}{r!(n-r)!}={}_n\mathrm C_r$\\
+\hspace*{1.5em}よって\quad ${}_{n-1}\mathrm C_{r-1}+{}_{n-1}\mathrm C_r=\dfrac{(n-1)!\{r+(n-r)\}}{r!(n-r)!}=\dfrac{n\cdot(n-1)!}{r!(n-r)!}=\dfrac{n!}{r!(n-r)!}={}$\kotae{${}_n\mathrm C_r$}\\
 \hspace*{1.5em}（意味：$n$ 人から $r$ 人選ぶとき，特定の1人を含む選び方 ${}_{n-1}\mathrm C_{r-1}$ と含まない選び方 ${}_{n-1}\mathrm C_r$ の和．）
 \end{kai}
 
@@ -3746,16 +3746,16 @@ ${}_{n-1}\mathrm C_r=\dfrac{(n-1)!}{r!(n-r-1)!}=\dfrac{(n-1)!\cdot(n-r)}{r!(n-r)
 \end{steps}
 (1)\ \point{条件のある両端から}．両端に男子を並べる：${}_4\mathrm P_2=4\cdot3=12$ 通り．\\
 \hspace*{1.5em}残り5人（男子2人，女子3人）を間に並べる：$5!=120$ 通り．\\
-\hspace*{1.5em}$12\times120=1440$（通り）\\[2pt]
+\hspace*{1.5em}$12\times120={}$\kotae{$1440$}（通り）\\[2pt]
 (2)\ \point{ひとまとめ}．女子3人を1つのかたまりとみて，男子4人と合わせた5つを並べる：$5!=120$ 通り．\\
-\hspace*{1.5em}かたまりの中の女子の並び方：$3!=6$ 通り．\quad $120\times6=720$（通り）\\[2pt]
+\hspace*{1.5em}かたまりの中の女子の並び方：$3!=6$ 通り．\quad $120\times6={}$\kotae{$720$}（通り）\\[2pt]
 (3)\ \point{男子を先に並べ，間と両端に女子を入れる}．\\
 \hspace*{1.5em}男子4人の並び方：$4!=24$ 通り．このとき，男子の間と両端の5か所（$\wedge$男$\wedge$男$\wedge$男$\wedge$男$\wedge$）ができる．\\
 \hspace*{1.5em}5か所から3か所を選んで女子3人を並べる：${}_5\mathrm P_3=5\cdot4\cdot3=60$ 通り．\\
-\hspace*{1.5em}$24\times60=1440$（通り）\\[2pt]
+\hspace*{1.5em}$24\times60={}$\kotae{$1440$}（通り）\\[2pt]
 (4)\ \point{順序が決まっているものは場所だけ選ぶ}．\\
 \hspace*{1.5em}7つの場所から P，Q，R の入る3か所を選ぶ：${}_7\mathrm C_3=35$ 通り（入れ方は左から P，Q，R の1通り）．\\
-\hspace*{1.5em}残りの4か所に他の4人を並べる：$4!=24$ 通り．\quad $35\times24=840$（通り）\\
+\hspace*{1.5em}残りの4か所に他の4人を並べる：$4!=24$ 通り．\quad $35\times24={}$\kotae{$840$}（通り）\\
 \hspace*{1.5em}（別解：7人の並び方 $7!$ のうち，P，Q，R の並び方 $3!$ 通りは1通りとみなすので $\dfrac{7!}{3!}=840$）
 \end{kai}
 
@@ -3768,26 +3768,26 @@ ${}_{n-1}\mathrm C_r=\dfrac{(n-1)!}{r!(n-r-1)!}=\dfrac{(n-1)!\cdot(n-r)}{r!(n-r)
 \textbf{3}\ 一の位や0を含むかで場合分けして数える
 \end{steps}
 (1)\ 百の位は0以外の5通り．十・一の位は残り5個から2個を並べて ${}_5\mathrm P_2=20$ 通り．\\
-\hspace*{1.5em}$5\times20=100$（個）\\[2pt]
+\hspace*{1.5em}$5\times20={}$\kotae{$100$}（個）\\[2pt]
 (2)\ 一の位が0のとき：百・十の位は残り5個から並べて ${}_5\mathrm P_2=20$ 個．\\
 \hspace*{1.5em}一の位が5のとき：百の位は0，5以外の4通り，十の位は残り4通りで $4\times4=16$ 個．\\
-\hspace*{1.5em}$20+16=36$（個）\\
+\hspace*{1.5em}$20+16={}$\kotae{$36$}（個）\\
 \hspace*{1.5em}\point{0を含むかどうかで百の位の選び方が変わるので，一の位で場合分けする}\\[2pt]
 (3)\ 3つの数の和が3の倍数になる組を書き出す．\\
 \kousiki[性質]{3の倍数 ⇔ 各位の数の和が3の倍数，\quad 4の倍数 ⇔ 下2桁が4の倍数，\quad 5の倍数 ⇔ 一の位が0か5}
 \hspace*{1.5em}0を含む組：$\{0,1,2\}$，$\{0,1,5\}$，$\{0,2,4\}$，$\{0,4,5\}$\\
 \hspace*{1.5em}0を含まない組：$\{1,2,3\}$，$\{1,3,5\}$，$\{2,3,4\}$，$\{3,4,5\}$\\
 \hspace*{1.5em}0を含む組の並べ方は，全体 $3!$ から百の位が0のもの $2!$ を除いて $6-2=4$ 通り．\\
-\hspace*{1.5em}0を含まない組の並べ方は $3!=6$ 通り．\quad $4\times4+4\times6=40$（個）\\[2pt]
+\hspace*{1.5em}0を含まない組の並べ方は $3!=6$ 通り．\quad $4\times4+4\times6={}$\kotae{$40$}（個）\\[2pt]
 (4)\ 下2桁が4の倍数で，異なる数字を使うもの：04，12，20，24，32，40，52\\
 \hspace*{1.5em}0を含む 04，20，40 のとき：百の位は残りの0以外の4通り．$3\times4=12$ 個\\
 \hspace*{1.5em}0を含まない 12，24，32，52 のとき：百の位は残り4個から0を除いた3通り．$4\times3=12$ 個\\
-\hspace*{1.5em}$12+12=24$（個）\\[2pt]
+\hspace*{1.5em}$12+12={}$\kotae{$24$}（個）\\[2pt]
 (5)\ 15の倍数は，3の倍数かつ5の倍数．(3)の組のうち，一の位を0か5にできるものを数える．\\
 \hspace*{1.5em}一の位が0：0を含む4組で，残り2つの並べ方が2通りずつ．$4\times2=8$ 個\\
 \hspace*{1.5em}一の位が5：$\{0,1,5\}$ で 105，$\{0,4,5\}$ で 405（015，045 は不可），\\
 \hspace*{1.5em}$\{1,3,5\}$ で 135，315，$\{3,4,5\}$ で 345，435．計6個\\
-\hspace*{1.5em}$8+6=14$（個）
+\hspace*{1.5em}$8+6={}$\kotae{$14$}（個）
 \end{kai}
 
 \ans{97}{順列（Ⅱ）（同じものを含む順列）}
@@ -3801,7 +3801,7 @@ committee の文字は c，o，m，m，i，t，t，e，e の9個．\\
 このうち m，t，e が2個ずつ，c，o，i が1個ずつ．\\[2pt]
 9個がすべて異なると考えた並べ方 $9!$ 通りのうち，m どうし，t どうし，e どうしを入れかえたものは同じ並びになる．よって\\
 \kousiki[定理]{$n$ 個のうち同じものが $p$ 個，$q$ 個，… ある順列は\quad $\dfrac{n!}{p!\,q!\cdots}$}
-\hspace*{1.5em}$\dfrac{9!}{2!\,2!\,2!}=\dfrac{362880}{8}=45360$（通り）
+\hspace*{1.5em}$\dfrac{9!}{2!\,2!\,2!}=\dfrac{362880}{8}={}$\kotae{$45360$}（通り）
 \end{kai}
 
 \ans{98}{順列（Ⅲ）（円順列）}
@@ -3812,14 +3812,14 @@ committee の文字は c，o，m，m，i，t，t，e，e の9個．\\
 \textbf{2}\ 条件のある人の席を決める\\
 \textbf{3}\ 残りを並べる
 \end{steps}
-(1)\ A の席を固定すると，残り5人の並べ方は\quad $5!=120$（通り）\\
+(1)\ A の席を固定すると，残り5人の並べ方は\quad \kotae{$5!=120$}（通り）\\
 \hspace*{1.5em}（$n$ 人の円順列は $(n-1)!$）\\[2pt]
 \kousiki[定理]{$n$ 個の円順列は\quad $(n-1)!$}
 (2)\ A の席を固定すると，B は A の右どなりか左どなりの2通り．\\
-\hspace*{1.5em}残り4人を残りの4席に並べる $4!=24$ 通り．\quad $2\times24=48$（通り）\\
+\hspace*{1.5em}残り4人を残りの4席に並べる $4!=24$ 通り．\quad $2\times24={}$\kotae{$48$}（通り）\\
 \hspace*{1.5em}（別解：A，B をひとまとめにして5人の円順列 $4!$，A，B の並び $2!$ で $24\times2=48$）\\[2pt]
 (3)\ A の席を固定すると，B は A の真向かいの席に決まる（1通り）．\\
-\hspace*{1.5em}残り4人を残りの4席に並べて\quad $4!=24$（通り）
+\hspace*{1.5em}残り4人を残りの4席に並べて\quad \kotae{$4!=24$}（通り）
 \end{kai}
 
 \ans{99}{組合せ（Ⅰ）}
@@ -3831,9 +3831,9 @@ committee の文字は c，o，m，m，i，t，t，e，e の9個．\\
 \textbf{3}\ 組合せで数える
 \end{steps}
 (1)\ C，D は必ず選ばれるので，あと2人を選べばよい．\\
-\hspace*{1.5em}C，D を除いた10人から2人を選ぶ．\quad ${}_{10}\mathrm C_2=\dfrac{10\cdot9}{2\cdot1}=45$（通り）\\[2pt]
+\hspace*{1.5em}C，D を除いた10人から2人を選ぶ．\quad ${}_{10}\mathrm C_2=\dfrac{10\cdot9}{2\cdot1}={}$\kotae{$45$}（通り）\\[2pt]
 (2)\ C は選ばれ，D は選ばれないので，C 以外の3人を，C，D を除いた10人から選ぶ．\\
-\hspace*{1.5em}${}_{10}\mathrm C_3=\dfrac{10\cdot9\cdot8}{3\cdot2\cdot1}=120$（通り）
+\hspace*{1.5em}${}_{10}\mathrm C_3=\dfrac{10\cdot9\cdot8}{3\cdot2\cdot1}={}$\kotae{$120$}（通り）
 \end{kai}
 
 \ans{100}{組合せ（Ⅱ）}
@@ -3845,17 +3845,17 @@ committee の文字は c，o，m，m，i，t，t，e，e の9個．\\
 \textbf{3}\ 余事象を引く
 \end{steps}
 (1)\ 8頂点から2頂点を選んで結ぶ線分は ${}_8\mathrm C_2=28$ 本．このうち8本は辺だから\\
-\hspace*{1.5em}対角線は\quad $28-8=20$（本）\\[2pt]
+\hspace*{1.5em}対角線は\quad $28-8={}$\kotae{$20$}（本）\\[2pt]
 (2)\ 8頂点のどの3点も一直線上にないので，3点を選べば三角形が1つできる．\\
-\hspace*{1.5em}${}_8\mathrm C_3=\dfrac{8\cdot7\cdot6}{3\cdot2\cdot1}=56$（個）\\[2pt]
+\hspace*{1.5em}${}_8\mathrm C_3=\dfrac{8\cdot7\cdot6}{3\cdot2\cdot1}={}$\kotae{$56$}（個）\\[2pt]
 (3)\ \point{頂角の頂点を固定する}．頂角の頂点を P とすると，P から左右に同じ数だけ離れた2頂点を選べば二等辺三角形．\\
 \hspace*{1.5em}離れ方は 1，2，3 の3通り（4離れた点は P の真向かいの1点だけなので三角形にならない）．\\
 \hspace*{1.5em}頂角の頂点は8通り．\point{正三角形があると重複して数えるが，8は3の倍数でないので正三角形はできない}．\\
-\hspace*{1.5em}$8\times3=24$（個）\\[2pt]
+\hspace*{1.5em}$8\times3={}$\kotae{$24$}（個）\\[2pt]
 (4)\ (2)から，正八角形と辺を共有するものを除く．\\
 \hspace*{1.5em}2辺を共有するもの：連続する3頂点を選ぶ場合で，真ん中の頂点を決めれば決まるので8個．\\
 \hspace*{1.5em}1辺だけ共有するもの：共有する辺の選び方8通り．残りの頂点は，その辺の両端とそのとなりの4頂点を除いた4通り．$8\times4=32$ 個．\\
-\hspace*{1.5em}$56-8-32=16$（個）
+\hspace*{1.5em}$56-8-32={}$\kotae{$16$}（個）
 \end{kai}
 
 \ans{101}{組合せ（Ⅲ）}
@@ -3867,14 +3867,14 @@ committee の文字は c，o，m，m，i，t，t，e，e の9個．\\
 \textbf{3}\ 最大・最小を決めたら残りを間から選ぶ
 \end{steps}
 (1)\ 最小値が3以上 ⇔ 4個すべてが 3〜10 の中から選ばれる．\\
-\hspace*{1.5em}3〜10 の8個から4個選んで\quad ${}_8\mathrm C_4=\dfrac{8\cdot7\cdot6\cdot5}{4\cdot3\cdot2\cdot1}=70$（通り）\\[2pt]
+\hspace*{1.5em}3〜10 の8個から4個選んで\quad ${}_8\mathrm C_4=\dfrac{8\cdot7\cdot6\cdot5}{4\cdot3\cdot2\cdot1}={}$\kotae{$70$}（通り）\\[2pt]
 (2)\ \point{「最小値 $\geqq3$」$-$「最小値 $\geqq4$」}\\
 \hspace*{1.5em}最小値が4以上の選び方は，4〜10 の7個から4個選んで ${}_7\mathrm C_4=35$ 通り．\\
-\hspace*{1.5em}$70-35=35$（通り）\\
+\hspace*{1.5em}$70-35={}$\kotae{$35$}（通り）\\
 \hspace*{1.5em}（別解：3を必ず選び，残り3個を4〜10の7個から選ぶと考えて ${}_7\mathrm C_3=35$）\\[2pt]
 (3)\ 最小値を $m$ とすると，最大値は $m+5$．$m+5\leqq10$ より $m=1,\ 2,\ 3,\ 4,\ 5$ の5通り．\\
 \hspace*{1.5em}最小値 $m$ と最大値 $m+5$ を選んだうえで，残り2個は $m+1$〜$m+4$ の4個から選ぶ：${}_4\mathrm C_2=6$ 通り．\\
-\hspace*{1.5em}$5\times6=30$（通り）
+\hspace*{1.5em}$5\times6={}$\kotae{$30$}（通り）
 \end{kai}
 
 \ans{102}{組分け（Ⅰ）}
@@ -3885,13 +3885,13 @@ committee の文字は c，o，m，m，i，t，t，e，e の9個．\\
 \textbf{2}\ ちょうど2部屋は，部屋の選び方 × 1部屋に偏る場合を除いた数\\
 \textbf{3}\ 空き部屋なしは全体から引く
 \end{steps}
-(1)\ 6人それぞれが A，B，C の3通りから部屋を選ぶので\quad $3^6=729$（通り）\\[2pt]
+(1)\ 6人それぞれが A，B，C の3通りから部屋を選ぶので\quad \kotae{$3^6=729$}（通り）\\[2pt]
 (2)\ 使う2部屋の選び方は ${}_3\mathrm C_2=3$ 通り．\\
 \hspace*{1.5em}その2部屋への入れ方は $2^6=64$ 通りだが，このうち全員が一方の部屋に入る2通りは「1部屋だけ」なので除く．\\
-\hspace*{1.5em}$3\times(2^6-2)=3\times62=186$（通り）\\[2pt]
+\hspace*{1.5em}$3\times(2^6-2)=3\times62={}$\kotae{$186$}（通り）\\[2pt]
 (3)\ 全体（(1)）から，2部屋だけ使う場合（(2)）と1部屋だけ使う場合を除く．\\
 \hspace*{1.5em}1部屋だけ使う入れ方は，全員を A，B，C のどれかに入れる3通り．\\
-\hspace*{1.5em}$729-186-3=540$（通り）
+\hspace*{1.5em}$729-186-3={}$\kotae{$540$}（通り）
 \end{kai}
 
 \ans{103}{組分け（Ⅱ）}
@@ -3901,16 +3901,16 @@ committee の文字は c，o，m，m，i，t，t，e，e の9個．\\
 \textbf{1}\ 組に名前がついているとして数える\\
 \textbf{2}\ 同じ人数の組に名前がなければ，その組の数の階乗で割る
 \end{steps}
-(1)\ A に入る3人を選べば，残りは B に決まる．\quad ${}_6\mathrm C_3=20$（通り）\\[2pt]
+(1)\ A に入る3人を選べば，残りは B に決まる．\quad ${}_6\mathrm C_3={}$\kotae{$20$}（通り）\\[2pt]
 (2)\ (1)で A，B の名前を外すと，A と B を入れかえたものが同じ分け方になる（2!通りずつ重複）．\\
 \kousiki[性質]{区別のない同じ人数の組が $k$ 組あるときは，$k!$ で割る}
-\hspace*{1.5em}$\dfrac{20}{2!}=10$（通り）\\[2pt]
+\hspace*{1.5em}$\dfrac{20}{2!}={}$\kotae{$10$}（通り）\\[2pt]
 (3)\ A に入る2人を選ぶ ${}_6\mathrm C_2=15$，残り4人から B に入る2人を選ぶ ${}_4\mathrm C_2=6$，残りは C．\\
-\hspace*{1.5em}$15\times6=90$（通り）\\[2pt]
-(4)\ (3)で A，B，C の名前を外すと，3組の入れかえ $3!$ 通りが同じ分け方になる．\quad $\dfrac{90}{3!}=15$（通り）\\[2pt]
+\hspace*{1.5em}$15\times6={}$\kotae{$90$}（通り）\\[2pt]
+(4)\ (3)で A，B，C の名前を外すと，3組の入れかえ $3!$ 通りが同じ分け方になる．\quad $\dfrac{90}{3!}={}$\kotae{$15$}（通り）\\[2pt]
 (5)\ 4人の組は1つだけなので区別がつく．4人の組の選び方 ${}_6\mathrm C_4=15$ 通り．\\
 \hspace*{1.5em}残り2人は1人ずつに分かれる．1人の組どうしは区別がないので，分け方は1通り．\\
-\hspace*{1.5em}$15\times1=15$（通り）\\
+\hspace*{1.5em}$15\times1={}$\kotae{$15$}（通り）\\
 \hspace*{1.5em}\point{人数の違う組は区別がつくので割らない．割るのは同じ人数の組だけ}
 \end{kai}
 
@@ -3923,13 +3923,13 @@ committee の文字は c，o，m，m，i，t，t，e，e の9個．\\
 \textbf{3}\ 通れない区間は全体から引く（両方通る分を足しもどす）
 \end{steps}
 (1)\ (i)\ 右へ4区画，上へ4区画進む．→4個と↑4個の並べかえだから\quad $\dfrac{8!}{4!\,4!}=70$（通り）\\[2pt]
-\hspace*{1.5em}(ii)\ A→C は右2・上2で $\dfrac{4!}{2!\,2!}=6$，C→B も6．\quad $6\times6=36$（通り）\\[2pt]
+\hspace*{1.5em}(ii)\ A→C は右2・上2で $\dfrac{4!}{2!\,2!}=6$，C→B も6．\quad $6\times6={}$\kotae{$36$}（通り）\\[2pt]
 (2)\ 全体は右4・上3で $\dfrac{7!}{4!\,3!}=35$（通り）．\\
 \hspace*{1.5em}p を通る：A→p の左端は右1・上1で2通り，p の右端→B は右2・上2で6通り．$2\times6=12$\\
 \hspace*{1.5em}q を通る：A→q の下端は右3・上1で4通り，q の上端→B は右1・上1で2通り．$4\times2=8$\\
 \hspace*{1.5em}p，q をともに通る：A→p の左端（2通り），p の右端→q の下端（右1で1通り），q の上端→B（2通り）で $2\times1\times2=4$\\
 \hspace*{1.5em}\point{p または q を通る経路は $12+8-4=16$．両方通るものを2回数えているので引く}\\
-\hspace*{1.5em}p も q も通らない道は\quad $35-(12+8-4)=19$（通り）
+\hspace*{1.5em}p も q も通らない道は\quad $35-(12+8-4)={}$\kotae{$19$}（通り）
 \end{kai}
 
 \ans{105}{重複組合せ}
@@ -3944,10 +3944,10 @@ A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x
 \kousiki[定理]{$x+y+z=n$ の0以上の整数解の個数は\quad ${}_{n+2}\mathrm C_2$}
 (1)\ $x,\ y,\ z\geqq1$ のとき．6個の●を一列に並べ，●と●の間の5か所から2か所を選んで仕切りを入れる．\\
 \hspace*{1.5em}（例：●●｜●｜●●● は $x=2,\ y=1,\ z=3$）\\
-\hspace*{1.5em}${}_5\mathrm C_2=10$（通り）\\[2pt]
+\hspace*{1.5em}${}_5\mathrm C_2={}$\kotae{$10$}（通り）\\[2pt]
 (2)\ $x,\ y,\ z\geqq0$ のとき．6個の●と2本の仕切り｜を一列に並べる．\\
 \hspace*{1.5em}（例：●●●｜｜●●● は $x=3,\ y=0,\ z=3$．仕切りが端やとなりにあってもよい）\\
-\hspace*{1.5em}8か所から仕切りの2か所を選んで\quad ${}_8\mathrm C_2=\dfrac{8!}{6!\,2!}=28$（通り）\\[2pt]
+\hspace*{1.5em}8か所から仕切りの2か所を選んで\quad ${}_8\mathrm C_2=\dfrac{8!}{6!\,2!}={}$\kotae{$28$}（通り）\\[2pt]
 \hspace*{1.5em}（別解：各箱にあらかじめ1個ずつ入れておくと考え，$X=x+1$ などとおくと $X+Y+Z=9$，$X,\ Y,\ Z\geqq1$ となり ${}_8\mathrm C_2=28$）
 \end{kai}
 
@@ -3966,7 +3966,7 @@ A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x
 (2)\ 大小のサイコロの目の組 （大，小） は $6\times6=36$ 通りで，これらは同様に確からしい．\\
 \kousiki[定義]{すべての根元事象が同様に確からしいとき\quad $P(A)=\dfrac{n(A)}{n(U)}$}
 \hspace*{1.5em}和が7になるのは $(1,6)$，$(2,5)$，$(3,4)$，$(4,3)$，$(5,2)$，$(6,1)$ の6通り．\\
-\hspace*{1.5em}求める確率は\quad $\dfrac{6}{36}=\dfrac16$
+\hspace*{1.5em}求める確率は\quad $\dfrac{6}{36}={}$\kotae{$\dfrac16$}
 \end{kai}
 
 \ans{107}{同様な確からしさ（Ⅱ）}
@@ -3979,13 +3979,13 @@ A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x
 \end{steps}
 全体は\quad ${}_{12}\mathrm C_2=\dfrac{12\cdot11}{2}=66$ 通り\\[2pt]
 (1)\ 小さい方を $a$ とすると大きい方は $a+3$．$a+3\leqq12$ より $a=1,\ 2,\ \cdots,\ 9$ の9通り．\\
-\hspace*{1.5em}（$(1,4)$，$(2,5)$，…，$(9,12)$）\quad 求める確率は\quad $\dfrac{9}{66}=\dfrac{3}{22}$\\[2pt]
+\hspace*{1.5em}（$(1,4)$，$(2,5)$，…，$(9,12)$）\quad 求める確率は\quad $\dfrac{9}{66}={}$\kotae{$\dfrac{3}{22}$}\\[2pt]
 (2)\ 小さい方を $a$，大きい方を $b$ とすると $b\geqq4a$，$b\leqq12$．\\
 \hspace*{1.5em}$a=1$ のとき $b=4,\ 5,\ \cdots,\ 12$ の9通り\\
 \hspace*{1.5em}$a=2$ のとき $b=8,\ 9,\ \cdots,\ 12$ の5通り\\
 \hspace*{1.5em}$a=3$ のとき $b=12$ の1通り\\
 \hspace*{1.5em}$a\geqq4$ のとき $4a\geqq16>12$ で0通り\\
-\hspace*{1.5em}計 $9+5+1=15$ 通り．\quad 求める確率は\quad $\dfrac{15}{66}=\dfrac{5}{22}$
+\hspace*{1.5em}計 $9+5+1=15$ 通り．\quad 求める確率は\quad $\dfrac{15}{66}={}$\kotae{$\dfrac{5}{22}$}
 \end{kai}
 
 \ans{108}{同様な確からしさ（Ⅲ）}
@@ -3996,14 +3996,14 @@ A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x
 \textbf{2}\ 上の位から固定して条件をみたす数を数える\\
 \textbf{3}\ 割って確率を出す
 \end{steps}
-(1)\ 6枚から3枚を選んで並べるので\quad ${}_6\mathrm P_3=6\cdot5\cdot4=120$（個）\\[2pt]
+(1)\ 6枚から3枚を選んで並べるので\quad ${}_6\mathrm P_3=6\cdot5\cdot4={}$\kotae{$120$}（個）\\[2pt]
 (2)\ 350以上の数を数える．\\
 \hspace*{1.5em}百の位が4，5，6 のとき：どれも350以上．下2桁は残り5枚から並べて ${}_5\mathrm P_2=20$ 通り．\\
 \hspace*{3em}$3\times20=60$ 個\\
 \hspace*{1.5em}百の位が3のとき：十の位が5か6なら350以上（十の位が4以下なら350未満）．\\
 \hspace*{3em}十の位2通り，一の位は残り4枚から4通りで $2\times4=8$ 個\\
 \hspace*{1.5em}百の位が1，2 のとき：350未満なので0個\\
-\hspace*{1.5em}計 $60+8=68$ 個．\quad 求める確率は\quad $\dfrac{68}{120}=\dfrac{17}{30}$
+\hspace*{1.5em}計 $60+8=68$ 個．\quad 求める確率は\quad $\dfrac{68}{120}={}$\kotae{$\dfrac{17}{30}$}
 \end{kai}
 
 \ans{109}{排反事象}
@@ -4018,7 +4018,7 @@ A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x
 2個とも赤：${}_4\mathrm C_2=6$ 通り，\quad 2個とも白：${}_3\mathrm C_2=3$ 通り，\quad 2個とも青：${}_2\mathrm C_2=1$ 通り\\
 これらは互いに排反だから\\
 \kousiki[定理]{$A,\ B$ が排反のとき\quad $P(A\cup B)=P(A)+P(B)$}
-\hspace*{1.5em}$\dfrac{6}{36}+\dfrac{3}{36}+\dfrac{1}{36}=\dfrac{10}{36}=\dfrac{5}{18}$
+\hspace*{1.5em}$\dfrac{6}{36}+\dfrac{3}{36}+\dfrac{1}{36}=\dfrac{10}{36}={}$\kotae{$\dfrac{5}{18}$}
 \end{kai}
 
 \ans{110}{余事象}
@@ -4032,7 +4032,7 @@ A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x
 10人から3人を選ぶ方法は\quad ${}_{10}\mathrm C_3=\dfrac{10\cdot9\cdot8}{3\cdot2\cdot1}=120$ 通り\\
 余事象は「3人とも眼鏡をかけていない」で，眼鏡をかけていない6人から3人を選ぶ：${}_6\mathrm C_3=20$ 通り．\\
 その確率は\quad $\dfrac{20}{120}=\dfrac16$\\[2pt]
-求める確率は\quad $1-\dfrac16=\dfrac56$\\[2pt]
+求める確率は\quad $1-\dfrac16={}$\kotae{$\dfrac56$}\\[2pt]
 \kousiki[定理]{$P(A)=1-P(\overline A)$}
 （直接数えると，眼鏡の人が1人：${}_4\mathrm C_1\cdot{}_6\mathrm C_2=60$，2人：${}_4\mathrm C_2\cdot{}_6\mathrm C_1=36$，3人：${}_4\mathrm C_3=4$ で，$\dfrac{100}{120}=\dfrac56$．）
 \end{kai}
@@ -4048,9 +4048,9 @@ A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x
 硬貨が表になる確率は $\dfrac12$，サイコロの目が3の倍数（3か6）になる確率は $\dfrac26=\dfrac13$．\\
 硬貨とサイコロは互いに影響しないので，1回の試行で「表かつ3の倍数」となる確率は\\
 \hspace*{1.5em}$\dfrac12\times\dfrac13=\dfrac16$．\quad 起こらない確率は $1-\dfrac16=\dfrac56$\\[2pt]
-(1)\ 3回とも起こる確率は\quad $\left(\dfrac16\right)^3=\dfrac1{216}$\\[2pt]
+(1)\ 3回とも起こる確率は\quad $\left(\dfrac16\right)^3={}$\kotae{$\dfrac1{216}$}\\[2pt]
 (2)\ 「3回目にはじめて」は，1回目，2回目は起こらず，3回目に起こるということ．\\
-\hspace*{1.5em}$\dfrac56\times\dfrac56\times\dfrac16=\dfrac{25}{216}$\\
+\hspace*{1.5em}$\dfrac56\times\dfrac56\times\dfrac16={}$\kotae{$\dfrac{25}{216}$}\\
 \hspace*{1.5em}\point{起こる回が決まっているので ${}_3\mathrm C_1$ は掛けない}
 \end{kai}
 
@@ -4064,10 +4064,10 @@ A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x
 \end{steps}
 (1)\ 命中する3回の選び方が ${}_4\mathrm C_3=4$ 通り．どの場合も確率は $\left(\dfrac23\right)^3\left(\dfrac13\right)^1$ で，これらは排反．\\
 \kousiki[定理]{反復試行：ちょうど $r$ 回起こる確率は\quad ${}_n\mathrm C_rp^r(1-p)^{n-r}$}
-\hspace*{1.5em}${}_4\mathrm C_3\left(\dfrac23\right)^3\left(\dfrac13\right)=4\cdot\dfrac{8}{27}\cdot\dfrac13=\dfrac{32}{81}$\\[2pt]
+\hspace*{1.5em}${}_4\mathrm C_3\left(\dfrac23\right)^3\left(\dfrac13\right)=4\cdot\dfrac{8}{27}\cdot\dfrac13={}$\kotae{$\dfrac{32}{81}$}\\[2pt]
 (2)\ 「3回以上」は「ちょうど3回」と「ちょうど4回」で，互いに排反．\\
 \hspace*{1.5em}4回とも命中する確率は\quad $\left(\dfrac23\right)^4=\dfrac{16}{81}$\\
-\hspace*{1.5em}求める確率は\quad $\dfrac{32}{81}+\dfrac{16}{81}=\dfrac{48}{81}=\dfrac{16}{27}$
+\hspace*{1.5em}求める確率は\quad $\dfrac{32}{81}+\dfrac{16}{81}=\dfrac{48}{81}={}$\kotae{$\dfrac{16}{27}$}
 \end{kai}
 
 \ans{113}{非復元抽出}
@@ -4078,11 +4078,11 @@ A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x
 \textbf{2}\ 各場合の確率を掛け算で求める（もどさないので分母が減る）\\
 \textbf{3}\ 排反なので足す
 \end{steps}
-(1)\ 8個のうち赤玉は3個だから\quad $\dfrac38$\\[2pt]
+(1)\ 8個のうち赤玉は3個だから\quad \kotae{$\dfrac38$}\\[2pt]
 (2)\ A の結果で場合分けする．\\
 \hspace*{1.5em}A が赤，B が赤：A のあと箱には赤2個，白5個の7個が残る．\quad $\dfrac38\times\dfrac27=\dfrac{6}{56}$\\[2pt]
 \hspace*{1.5em}A が白，B が赤：A のあと箱には赤3個，白4個の7個が残る．\quad $\dfrac58\times\dfrac37=\dfrac{15}{56}$\\[2pt]
-\hspace*{1.5em}これらは排反だから\quad $\dfrac{6}{56}+\dfrac{15}{56}=\dfrac{21}{56}=\dfrac38$\\
+\hspace*{1.5em}これらは排反だから\quad $\dfrac{6}{56}+\dfrac{15}{56}=\dfrac{21}{56}={}$\kotae{$\dfrac38$}\\
 \hspace*{1.5em}\point{くじを引く順番によって当たる確率は変わらない}
 \end{kai}
 
@@ -4094,10 +4094,10 @@ A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x
 \textbf{2}\ 「最小値 $=k$」は差で求める
 \end{steps}
 (1)\ $Y\geqq3$ ⇔ 3回とも 3，4，5 のどれかを引く．1回あたりの確率は $\dfrac35$ だから\\
-\hspace*{1.5em}$P(Y\geqq3)=\left(\dfrac35\right)^3=\dfrac{27}{125}$\\[2pt]
+\hspace*{1.5em}$P(Y\geqq3)=\left(\dfrac35\right)^3={}$\kotae{$\dfrac{27}{125}$}\\[2pt]
 (2)\ 「$Y\geqq3$」の中には $Y=3$，$Y=4$，$Y=5$ が含まれる．このうち $Y\geqq4$ を除けば $Y=3$ が残る．\\
 \hspace*{1.5em}$P(Y\geqq4)=\left(\dfrac25\right)^3=\dfrac{8}{125}$ だから\\
-\hspace*{1.5em}$P(Y=3)=P(Y\geqq3)-P(Y\geqq4)=\dfrac{27}{125}-\dfrac{8}{125}=\dfrac{19}{125}$\\
+\hspace*{1.5em}$P(Y=3)=P(Y\geqq3)-P(Y\geqq4)=\dfrac{27}{125}-\dfrac{8}{125}={}$\kotae{$\dfrac{19}{125}$}\\
 \hspace*{1.5em}\point{「少なくとも1回3を引き，残りは4以上」と直接数えると，3が何回出るかで場合分けが必要になる}
 \end{kai}
 
@@ -4108,10 +4108,10 @@ A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x
 \textbf{1}\ 位置の条件を回数の条件に直す\\
 \textbf{2}\ 反復試行の確率で求める
 \end{steps}
-(1)\ 2以下の目が $k$ 回出ると，$x$ 軸方向に $k$ 回，$y$ 軸方向に $6-k$ 回動くので\quad $(k,\ 6-k)$\\[2pt]
+(1)\ 2以下の目が $k$ 回出ると，$x$ 軸方向に $k$ 回，$y$ 軸方向に $6-k$ 回動くので\quad \kotae{$(k,\ 6-k)$}\\[2pt]
 (2)\ $(k,\ 6-k)=(2,\ 4)$ より $k=2$．つまり6回中ちょうど2回，2以下の目が出ればよい．\\
 \hspace*{1.5em}2以下の目が出る確率は $\dfrac26=\dfrac13$，3以上の目が出る確率は $\dfrac23$．\\
-\hspace*{1.5em}${}_6\mathrm C_2\left(\dfrac13\right)^2\left(\dfrac23\right)^4=15\cdot\dfrac19\cdot\dfrac{16}{81}=\dfrac{240}{729}=\dfrac{80}{243}$
+\hspace*{1.5em}${}_6\mathrm C_2\left(\dfrac13\right)^2\left(\dfrac23\right)^4=15\cdot\dfrac19\cdot\dfrac{16}{81}=\dfrac{240}{729}={}$\kotae{$\dfrac{80}{243}$}
 \end{kai}
 
 \ans{116}{カードの確率}
@@ -4122,13 +4122,13 @@ A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x
 \textbf{2}\ 条件のある部分（同じ数字のペア，色）から選ぶ\\
 \textbf{3}\ 割って確率を出す
 \end{steps}
-(1)\ 8枚から3枚を選ぶので\quad ${}_8\mathrm C_3=\dfrac{8\cdot7\cdot6}{3\cdot2\cdot1}=56$（通り）\\[2pt]
+(1)\ 8枚から3枚を選ぶので\quad ${}_8\mathrm C_3=\dfrac{8\cdot7\cdot6}{3\cdot2\cdot1}={}$\kotae{$56$}（通り）\\[2pt]
 (2)\ 同じ数字は赤と白の2枚しかないので，3枚の中に同じ数字があるとき，そのペアはちょうど1組．\\
 \hspace*{1.5em}ペアになる数字の選び方：4通り（その数字の赤と白を取る）．\\
 \hspace*{1.5em}残り1枚：それ以外の6枚から1枚で6通り．\\
-\hspace*{1.5em}$4\times6=24$ 通り．\quad 求める確率は\quad $\dfrac{24}{56}=\dfrac37$\\[2pt]
+\hspace*{1.5em}$4\times6=24$ 通り．\quad 求める確率は\quad $\dfrac{24}{56}={}$\kotae{$\dfrac37$}\\[2pt]
 (3)\ \point{色だけに着目}する．赤4枚から3枚：${}_4\mathrm C_3=4$ 通り，白4枚から3枚：4通り．\\
-\hspace*{1.5em}$4+4=8$ 通り．\quad 求める確率は\quad $\dfrac{8}{56}=\dfrac17$
+\hspace*{1.5em}$4+4=8$ 通り．\quad 求める確率は\quad $\dfrac{8}{56}={}$\kotae{$\dfrac17$}
 \end{kai}
 
 \ans{117}{一般の加法定理}
@@ -4142,11 +4142,11 @@ A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x
 (1)\ 1〜30 で，4の倍数は $30\div4=7$ 余り2 より7個．6の倍数は $30\div6=5$ より5個．\\
 \hspace*{1.5em}$A\cap B$ は4と6の最小公倍数12の倍数で，$30\div12=2$ 余り6 より2個（12，24）．\\[2pt]
 \hspace*{1.5em}$P(A)=\dfrac{7}{30}$，\quad $P(B)=\dfrac{5}{30}=\dfrac16$，\quad $P(A\cap B)=\dfrac{2}{30}=\dfrac1{15}$\\[2pt]
-\hspace*{1.5em}$P(A\cup B)=P(A)+P(B)-P(A\cap B)=\dfrac{7+5-2}{30}=\dfrac{10}{30}=\dfrac13$\\
+\hspace*{1.5em}$P(A\cup B)=P(A)+P(B)-P(A\cap B)=\dfrac{7+5-2}{30}=\dfrac{10}{30}={}$\kotae{$\dfrac13$}\\
 \kousiki[定理]{$P(A\cup B)=P(A)+P(B)-P(A\cap B)$}
 \hspace*{1.5em}\point{$A\cap B$ の2個は $P(A)$ と $P(B)$ の両方で数えているので1回分引く}\\[2pt]
 (2)\ 「どちらか一方だけ」は，$A\cup B$ から両方起こる $A\cap B$ を除いたもの．\\
-\hspace*{1.5em}$P(A\cup B)-P(A\cap B)=\dfrac{10}{30}-\dfrac{2}{30}=\dfrac{8}{30}=\dfrac{4}{15}$
+\hspace*{1.5em}$P(A\cup B)-P(A\cap B)=\dfrac{10}{30}-\dfrac{2}{30}=\dfrac{8}{30}={}$\kotae{$\dfrac{4}{15}$}
 \end{kai}
 
 \ans{118}{道の確率}
@@ -4159,11 +4159,11 @@ A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x
 \end{steps}
 (1)\ P から Q へは右3・上2．最短経路は $\dfrac{5!}{3!\,2!}=10$ 通りで，これらが同様に確からしい．\\
 \hspace*{1.5em}P→R は $\dfrac{3!}{2!\,1!}=3$ 通り，R→Q は $\dfrac{2!}{1!\,1!}=2$ 通り．\\
-\hspace*{1.5em}$\dfrac{3\times2}{10}=\dfrac35$\\[2pt]
+\hspace*{1.5em}$\dfrac{3\times2}{10}={}$\kotae{$\dfrac35$}\\[2pt]
 (2)\ \point{R に着いた時点で終わり．各交差点での選び方の確率をかける}\\
 \hspace*{1.5em}P から R までの道は「右右上」「右上右」「上右右」の3本．\\
 \hspace*{1.5em}どの道も，R に着くまでに通る3つの交差点はいずれも上・右の両方に進める点なので，それぞれ確率 $\dfrac12$ で選ぶ．\\
-\hspace*{1.5em}$3\times\left(\dfrac12\right)^3=\dfrac38$\\
+\hspace*{1.5em}$3\times\left(\dfrac12\right)^3={}$\kotae{$\dfrac38$}\\
 \hspace*{1.5em}（(1)と(2)で答えが違うのは，何を同様に確からしいとするかが違うためである．）
 \end{kai}
 
@@ -4176,14 +4176,14 @@ A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x
 \textbf{3}\ 増加から減少に変わるところを読む
 \end{steps}
 (1)\ 全体は $n+3$ 個から3個で ${}_{n+3}\mathrm C_3$ 通り．赤1個・白2個は ${}_3\mathrm C_1\cdot{}_n\mathrm C_2$ 通り．\\[2pt]
-\hspace*{1.5em}$p_n=\dfrac{{}_3\mathrm C_1\cdot{}_n\mathrm C_2}{{}_{n+3}\mathrm C_3}=\dfrac{3\cdot\dfrac{n(n-1)}{2}}{\dfrac{(n+3)(n+2)(n+1)}{6}}=\dfrac{9n(n-1)}{(n+1)(n+2)(n+3)}$\\[2pt]
+\hspace*{1.5em}$p_n=\dfrac{{}_3\mathrm C_1\cdot{}_n\mathrm C_2}{{}_{n+3}\mathrm C_3}=\dfrac{3\cdot\dfrac{n(n-1)}{2}}{\dfrac{(n+3)(n+2)(n+1)}{6}}={}$\kotae{$\dfrac{9n(n-1)}{(n+1)(n+2)(n+3)}$}\\[2pt]
 (2)\ $p_1=0$ だから，$n\geqq2$ で考える（このとき $p_n>0$）．\\[2pt]
 \hspace*{1.5em}$\dfrac{p_{n+1}}{p_n}=\dfrac{9(n+1)n}{(n+2)(n+3)(n+4)}\cdot\dfrac{(n+1)(n+2)(n+3)}{9n(n-1)}=\dfrac{(n+1)^2}{(n-1)(n+4)}$\\[2pt]
 \hspace*{1.5em}分子と分母の差を調べる：$(n+1)^2-(n-1)(n+4)=(n^2+2n+1)-(n^2+3n-4)=5-n$\\
 \hspace*{1.5em}$n<5$ のとき $\dfrac{p_{n+1}}{p_n}>1$ で $p_{n+1}>p_n$\\
 \hspace*{1.5em}$n=5$ のとき $\dfrac{p_{n+1}}{p_n}=1$ で $p_6=p_5$\\
 \hspace*{1.5em}$n>5$ のとき $\dfrac{p_{n+1}}{p_n}<1$ で $p_{n+1}<p_n$\\[2pt]
-\hspace*{1.5em}よって $p_2<p_3<p_4<p_5=p_6>p_7>\cdots$．\quad $p_n$ を最大にする $n$ は\quad $n=5,\ 6$\\
+\hspace*{1.5em}よって $p_2<p_3<p_4<p_5=p_6>p_7>\cdots$．\quad $p_n$ を最大にする $n$ は\quad \kotae{$n=5,\ 6$}\\
 \hspace*{1.5em}\point{比が1になる $n$ があるときは，最大を与える $n$ が2つになる}
 \end{kai}
 
@@ -4194,8 +4194,8 @@ A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x
 \textbf{1}\ 全体を「条件の起こった場合」に制限する\\
 \textbf{2}\ その中での割合を求める
 \end{steps}
-(1)\ 運動部で自転車通学の生徒は48人．200人から1人を選ぶので\quad $\dfrac{48}{200}=\dfrac{6}{25}$\\[2pt]
-(2)\ \point{全体を「自転車通学の80人」に制限する}．そのうち運動部は48人だから\quad $\dfrac{48}{80}=\dfrac35$\\[2pt]
+(1)\ 運動部で自転車通学の生徒は48人．200人から1人を選ぶので\quad $\dfrac{48}{200}={}$\kotae{$\dfrac{6}{25}$}\\[2pt]
+(2)\ \point{全体を「自転車通学の80人」に制限する}．そのうち運動部は48人だから\quad $\dfrac{48}{80}={}$\kotae{$\dfrac35$}\\[2pt]
 \kousiki[定義]{条件付確率\quad $P_A(B)=\dfrac{P(A\cap B)}{P(A)}=\dfrac{n(A\cap B)}{n(A)}$}
 \hspace*{1.5em}（式で書くと，自転車通学を $A$，運動部を $B$ として\quad $P_A(B)=\dfrac{P(A\cap B)}{P(A)}=\dfrac{48/200}{80/200}=\dfrac{48}{80}$）\\
 \hspace*{1.5em}\point{(1)の $P(A\cap B)$ と(2)の $P_A(B)$ を混同しない}
@@ -4212,9 +4212,9 @@ A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x
 (1)\ X の製品でかつ不良品：$P(\mathrm X)\times P_{\mathrm X}(\text{不良})=\dfrac{60}{100}\times\dfrac{2}{100}=\dfrac{12}{1000}$\\[2pt]
 \kousiki[定理]{乗法定理\quad $P(A\cap B)=P(A)P_A(B)$}
 \hspace*{1.5em}Y の製品でかつ不良品：$P(\mathrm Y)\times P_{\mathrm Y}(\text{不良})=\dfrac{40}{100}\times\dfrac{5}{100}=\dfrac{20}{1000}$\\[2pt]
-\hspace*{1.5em}これらは排反だから\quad $P(\text{不良})=\dfrac{12+20}{1000}=\dfrac{32}{1000}=\dfrac{4}{125}$\\[2pt]
+\hspace*{1.5em}これらは排反だから\quad $P(\text{不良})=\dfrac{12+20}{1000}=\dfrac{32}{1000}={}$\kotae{$\dfrac{4}{125}$}\\[2pt]
 (2)\ 全体を「不良品」に制限して，そのうち Y の製品の割合を求める．\\
-\hspace*{1.5em}$P_{\text{不良}}(\mathrm Y)=\dfrac{P(\text{不良}\cap\mathrm Y)}{P(\text{不良})}=\dfrac{20}{1000}\div\dfrac{32}{1000}=\dfrac{20}{32}=\dfrac58$\\
+\hspace*{1.5em}$P_{\text{不良}}(\mathrm Y)=\dfrac{P(\text{不良}\cap\mathrm Y)}{P(\text{不良})}=\dfrac{20}{1000}\div\dfrac{32}{1000}=\dfrac{20}{32}={}$\kotae{$\dfrac58$}\\
 \hspace*{1.5em}（製品1000個で考えると，不良品32個のうち Y の製品が20個．）
 \end{kai}
 
@@ -4230,7 +4230,7 @@ A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x
 \hspace*{1.5em}$k=0$：${}_6\mathrm C_3=20$，\quad $k=1$：${}_4\mathrm C_1\cdot{}_6\mathrm C_2=4\cdot15=60$\\
 \hspace*{1.5em}$k=2$：${}_4\mathrm C_2\cdot{}_6\mathrm C_1=6\cdot6=36$，\quad $k=3$：${}_4\mathrm C_3=4$\\
 \hspace*{1.5em}（合計 $20+60+36+4=120$ で全体と一致）\\[2pt]
-期待値は\quad $0\cdot\dfrac{20}{120}+1\cdot\dfrac{60}{120}+2\cdot\dfrac{36}{120}+3\cdot\dfrac{4}{120}=\dfrac{60+72+12}{120}=\dfrac{144}{120}=\dfrac65$（個）\\[2pt]
+期待値は\quad $0\cdot\dfrac{20}{120}+1\cdot\dfrac{60}{120}+2\cdot\dfrac{36}{120}+3\cdot\dfrac{4}{120}=\dfrac{60+72+12}{120}=\dfrac{144}{120}={}$\kotae{$\dfrac65$}（個）\\[2pt]
 \kousiki[定義]{期待値\quad $E(X)=x_1p_1+x_2p_2+\cdots+x_np_n$}
 （参考：3個のうち赤玉の割合は平均して $\dfrac4{10}$ なので，$3\times\dfrac4{10}=\dfrac65$ と一致する．）
 \end{kai}
@@ -4245,10 +4245,10 @@ A，B，C の箱にそれぞれ $x$ 個，$y$ 個，$z$ 個入るとすると $x
 \end{steps}
 全体は\quad ${}_6\mathrm C_2=15$ 通り．\\
 $X=k$ となるのは，$k$ と，$k$ より大きい $k+1$〜6 のどれか1枚を取り出すときで $6-k$ 通り．\\[2pt]
-(1)\ $X=2$ となるのは，2 と 3〜6 のどれかを取り出すときで4通り．\quad $P(X=2)=\dfrac{4}{15}$\\[2pt]
+(1)\ $X=2$ となるのは，2 と 3〜6 のどれかを取り出すときで4通り．\quad $P(X=2)={}$\kotae{$\dfrac{4}{15}$}\\[2pt]
 (2)\ $X$ のとりうる値は 1〜5．確率分布は\\[2pt]
 \hspace*{1.5em}$\begin{array}{c|ccccc|c}X&1&2&3&4&5&\text{計}\\ \hline P&\frac5{15}&\frac4{15}&\frac3{15}&\frac2{15}&\frac1{15}&1\end{array}$\\[4pt]
-\hspace*{1.5em}$E(X)=\dfrac{1\cdot5+2\cdot4+3\cdot3+4\cdot2+5\cdot1}{15}=\dfrac{5+8+9+8+5}{15}=\dfrac{35}{15}=\dfrac73$
+\hspace*{1.5em}$E(X)=\dfrac{1\cdot5+2\cdot4+3\cdot3+4\cdot2+5\cdot1}{15}=\dfrac{5+8+9+8+5}{15}=\dfrac{35}{15}={}$\kotae{$\dfrac73$}
 \end{kai}
 
 \shouans{第8章}{データの分析}
@@ -4291,10 +4291,10 @@ $X=k$ となるのは，$k$ と，$k$ より大きい $k+1$〜6 のどれか1枚
 \textbf{2}\ 小さい順に並べ，真ん中の値（偶数個なら中央2つの平均）が中央値\\
 \textbf{3}\ 最も多く現れる値が最頻値
 \end{steps}
-平均値：$\dfrac{3+7+5+8+5+6+9+5+4+8}{10}=\dfrac{60}{10}=6$（冊）\\[2pt]
+平均値：$\dfrac{3+7+5+8+5+6+9+5+4+8}{10}=\dfrac{60}{10}={}$\kotae{$6$}（冊）\\[2pt]
 中央値：小さい順に並べると\quad $3,\ 4,\ 5,\ 5,\ 5,\ 6,\ 7,\ 8,\ 8,\ 9$\\
-\hspace*{1.5em}データは10個（偶数個）なので，5番目と6番目の値 5 と 6 の平均．\quad $\dfrac{5+6}2=5.5$（冊）\\[2pt]
-最頻値：5 が3回で最も多く現れるので\quad 5（冊）\\
+\hspace*{1.5em}データは10個（偶数個）なので，5番目と6番目の値 5 と 6 の平均．\quad $\dfrac{5+6}2={}$\kotae{$5.5$}（冊）\\[2pt]
+最頻値：5 が3回で最も多く現れるので\quad \kotae{5（冊）}\\
 \point{中央値は並べかえる前のデータの5番目・6番目ではない}
 \end{kai}
 
@@ -4310,7 +4310,7 @@ $X=k$ となるのは，$k$ と，$k$ より大きい $k+1$〜6 のどれか1枚
 データは11個（奇数個）なので，6番目が中央値．\quad $Q_2=22$\\[2pt]
 下半分（中央値より前の5個）：$12,\ 15,\ \underline{16},\ 18,\ 20$\quad の中央値より\quad $Q_1=16$\\
 上半分（中央値より後の5個）：$24,\ 25,\ \underline{27},\ 30,\ 33$\quad の中央値より\quad $Q_3=27$\\[2pt]
-四分位範囲は\quad $Q_3-Q_1=27-16=11$（m）
+四分位範囲は\quad $Q_3-Q_1=27-16={}$\kotae{$11$}（m）
 \kousiki[定義]{四分位範囲 $=Q_3-Q_1$}
 \end{kai}
 
@@ -4327,7 +4327,7 @@ $X=k$ となるのは，$k$ と，$k$ より大きい $k+1$〜6 のどれか1枚
 データは40個．下半分は1〜20番目，上半分は21〜40番目．\\
 $Q_1$：下半分20個の中央値なので，10番目と11番目の平均．ともに5〜12番目に入るので\quad \textbf{10〜20分}の階級\\
 中央値：20番目と21番目の平均．ともに13〜24番目に入るので\quad \textbf{20〜30分}の階級\\
-$Q_3$：上半分20個の中央値なので，30番目と31番目の平均．ともに25〜34番目に入るので\quad \textbf{30〜40分}の階級
+$Q_3$：上半分20個の中央値なので，30番目と31番目の平均．ともに25〜34番目に入るので\quad \kotae{30〜40分}の階級
 \end{kai}
 
 \ans{128}{箱ひげ図}
@@ -4356,7 +4356,7 @@ $Q_3$：上半分20個の中央値なので，30番目と31番目の平均．と
 ①：$Q_1=8$ は0〜10分の階級にあり，条件に合わない．\\
 ②：$Q_1=15$（10〜20），中央値 $=27$（20〜30），$Q_3=35$（30〜40）で，すべて条件に合う．\\
 ③：中央値 $=31$ は30〜40分の階級にあり，条件に合わない．\\[2pt]
-よって\quad ②
+よって\quad \kotae{②}
 \end{kai}
 
 \ans{130}{箱ひげ図の比較}
@@ -4374,7 +4374,7 @@ $Q_3$：上半分20個の中央値なので，30番目と31番目の平均．と
 \hspace*{1.5em}B 組の中央値は60だから，21番目の値は60以上（20番目 $\leqq$ 中央値 $\leqq$ 21番目）．\\
 \hspace*{1.5em}よって21番目〜40番目の20人はすべて60点以上．20人以上いる．\quad 正しい．\\[2pt]
 (4)\ 箱ひげ図は5つの値だけを表すので，平均値はわからない．\quad 正しいとはいえない．\\[2pt]
-よって\quad (1)，(2)，(3)
+よって\quad \kotae{(1)，(2)，(3)}
 \end{kai}
 
 \ans{131}{外れ値}
@@ -4391,7 +4391,7 @@ $Q_3$：上半分20個の中央値なので，30番目と31番目の平均．と
 四分位範囲は\quad $14-9=5$\\[2pt]
 下側の基準：$Q_1-1.5\times5=9-7.5=1.5$\\
 上側の基準：$Q_3+1.5\times5=14+7.5=21.5$\\[2pt]
-1.5以下の値はない．21.5以上の値は26だけ．\quad よって外れ値は\quad 26
+1.5以下の値はない．21.5以上の値は26だけ．\quad よって外れ値は\quad \kotae{26}
 \end{kai}
 
 \ans{132}{分散・標準偏差}
@@ -4407,7 +4407,7 @@ $Q_3$：上半分20個の中央値なので，30番目と31番目の平均．と
 （偏差の和は0になる．検算に使える．）\\[2pt]
 分散\quad $s^2=\dfrac{(-2)^2+2^2+0^2+(-1)^2+1^2}{5}=\dfrac{4+4+0+1+1}{5}=\dfrac{10}5=2$\\
 \kousiki[定義]{分散\quad $s^2=\dfrac1n\{(x_1-\overline x)^2+\cdots+(x_n-\overline x)^2\}$，\quad 標準偏差\quad $s=\sqrt{s^2}$}
-標準偏差\quad $s=\sqrt2$
+標準偏差\quad \kotae{$s=\sqrt2$}
 \end{kai}
 
 \ans{133}{計算の工夫}
@@ -4421,7 +4421,7 @@ $Q_3$：上半分20個の中央値なので，30番目と31番目の平均．と
 $y=x-1005$ の値は\quad $-2,\ 1,\ -4,\ 3,\ 2$\\
 $\overline y=\dfrac{-2+1-4+3+2}{5}=0$，\quad $s_y^2=\dfrac{4+1+16+9+4}{5}=\dfrac{34}{5}$\quad （$\overline y=0$ なので偏差は $y$ そのもの）\\[2pt]
 \point{$x=y+1005$：平均は1005増え，分散は変わらない}\\
-平均値\quad $\overline x=\overline y+1005=1005$，\quad 分散\quad $s_x^2=s_y^2=\dfrac{34}{5}$
+平均値\quad $\overline x=\overline y+1005=1005$，\quad 分散\quad $s_x^2=s_y^2={}$\kotae{$\dfrac{34}{5}$}
 \end{kai}
 
 \ans{134}{もう1つの分散の求め方}
@@ -4434,7 +4434,7 @@ $\overline y=\dfrac{-2+1-4+3+2}{5}=0$，\quad $s_y^2=\dfrac{4+1+16+9+4}{5}=\dfra
 \end{steps}
 平均値は\quad $\dfrac{2+4+4+5+10}{5}=\dfrac{25}{5}=5$\\[2pt]
 (1)\ 偏差は\quad $-3,\ -1,\ -1,\ 0,\ 5$\\
-\hspace*{1.5em}$s^2=\dfrac{9+1+1+0+25}{5}=\dfrac{36}{5}$\\[2pt]
+\hspace*{1.5em}$s^2=\dfrac{9+1+1+0+25}{5}={}$\kotae{$\dfrac{36}{5}$}\\[2pt]
 (2)\ 2乗の値は\quad $4,\ 16,\ 16,\ 25,\ 100$．2乗の平均は\quad $\dfrac{4+16+16+25+100}{5}=\dfrac{161}{5}$\\
 \kousiki[定理]{$s^2=\overline{x^2}-(\overline x)^2$}
 \hspace*{1.5em}$s^2=\dfrac{161}{5}-5^2=\dfrac{161-125}{5}=\dfrac{36}{5}$\quad で，(1)と一致する．
@@ -4454,7 +4454,7 @@ $\overline y=\dfrac{-2+1-4+3+2}{5}=0$，\quad $s_y^2=\dfrac{4+1+16+9+4}{5}=\dfra
 \hspace*{1.5em}A の2乗の和：$6\times(16+50^2)=6\times2516=15096$\\
 \hspace*{1.5em}B の2乗の和：$4\times(36+60^2)=4\times3636=14544$\\
 \hspace*{1.5em}10人の2乗の平均：$\dfrac{15096+14544}{10}=2964$\\
-\hspace*{1.5em}分散：$2964-54^2=2964-2916=48$\\
+\hspace*{1.5em}分散：$2964-54^2=2964-2916={}$\kotae{$48$}\\
 \point{分散を $\dfrac{16\times6+36\times4}{10}=24$ としてはいけない．平均の違いによる散らばりが入っていない}
 \end{kai}
 
@@ -4470,7 +4470,7 @@ $\overline y=\dfrac{-2+1-4+3+2}{5}=0$，\quad $s_y^2=\dfrac{4+1+16+9+4}{5}=\dfra
 もとの9個の2乗の和：$(\text{2乗の平均})=(\text{分散})+(\text{平均})^2=4+100=104$ より\quad $9\times104=936$\\[2pt]
 20を追加すると，和は $90+20=110$，2乗の和は $936+20^2=1336$．\\
 追加後の平均値：$\dfrac{110}{10}=11$\\
-追加後の分散：$\dfrac{1336}{10}-11^2=133.6-121=12.6=\dfrac{63}{5}$\\
+追加後の分散：$\dfrac{1336}{10}-11^2=133.6-121=12.6={}$\kotae{$\dfrac{63}{5}$}\\
 （平均から大きく離れた20が加わったので，分散は4から大きく増えた．）
 \end{kai}
 
@@ -4484,9 +4484,9 @@ $\overline y=\dfrac{-2+1-4+3+2}{5}=0$，\quad $s_y^2=\dfrac{4+1+16+9+4}{5}=\dfra
 $\overline x=20$，$s_x^2=9$，$s_x=3$．\\[2pt]
 \kousiki[定理]{$y=ax+b$ のとき\quad $\overline y=a\overline x+b$，\quad $s_y^2=a^2s_x^2$，\quad $s_y=|a|s_x$}
 (1)\ $a=2$，$b=-5$ だから\\
-\hspace*{1.5em}平均値\quad $\overline y=2\cdot20-5=35$，\quad 分散\quad $s_y^2=2^2\times9=36$，\quad 標準偏差\quad $s_y=2\times3=6$\\[2pt]
+\hspace*{1.5em}平均値\quad $\overline y=2\cdot20-5=35$，\quad 分散\quad $s_y^2=2^2\times9=36$，\quad 標準偏差\quad $s_y=2\times3={}$\kotae{$6$}\\[2pt]
 (2)\ $z=\dfrac{x-20}{3}=\dfrac13x-\dfrac{20}{3}$ だから，$a=\dfrac13$，$b=-\dfrac{20}3$．\\
-\hspace*{1.5em}平均値\quad $\overline z=\dfrac{20-20}{3}=0$，\quad 標準偏差\quad $s_z=\dfrac13\times3=1$\\
+\hspace*{1.5em}平均値\quad $\overline z=\dfrac{20-20}{3}=0$，\quad 標準偏差\quad $s_z=\dfrac13\times3={}$\kotae{$1$}\\
 \hspace*{1.5em}（このように平均を引いて標準偏差で割る変換を\textbf{標準化}という．）
 \end{kai}
 
@@ -4498,9 +4498,9 @@ $\overline x=20$，$s_x^2=9$，$s_x=3$．\\[2pt]
 \textbf{2}\ (2)は方程式として解く
 \end{steps}
 (1)\ $\overline x=58$，$s=12$，$x=76$ を代入して\\
-\hspace*{1.5em}$50+10\times\dfrac{76-58}{12}=50+10\times\dfrac{18}{12}=50+15=65$\\[2pt]
+\hspace*{1.5em}$50+10\times\dfrac{76-58}{12}=50+10\times\dfrac{18}{12}=50+15={}$\kotae{$65$}\\[2pt]
 (2)\ 得点を $x$ とすると\quad $50+10\times\dfrac{x-58}{12}=40$\\
-\hspace*{1.5em}$10\times\dfrac{x-58}{12}=-10$，\quad $x-58=-12$，\quad $x=46$．\quad 46点\\
+\hspace*{1.5em}$10\times\dfrac{x-58}{12}=-10$，\quad $x-58=-12$，\quad $x=46$．\quad \kotae{46点}\\
 \hspace*{1.5em}（偏差値40は，平均より標準偏差1個分低い得点．）
 \end{kai}
 
@@ -4513,7 +4513,7 @@ $\overline x=20$，$s_x^2=9$，$s_x=3$．\\[2pt]
 \end{steps}
 ① 一方が大きいほど他方が小さい，右下がりの分布なので\quad \textbf{負の相関}\\
 ② 特定の傾向がなく全体に散らばっているので\quad \textbf{相関はほとんどない}\\
-③ 一方が大きいほど他方も大きい，右上がりの直線的な分布なので\quad \textbf{正の相関}
+③ 一方が大きいほど他方も大きい，右上がりの直線的な分布なので\quad \kotae{正の相関}
 \end{kai}
 
 \ans{140}{散布図（読みとり）}
@@ -4525,9 +4525,9 @@ $\overline x=20$，$s_x^2=9$，$s_x=3$．\\[2pt]
 \end{steps}
 散布図の10人の（数学，英語）は\\
 \hspace*{1.5em}(40,55)，(50,45)，(55,60)，(60,65)，(65,55)，(70,75)，(75,70)，(80,85)，(85,75)，(90,80)\\[2pt]
-(1)\ 数学が英語より高いのは，(50,45)，(65,55)，(75,70)，(85,75)，(90,80) の\quad 5人\\
+(1)\ 数学が英語より高いのは，(50,45)，(65,55)，(75,70)，(85,75)，(90,80) の\quad \kotae{5人}\\
 \hspace*{1.5em}（散布図に直線（英語）$=$（数学）を引くと，この5点が直線より下にある．）\\[2pt]
-(2)\ 両方とも70以上なのは，(70,75)，(75,70)，(80,85)，(85,75)，(90,80) の\quad 5人\\
+(2)\ 両方とも70以上なのは，(70,75)，(75,70)，(80,85)，(85,75)，(90,80) の\quad \kotae{5人}\\
 \hspace*{1.5em}（直線 $x=70$ の右側かつ直線 $y=70$ の上側（ともに線上を含む）にある点．）
 \end{kai}
 
@@ -4549,7 +4549,7 @@ y-\overline y & -2 & -1 & 0 & 2 & 1 & \\ \hline
 \end{array}\]
 共分散\quad $s_{xy}=\dfrac{18}{5}$，\quad 分散\quad $s_x^2=\dfrac{40}{5}=8$，\quad $s_y^2=\dfrac{10}{5}=2$\\[2pt]
 \kousiki[定義]{共分散\quad $s_{xy}=\dfrac1n\sum(x_i-\overline x)(y_i-\overline y)$，\quad 相関係数\quad $r=\dfrac{s_{xy}}{s_xs_y}$}
-相関係数\quad $r=\dfrac{s_{xy}}{s_xs_y}=\dfrac{\frac{18}{5}}{\sqrt8\cdot\sqrt2}=\dfrac{\frac{18}5}{4}=\dfrac{18}{20}=0.9$\\
+相関係数\quad $r=\dfrac{s_{xy}}{s_xs_y}=\dfrac{\frac{18}{5}}{\sqrt8\cdot\sqrt2}=\dfrac{\frac{18}5}{4}=\dfrac{18}{20}={}$\kotae{$0.9$}\\
 （強い正の相関がある．）
 \end{kai}
 
@@ -4566,7 +4566,7 @@ y-\overline y & -2 & -1 & 0 & 2 & 1 & \\ \hline
 \hspace*{1.5em}${}_{10}\mathrm C_9\left(\dfrac12\right)^{10}+{}_{10}\mathrm C_{10}\left(\dfrac12\right)^{10}=\dfrac{10+1}{1024}=\dfrac{11}{1024}\fallingdotseq0.011$\\[2pt]
 これは基準の 0.05 より小さい．\\
 \point{仮説のもとでは めったに起こらないことが起きた → 仮説が正しくなかったと判断する}\\
-よって，このコインは表が出やすいと判断してよい．\\[2pt]
+よって，このコインは\kotae{表が出やすいと判断してよい}．\\[2pt]
 \point{「9回ちょうど」の確率ではなく「9回以上」の確率で判断する．10回は9回より極端な結果だから}
 \end{kai}
 
@@ -4584,7 +4584,7 @@ y-\overline y & -2 & -1 & 0 & 2 & 1 & \\ \hline
 \kousiki[性質]{最大公約数を $g$，$a=ga'$，$b=gb'$（$a',\ b'$ は互いに素）とすると，最小公倍数は $ga'b'$}
 積が30で $a'<b'$ となる組は\quad $(1,30)$，$(2,15)$，$(3,10)$，$(5,6)$\\
 これらはすべて互いに素なので適する．\\[2pt]
-よって\quad $(a,\ b)=(12,\ 360),\ (24,\ 180),\ (36,\ 120),\ (60,\ 72)$\\
+よって\quad \kotae{$(a,\ b)=(12,\ 360),\ (24,\ 180),\ (36,\ 120),\ (60,\ 72)$}\\
 \point{$a'b'=36$ などのときは，$(2,18)$ のように互いに素でない組を除く必要がある}
 \end{kai}
 
@@ -4635,7 +4635,7 @@ $1547=1183\times1+364$\quad → $(1547,\ 1183)$ の最大公約数は $(1183,\ 3
 \kousiki[定理]{$a=bq+r$ のとき，$a$ と $b$ の最大公約数は $b$ と $r$ の最大公約数に等しい}
 $1183=364\times3+91$\quad → $(364,\ 91)$ の最大公約数に等しい\\
 $364=91\times4$\quad → 割り切れたので，最大公約数は91\\[2pt]
-よって最大公約数は\quad 91\\
+よって最大公約数は\quad \kotae{91}\\
 （確認：$1547=91\times17$，$1183=91\times13$ で，17と13は互いに素．）
 \end{kai}
 
@@ -4653,16 +4653,16 @@ $364=91\times4$\quad → 割り切れたので，最大公約数は91\\[2pt]
 \hspace*{1.5em}$1=3-2=3-(5-3)=2\cdot3-5$\\
 \hspace*{1.5em}$\phantom{1}=2(8-5)-5=2\cdot8-3\cdot5$\\
 \hspace*{1.5em}$\phantom{1}=2\cdot8-3(13-8)=13\cdot(-3)+8\cdot5$\\
-\hspace*{1.5em}よって\quad $(x,\ y)=(-3,\ 5)$\\[2pt]
+\hspace*{1.5em}よって\quad \kotae{$(x,\ y)=(-3,\ 5)$}\\[2pt]
 (2)\ $13x+8y=1$ ……①，\quad $13\cdot(-3)+8\cdot5=1$ ……②\\
 \hspace*{1.5em}①$-$②より\quad $13(x+3)+8(y-5)=0$，\quad $13(x+3)=-8(y-5)$\\
 \hspace*{1.5em}13と8は互いに素なので，$x+3$ は8の倍数．$x+3=8k$（$k$ は整数）とおくと\\
 \kousiki[性質]{$a,\ b$ が互いに素で $ak$ が $b$ の倍数なら，$k$ は $b$ の倍数}
 \hspace*{1.5em}$13\cdot8k=-8(y-5)$ より $y-5=-13k$．\\
-\hspace*{1.5em}$(x,\ y)=(8k-3,\ -13k+5)$\quad （$k$ は整数）\\[2pt]
+\hspace*{1.5em}\kotae{$(x,\ y)=(8k-3,\ -13k+5)$}\quad （$k$ は整数）\\[2pt]
 (3)\ (1)の式の両辺を5倍すると\quad $13\cdot(-15)+8\cdot25=5$\\
 \hspace*{1.5em}(2)と同様に，$13(x+15)=-8(y-25)$ より $x+15=8k$，$y-25=-13k$．\\
-\hspace*{1.5em}$(x,\ y)=(8k-15,\ -13k+25)$\quad （$k$ は整数）\\
+\hspace*{1.5em}\kotae{$(x,\ y)=(8k-15,\ -13k+25)$}\quad （$k$ は整数）\\
 \hspace*{1.5em}（$k$ を $k+2$ におきかえると $(8k+1,\ -13k-1)$ と表すこともできる．表し方は1通りではない．）
 \end{kai}
 
@@ -4676,10 +4676,10 @@ $364=91\times4$\quad → 割り切れたので，最大公約数は91\\[2pt]
 (1)\ 2で割り続けると\\
 \hspace*{1.5em}$45\div2=22$ 余り1，\ $22\div2=11$ 余り0，\ $11\div2=5$ 余り1，\\
 \hspace*{1.5em}$5\div2=2$ 余り1，\ $2\div2=1$ 余り0，\ $1\div2=0$ 余り1\\
-\hspace*{1.5em}余りを下から読んで\quad $101101_{(2)}$\\
+\hspace*{1.5em}余りを下から読んで\quad \kotae{$101101_{(2)}$}\\
 \hspace*{1.5em}（確認：$45=32+8+4+1=2^5+2^3+2^2+2^0$）\\[2pt]
 (2)\ $1101011_{(2)}=1\cdot2^6+1\cdot2^5+0\cdot2^4+1\cdot2^3+0\cdot2^2+1\cdot2^1+1\cdot2^0$\\
-\hspace*{1.5em}$=64+32+8+2+1=107$
+\hspace*{1.5em}$=64+32+8+2+1={}$\kotae{$107$}
 \end{kai}
 
 \ans{149}{2進法の計算}
@@ -4691,9 +4691,9 @@ $364=91\times4$\quad → 割り切れたので，最大公約数は91\\[2pt]
 \end{steps}
 (1)\ 一の位から：$1+1=10$ で0を書いて1繰り上げ，$1+1+1=11$ で1を書いて1繰り上げ，\\
 \hspace*{1.5em}$0+1+1=10$ で0を書いて1繰り上げ，$1+1=10$．\\
-\hspace*{1.5em}$1011_{(2)}+111_{(2)}=10010_{(2)}$\quad（10進法で $11+7=18$ と一致）\\[2pt]
+\hspace*{1.5em}$1011_{(2)}+111_{(2)}={}$\kotae{$10010_{(2)}$}\quad（10進法で $11+7=18$ と一致）\\[2pt]
 (2)\ $101_{(2)}$ の各位の1に対応して $1011_{(2)}$ をずらして足す．\\
-\hspace*{1.5em}$1011_{(2)}\times101_{(2)}=1011_{(2)}\times1+1011_{(2)}\times100_{(2)}=1011_{(2)}+101100_{(2)}=110111_{(2)}$\\
+\hspace*{1.5em}$1011_{(2)}\times101_{(2)}=1011_{(2)}\times1+1011_{(2)}\times100_{(2)}=1011_{(2)}+101100_{(2)}={}$\kotae{$110111_{(2)}$}\\
 \hspace*{1.5em}（10進法で $11\times5=55$，$110111_{(2)}=32+16+4+2+1=55$ と一致）
 \end{kai}
 
@@ -4710,7 +4710,7 @@ $x\geqq1$，$y\geqq1$ より\quad $x-3\geqq-2$，\quad $y-2\geqq-1$\\
 両方とも負になるのは $x-3\in\{-2,\ -1\}$，$y-2=-1$ のときで，積は2以下となり6にならない．\\
 よって両方とも正．積が6となる正の整数の組は\\
 \hspace*{1.5em}$(x-3,\ y-2)=(1,6),\ (2,3),\ (3,2),\ (6,1)$\\
-よって\quad $(x,\ y)=(4,\ 8),\ (5,\ 5),\ (6,\ 4),\ (9,\ 3)$
+よって\quad \kotae{$(x,\ y)=(4,\ 8),\ (5,\ 5),\ (6,\ 4),\ (9,\ 3)$}
 \end{kai}
 
 \ans{151}{整数問題（Ⅱ）}
@@ -4728,7 +4728,7 @@ $x\leqq y\leqq z$ より $\dfrac1x\geqq\dfrac1y\geqq\dfrac1z$ だから\quad $1=
 \hspace*{1.5em}$y=3$ のとき $\dfrac1z=\dfrac12-\dfrac13=\dfrac16$，$z=6$．\quad $y=4$ のとき $\dfrac1z=\dfrac14$，$z=4$．\\[2pt]
 (ii)\ $x=3$ のとき\quad $\dfrac1y+\dfrac1z=\dfrac23$\\
 \hspace*{1.5em}$\dfrac23\leqq\dfrac2y$ より $y\leqq3$．$y\geqq x=3$ と合わせて $y=3$．このとき $\dfrac1z=\dfrac13$，$z=3$．\\[2pt]
-よって\quad $(x,\ y,\ z)=(2,\ 3,\ 6),\ (2,\ 4,\ 4),\ (3,\ 3,\ 3)$
+よって\quad \kotae{$(x,\ y,\ z)=(2,\ 3,\ 6),\ (2,\ 4,\ 4),\ (3,\ 3,\ 3)$}
 \end{kai}
 
 \ans{152}{整数問題（Ⅲ）}
@@ -4746,7 +4746,7 @@ $x,\ y$ は自然数で $x+y>0$ だから $x-y>0$．よって $x+y>x-y>0$．\\
 このうち偶奇が一致するのは\quad $(12,\ 2)$，$(6,\ 4)$\\[2pt]
 $x+y=12$，$x-y=2$ のとき $x=7$，$y=5$\\
 $x+y=6$，$x-y=4$ のとき $x=5$，$y=1$\\
-よって\quad $(x,\ y)=(7,\ 5),\ (5,\ 1)$
+よって\quad \kotae{$(x,\ y)=(7,\ 5),\ (5,\ 1)$}
 \end{kai}
 
 \ans{153}{ガウス記号（Ⅰ）}
@@ -4758,10 +4758,10 @@ $x+y=6$，$x-y=4$ のとき $x=5$，$y=1$\\
 \end{steps}
 (1)\ $[2x-1]=3$ だから\quad $3\leqq2x-1<4$\\
 \kousiki[定義]{$[x]=n\iff n\leqq x<n+1$\quad（$n$ は整数）}
-\hspace*{1.5em}各辺に1を足して $4\leqq2x<5$，2で割って\quad $2\leqq x<\dfrac52$\\[2pt]
+\hspace*{1.5em}各辺に1を足して $4\leqq2x<5$，2で割って\quad \kotae{$2\leqq x<\dfrac52$}\\[2pt]
 (2)\ $[x]=t$ とおくと $t^2-t-2=0$，\quad $(t-2)(t+1)=0$ より $t=2,\ -1$．\\
 \hspace*{1.5em}$[x]=2$ のとき $2\leqq x<3$，\quad $[x]=-1$ のとき $-1\leqq x<0$\\
-\hspace*{1.5em}よって\quad $-1\leqq x<0,\ 2\leqq x<3$\\
+\hspace*{1.5em}よって\quad \kotae{$-1\leqq x<0,\ 2\leqq x<3$}\\
 \hspace*{1.5em}\point{$[-0.5]=-1$ のように，負の数のガウス記号は小さい方の整数}
 \end{kai}
 
@@ -4775,12 +4775,12 @@ $x+y=6$，$x-y=4$ のとき $x=5$，$y=1$\\
 (1)\ 1〜50 のうち\\
 \hspace*{1.5em}2の倍数：$\left[\dfrac{50}{2}\right]=25$ 個，\quad 4の倍数：$\left[\dfrac{50}{4}\right]=12$ 個，\quad 8の倍数：$\left[\dfrac{50}{8}\right]=6$ 個，\\
 \hspace*{1.5em}16の倍数：$\left[\dfrac{50}{16}\right]=3$ 個，\quad 32の倍数：$\left[\dfrac{50}{32}\right]=1$ 個，\quad 64以上の2の累乗の倍数：0個\\
-\hspace*{1.5em}合計\quad $25+12+6+3+1=47$（個）\\
+\hspace*{1.5em}合計\quad $25+12+6+3+1={}$\kotae{$47$}（個）\\
 \hspace*{1.5em}（たとえば 8 は2の倍数，4の倍数，8の倍数として3回数えられ，$8=2^3$ の3個分と一致する．）\\[2pt]
 (2)\ 末尾の0は $10=2\times5$ が何回掛かっているかで決まる．\\
 \hspace*{1.5em}素因数5の個数は2の個数（47個）より少ないので，0の個数は5の個数に等しい．\\
 \hspace*{1.5em}5の倍数：$\left[\dfrac{50}{5}\right]=10$ 個，\quad 25の倍数：$\left[\dfrac{50}{25}\right]=2$ 個，\quad 125の倍数：0個\\
-\hspace*{1.5em}よって\quad $10+2=12$（個）
+\hspace*{1.5em}よって\quad $10+2={}$\kotae{$12$}（個）
 \end{kai}
 
 \end{document}

@@ -59,9 +59,8 @@ header.top button{background:rgba(255,255,255,.15);border:0;border-radius:8px;pa
 .body .sub{padding-left:1.5em;text-indent:-1.5em;margin:3px 0}
 .body .sub *{text-indent:0}
 .body .sub .sl{display:inline-block;width:1.5em}
+.body .kotae .katex{font-weight:700}
 .body .kotae{font-weight:700;border-bottom:2px solid #c0392b;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-body.k2 .body .kotae{border-bottom:none;background:linear-gradient(transparent 50%,#ffe36e 50%)}
-body.k3 .body .kotae{border-bottom:none;color:#c0392b}
 .body .kousiki{display:block;width:fit-content;max-width:calc(100% - 1.2em);box-sizing:border-box;border:1px dashed #666;border-radius:4px;background:#fffdf3;padding:4px 10px;margin:4px 0 8px 1.2em}
 .body .kousiki .klab{font-size:11px;font-weight:700;color:#8a4b00;margin-right:10px}
 .body .kst{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 8px}
@@ -212,8 +211,7 @@ const MACROS = {'\\rpt':'0.\\dot{#1}'};
 function renderBody(el){
   el.querySelectorAll('.m,.dm').forEach(n => {
     const tex = n.textContent;
-    const t2 = n.closest('.kotae') ? '\\boldsymbol{'+tex+'}' : tex;
-    try{ katex.render(t2, n, {displayMode:n.classList.contains('dm'), macros:{...MACROS}, throwOnError:false, strict:'ignore'}); }
+    try{ katex.render(tex, n, {displayMode:n.classList.contains('dm'), macros:{...MACROS}, throwOnError:false, strict:'ignore'}); }
     catch(e){ n.textContent = tex; }
   });
   // 行幅を超える長いインライン数式だけ折り返しを許す
