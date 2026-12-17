@@ -186,7 +186,8 @@ class Conv:
                 i = end_e
                 out.append(self.env(env, body, s[s.rfind('\\begin', 0, start):end_e]))
             elif name == 'kousiki':
-                out.append(f'<div class="kousiki"><span class="klab">公式</span>{self.conv(arg())}</div>')
+                lb = opt() or '公式'
+                out.append(f'<div class="kousiki"><span class="klab">{esc(lb)}</span>{self.conv(arg())}</div>')
             elif name == 'point':
                 out.append(f'<span class="pt">▶ {self.conv(arg())}</span>')
             elif name in ('textbf',):
