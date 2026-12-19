@@ -12,7 +12,9 @@ const {chromium}=require('playwright');
      const txt=card.innerText;
      const bs=(txt.match(/\\[a-zA-Z]+/g)||[]);
      const wide=card.scrollWidth>card.clientWidth+2;
-     if(ke.length||bs.length||wide) out.push([p.id,ke.slice(0,2),bs.slice(0,5),wide?'WIDE '+card.scrollWidth:'']);
+     const ab=card.querySelector('.ansbox .body');
+     const hidden=!ab||ab.offsetHeight<20;
+     if(ke.length||bs.length||wide||hidden) out.push([p.id,ke.slice(0,2),bs.slice(0,5),wide?'WIDE '+card.scrollWidth:'',hidden?'HIDDEN':'']);
    }
    return out;});
  console.log(JSON.stringify(r,null,0).replace(/\],\[/g,'],\n['));console.log('pageerrors',errs);

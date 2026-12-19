@@ -37,15 +37,18 @@ for b in books:
             if k == 'a':
                 s = re.sub(r'(^|<br>|<br class="par">|</div>)(\s*)\((\d+)\) (' + seg + r')(<br>|(?=<br class="par">)|(?=<div)|(?=</div>)|$)',
                            lambda m: f'{m.group(1)}{m.group(2)}<div class="sub"><span class="sl">({m.group(3)})</span>{m.group(4)}</div>', s)
-                # 残りの地の文の行も1行ずつ div にする（補足枠や行間の調整のため）
-                s = re.sub(r'(^|<br>|<br class="par">|</div>)(\s*)(?!<div|<br|<img|\s)((?:[^<\s]|<(?!/?div|br\b|img))' + seg + r')(<br>|(?=<br class="par">)|(?=<div)|(?=</div>)|$)',
-                           lambda m: f'{m.group(1)}{m.group(2)}<div class="ln">{m.group(3)}</div>', s)
             # 確認・STEP のボタンを1行にまとめ，本文はその下から始める
             p[k] = s
         # 方針を解答から取り出して，別のボタンで見せる
         m = re.search(r'<div class="housin-src">(.*?)</div>\s*', p['a'], flags=re.S)
         p['h'] = m.group(1) if m else ''
         if m: p['a'] = p['a'][:m.start()] + p['a'][m.end():]
+        # 残りの地の文の行も1行ずつ div にする（補足枠や行間の調整のため．方針を取り出した後，STEP 枠の外だけ）
+        s = p['a']; keep = []
+        s = re.sub(r'<div class="stepbox">.*?</div></div>', lambda m: keep.append(m.group(0)) or f'@@KEEP{len(keep)-1}@@', s, flags=re.S)
+        s = re.sub(r'(^|<br>|<br class="par">|</div>)(\s*)(?!<div|<br|<img|\s|@@KEEP)((?:[^<\s]|<(?!/?div|br\b|img))' + seg + r')(<br>|(?=<br class="par">)|(?=<div)|(?=</div>)|(?=@@KEEP)|$)',
+                   lambda m: f'{m.group(1)}{m.group(2)}<div class="ln">{m.group(3)}</div>', s)
+        p['a'] = re.sub(r'@@KEEP(\d+)@@', lambda m: keep[int(m.group(1))], s)
 
 figs = {}
 for f in sorted((B / 'figs').glob('*.svg')):
