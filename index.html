@@ -54,6 +54,7 @@ header.top button{background:rgba(255,255,255,.15);border:0;border-radius:8px;pa
 .body .dm{margin:6px 0;overflow-x:auto;overflow-y:hidden;padding:2px 0}
 .body .m{white-space:nowrap}
 .body .m.long{white-space:normal}
+.body .m.long .nob{white-space:nowrap}
 .body .katex{font-size:1.08em}
 .body .hs{display:inline-block}
 .body .ind{display:block;margin:3px 0}
@@ -241,7 +242,23 @@ function renderBody(el){
     const box = n.closest('.itb,.mp,.sub,.ind,.kousiki,.stepbox,.body,td') || n.parentElement;
     const cs = getComputedStyle(box);
     const w = box.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
-    if(n.getBoundingClientRect().width > w) n.classList.add('long');
+    if(n.getBoundingClientRect().width > w){
+      n.classList.add('long');
+      // 改行は等号・不等号の後ろだけにする（収まらない区間だけ +,− の後ろでも許す）
+      const html = n.querySelector('.katex-html'); if(!html) return;
+      const groups = [[]];
+      [...html.children].forEach(b => {
+        groups[groups.length-1].push(b);
+        const ops = [...b.children].filter(c => !c.matches('.strut,.mspace'));
+        if(ops.length && ops[ops.length-1].matches('.mrel')) groups.push([]);
+      });
+      groups.forEach(g => {
+        if(g.length < 2) return;
+        const s = document.createElement('span'); s.className = 'nob';
+        g[0].before(s); g.forEach(b => s.appendChild(b));
+        if(s.getBoundingClientRect().width > w){ g.forEach(b => s.before(b)); s.remove(); }
+      });
+    }
   });
   // 答えの下線・マーカーを分数などの下端より下に出す
   el.querySelectorAll('.kotae').forEach(n => {
