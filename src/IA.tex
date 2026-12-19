@@ -1453,6 +1453,22 @@ $x^2-4x+4=(x-2)^2$，$x^2+6x+9=(x+3)^2$ だから\\
 \kousiki[性質]{$\sqrt{A^2}=|A|$\quad（$\sqrt{A^2}=A$ とは限らない）}
 中身が0になる $x=-3,\ 2$ で場合分けする．\\[2pt]
 \kousiki[定義]{$|A|=\begin{cases}A & (A\geqq0)\\ -A & (A<0)\end{cases}$}
+\begin{center}
+\begin{tikzpicture}[x=5.5mm,y=5mm]
+\draw[densely dashed,gray] (-3,-0.2)--(-3,3.2);
+\draw[densely dashed,gray] (2,-0.2)--(2,3.2);
+\node[left] at (-6.6,2.5){\scriptsize $x-2$ の符号};
+\node[left] at (-6.6,1.4){\scriptsize $x+3$ の符号};
+\node at (-4.8,2.5){$-$};\node at (-0.5,2.5){$-$};\node at (3.8,2.5){$+$};
+\node at (-4.8,1.4){$-$};\node at (-0.5,1.4){$+$};\node at (3.8,1.4){$+$};
+\draw[->] (-6.6,0)--(5.6,0) node[right]{\scriptsize $x$};
+\fill (-3,0) circle (1.5pt) node[below=2pt]{\scriptsize $-3$};
+\fill (2,0) circle (1.5pt) node[below=2pt]{\scriptsize $2$};
+\node at (-4.8,-1.1){\scriptsize (i)};\node at (-0.5,-1.1){\scriptsize (ii)};\node at (3.8,-1.1){\scriptsize (iii)};
+\node[left] at (-6.6,-2.1){\scriptsize 与式};
+\node at (-4.8,-2.1){\small $-2x-1$};\node at (-0.5,-2.1){\small $5$};\node at (3.8,-2.1){\small $2x+1$};
+\end{tikzpicture}
+\end{center}
 (i)\ $x<-3$ のとき\quad $x-2<0$，$x+3<0$ より\quad $-(x-2)-(x+3)={}$\kotae{$-2x-1$}\\
 (ii)\ $-3\leqq x\leqq2$ のとき\quad $x-2\leqq0$，$x+3\geqq0$ より\quad $-(x-2)+(x+3)={}$\kotae{$5$}\\
 (iii)\ $2<x$ のとき\quad $x-2>0$，$x+3>0$ より\quad $(x-2)+(x+3)={}$\kotae{$2x+1$}
