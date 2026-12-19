@@ -56,6 +56,12 @@ header.top button{background:rgba(255,255,255,.15);border:0;border-radius:8px;pa
 .body .katex{font-size:1.08em}
 .body .hs{display:inline-block}
 .body .ind{display:block;margin:3px 0}
+.body .ln{margin:3px 0}
+.ansbox .body .sub{margin-top:18px}
+.ansbox .body .stepbox + .sub{margin-top:8px}
+.body .notebox{margin:6px 0 10px 1.5em;padding:4px 10px;font-size:.86em;line-height:1.8;color:#7a3b2e;background:#fbf7f4;border-left:2px solid #c9a99d;border-right:2px solid #c9a99d;border-radius:2px}
+.body .notebox .ind{padding-left:0 !important}
+.body .notebox .pt{color:#7a3b2e}
 .body .sub{padding-left:1.5em;text-indent:-1.5em;margin:3px 0}
 .body .sub *{text-indent:0}
 .body .sub .sl{display:inline-block;width:1.5em}
@@ -212,8 +218,22 @@ const MACROS = {'\\rpt':'0.\\dot{#1}'};
 function renderBody(el){
   el.querySelectorAll('.m,.dm').forEach(n => {
     const tex = n.textContent;
-    try{ katex.render(tex, n, {displayMode:n.classList.contains('dm'), macros:{...MACROS}, throwOnError:false, strict:'ignore'}); }
+    const big = n.classList.contains('m') && n.closest('.ansbox') && !n.closest('.stepbox,.kousiki');
+    try{ katex.render(big ? '\\displaystyle '+tex : tex, n, {displayMode:n.classList.contains('dm'), macros:{...MACROS}, throwOnError:false, strict:'ignore'}); }
     catch(e){ n.textContent = tex; }
+  });
+  // （別解…）（確認…）や ▶ で始まる補足の行は，小さい字の枠にまとめる
+  el.querySelectorAll('.ansbox .body').forEach(root => {
+    let box = null, depth = 0;
+    [...root.children].forEach(k => {
+      if(!k.matches('.sub,.ind,.ln')){ box = null; depth = 0; return; }
+      const t = k.textContent.trim();
+      const isNote = depth > 0 || t.startsWith('（') || (t.startsWith('▶') && k.firstElementChild && k.firstElementChild.classList.contains('pt'));
+      if(!isNote){ box = null; return; }
+      depth = Math.max(0, depth + (t.match(/（/g)||[]).length - (t.match(/）/g)||[]).length);
+      if(!box){ box = document.createElement('div'); box.className = 'notebox'; k.before(box); }
+      box.appendChild(k);
+    });
   });
   // 行幅を超える長いインライン数式だけ折り返しを許す
   el.querySelectorAll('.m').forEach(n => {
