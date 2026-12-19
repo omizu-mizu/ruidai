@@ -1,6 +1,8 @@
+# 案Bのレイアウト（補足枠・小問間の余白・ディスプレイ体）を tex に一度だけかける変換。src/*.tex には適用済み。
 import re,sys
 src,dst=sys.argv[1],sys.argv[2]
 s=open(src).read()
+if '\\newtcolorbox{hosoku}' in s: sys.exit('already applied')
 # 定義の追加
 s=s.replace("  before skip=3pt,after skip=8pt}\n","  before skip=3pt,after skip=8pt,before upper={\\everymath{\\displaystyle}\\lineskiplimit=5pt\\lineskip=5pt}}\n% 補足（小さい字の枠）\n\\newtcolorbox{hosoku}{enhanced,breakable,colback=red!2,colframe=white,boxrule=0pt,\n  borderline west={0.6pt}{0pt}{red!45!black},borderline east={0.6pt}{0pt}{red!45!black},arc=0pt,\n  left=6pt,right=6pt,top=1pt,bottom=1pt,left skip=1.5em,fontupper=\\small\\color{red!45!black},before skip=3pt,after skip=5pt}\n",1)
 s=s.replace("fontupper=\\small,before skip=2pt,after skip=3pt,\n  title={STEP}","fontupper=\\small\\everymath{},before skip=2pt,after skip=3pt,\n  title={STEP}",1)

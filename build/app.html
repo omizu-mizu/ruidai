@@ -294,7 +294,7 @@ function home(){
       h += `<label class="ch"><input type="checkbox" data-ch="${k}" ${sel.ch[k]?'checked':''}>
         <span class="nm">${esc(c.name)} ${esc(c.title)}</span>${bar(ids)}<span class="ct">${ids.length}問</span></label>`;
     });
-    h += `<div class="range">類題番号 <input type="number" inputmode="numeric" min="1" data-rf="${b.id}" value="${r[0]||''}" placeholder="最初">〜
+    h += `<div class="range">問題番号 <input type="number" inputmode="numeric" min="1" data-rf="${b.id}" value="${r[0]||''}" placeholder="最初">〜
       <input type="number" inputmode="numeric" min="1" data-rt="${b.id}" value="${r[1]||''}" placeholder="最後"> に絞る（空欄なら絞らない）</div></div>`;
   });
   h += `</div>`;
@@ -362,7 +362,7 @@ function study(){
   const badge = r ? `<span class="badge r${r}">前回 ${LEVELS[r].s}</span>` : '<span class="badge" style="background:#98a2b3">未学習</span>';
   $('#main').innerHTML = `<div class="panel" id="card">
     <div class="meta"><span>${esc(b.label)}　${esc(c.name)} ${esc(c.title)}</span>${badge}</div>
-    <div class="qtitle body">類題 ${p.no}　${p.title}</div>
+    <div class="qtitle body">問題 ${p.no}　${p.title}</div>
     <div class="body" id="q">${p.q}</div>
     <div class="btnrow">
       ${p.h ? '<button class="hbtn" id="hb">方針</button>' : ''}

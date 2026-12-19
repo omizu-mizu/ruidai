@@ -13,7 +13,11 @@
 
 \newtcolorbox{kai}{enhanced,breakable,colback=white,colframe=black,boxrule=0pt,
   borderline west={0.8pt}{0pt}{black},arc=0pt,left=8pt,right=0pt,top=2pt,bottom=2pt,
-  before skip=3pt,after skip=8pt}
+  before skip=3pt,after skip=8pt,before upper={\everymath{\displaystyle}\lineskiplimit=5pt\lineskip=5pt}}
+% 補足（小さい字の枠）
+\newtcolorbox{hosoku}{enhanced,breakable,colback=red!2,colframe=white,boxrule=0pt,
+  borderline west={0.6pt}{0pt}{red!45!black},borderline east={0.6pt}{0pt}{red!45!black},arc=0pt,
+  left=6pt,right=6pt,top=1pt,bottom=1pt,left skip=1.5em,fontupper=\small\color{red!45!black},before skip=3pt,after skip=5pt}
 
 % 確認（定義・公式）と STEP（手順）の枠
 \newtcolorbox{kakunin}{enhanced,colback=blue!3,colframe=blue!45!black,boxrule=0.4pt,arc=1pt,
@@ -21,7 +25,7 @@
   title={確認},fonttitle=\sffamily\bfseries\scriptsize,coltitle=white,colbacktitle=blue!45!black,
   attach boxed title to top left={xshift=4pt,yshift=-2pt},boxed title style={boxrule=0pt,arc=1pt,top=0pt,bottom=0pt}}
 \newtcolorbox{steps}{enhanced,colback=green!3,colframe=green!35!black,boxrule=0.4pt,arc=1pt,
-  left=4pt,right=4pt,top=1pt,bottom=1pt,fontupper=\small,before skip=2pt,after skip=3pt,
+  left=4pt,right=4pt,top=1pt,bottom=1pt,fontupper=\small\everymath{},before skip=2pt,after skip=3pt,
   title={STEP},fonttitle=\sffamily\bfseries\scriptsize,coltitle=white,colbacktitle=green!35!black,
   attach boxed title to top left={xshift=4pt,yshift=-2pt},boxed title style={boxrule=0pt,arc=1pt,top=0pt,bottom=0pt}}
 
@@ -31,12 +35,12 @@
 \newcommand{\kousiki}[2][定理]{\par\hspace*{2em}\begin{minipage}{\dimexpr\linewidth-2em\relax}%
   \tcbox[enhanced,colback=yellow!3,colframe=black!55,boxrule=0.4pt,arc=1pt,
   borderline={0.4pt}{0pt}{black!55,dashed},frame hidden,left=5pt,right=5pt,top=2pt,bottom=2pt,
-  nobeforeafter,tcbox width=auto limited]{\small{\sffamily\bfseries\scriptsize\color{orange!50!black}#1}\quad #2}%
+  nobeforeafter,tcbox width=auto limited]{\everymath{}\small{\sffamily\bfseries\scriptsize\color{orange!50!black}#1}\quad #2}%
   \end{minipage}\par\vspace{2pt}}
 
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[L]{\small\sffamily 数学Ⅱ・B・C 類題集}
+\fancyhead[L]{\small\sffamily 基礎問題演習\quad 数学Ⅱ・B・C}
 \fancyhead[R]{\small\sffamily\leftmark}
 \fancyfoot[C]{\small\thepage}
 \renewcommand{\headrulewidth}{0.4pt}
@@ -46,10 +50,10 @@
 
 % 問題
 \newcommand{\mon}[2]{\Needspace{7\baselineskip}\vspace{10pt}%
-  {\sffamily\bfseries 類題 #1\quad #2\par}\vspace{2pt}\hrule\vspace{4pt}}
+  {\sffamily\bfseries 問題 #1\quad #2\par}\vspace{2pt}\hrule\vspace{4pt}}
 % 解答
 \newcommand{\ans}[2]{\Needspace{5\baselineskip}\vspace{6pt}%
-  {\sffamily\bfseries 類題 #1\quad #2}\par}
+  {\sffamily\bfseries 問題 #1\quad #2}\par}
 \newcommand{\point}[1]{\textsf{\bfseries ▶ #1}}
 \newcommand{\rpt}[1]{0.\dot{#1}}
 % 最終的な答え
@@ -69,12 +73,14 @@
 \thispagestyle{empty}
 \begin{center}
 \vspace*{50mm}
-{\sffamily\bfseries\Huge 数学Ⅱ・B・C 類題集\par}
+{\sffamily\bfseries\Huge 基礎問題演習\par}
+\vspace{6mm}
+{\sffamily\bfseries\LARGE 数学Ⅱ・B・C\par}
 \vspace{8mm}
-{\sffamily\Large 基礎問 類題1〜183\par}
+{\sffamily\Large 問題1〜183\par}
 \vspace{15mm}
 \begin{minipage}{0.75\linewidth}\small
-類題の番号は基礎問の番号に対応している．基礎問を学習したあと，同じテーマの問題が解けるかを確かめるのに使う．解答は後半にまとめてある．
+解答は後半にまとめてある．
 \end{minipage}
 \end{center}
 \clearpage
@@ -820,22 +826,22 @@ $P(0\leqq Z\leqq1)=0.3413$，\ $P(0\leqq Z\leqq1.5)=0.4332$，\ $P(0\leqq Z\leqq
 1，2，3，3 の数字が書かれた4枚のカードから同時に2枚を取り出し，その数字の和を $X$ とする．$X$ の確率分布を求めよ．
 
 \mon{170}{確率変数の期待値}
-類題169の確率変数 $X$ の期待値 $E(X)$ を求めよ．
+問題169の確率変数 $X$ の期待値 $E(X)$ を求めよ．
 
 \mon{171}{確率変数の変換後の期待値}
-類題169の $X$ に対して $Y=2X-3$ とする．$E(Y)$ を求めよ．
+問題169の $X$ に対して $Y=2X-3$ とする．$E(Y)$ を求めよ．
 
 \mon{172}{確率変数の分散・標準偏差}
-類題169の $X$ の分散 $V(X)$ と標準偏差 $\sigma(X)$ を求めよ．
+問題169の $X$ の分散 $V(X)$ と標準偏差 $\sigma(X)$ を求めよ．
 
 \mon{173}{確率変数の変換後の分散・標準偏差}
-類題169の $X$ に対して $Y=2X-3$ とする．$V(Y)$ と $\sigma(Y)$ を求めよ．
+問題169の $X$ に対して $Y=2X-3$ とする．$V(Y)$ と $\sigma(Y)$ を求めよ．
 
 \mon{174}{2つの確率変数が独立であるときの積の期待値}
 1個のサイコロと1枚の硬貨を同時に投げる．サイコロの目を $X$，硬貨が表なら $Y=1$，裏なら $Y=0$ とする．$E(X+Y)$ と $E(XY)$ を求めよ．
 
 \mon{175}{2つの確率変数が独立であるときの分散}
-類題174の $X,\ Y$ について，$V(X)$，$V(Y)$，$V(X+Y)$ を求めよ．
+問題174の $X,\ Y$ について，$V(X)$，$V(Y)$，$V(X+Y)$ を求めよ．
 
 \mon{176}{二項分布の期待値・分散・標準偏差}
 1個のサイコロを180回投げるとき，1の目が出る回数を $X$ とする．$X$ の期待値，分散，標準偏差を求めよ．
@@ -881,9 +887,9 @@ $P(0\leqq Z\leqq1)=0.3413$，\ $P(0\leqq Z\leqq1.5)=0.4332$，\ $P(0\leqq Z\leqq
 \end{steps}
 (1)\ $a=2x$，$b=y$ として $(a-b)^3$ の公式を使う．\\
 \kousiki[定理]{$(a\pm b)^3=a^3\pm3a^2b+3ab^2\pm b^3$，\quad $(a\pm b)(a^2\mp ab+b^2)=a^3\pm b^3$}
-\hspace*{1.5em}$(2x-y)^3=(2x)^3-3(2x)^2y+3(2x)y^2-y^3={}$\kotae{$8x^3-12x^2y+6xy^2-y^3$}\\[2pt]
+\hspace*{1.5em}$(2x-y)^3=(2x)^3-3(2x)^2y+3(2x)y^2-y^3={}$\kotae{$8x^3-12x^2y+6xy^2-y^3$}\\[10pt]
 (2)\ \point{$(a+b)(a^2-ab+b^2)=a^3+b^3$}．$a^2-2a+4=a^2-a\cdot2+2^2$ だから\\
-\hspace*{1.5em}$(a+2)(a^2-2a+4)=a^3+2^3={}$\kotae{$a^3+8$}\\[2pt]
+\hspace*{1.5em}$(a+2)(a^2-2a+4)=a^3+2^3={}$\kotae{$a^3+8$}\\[10pt]
 (3)\ 前の2つを先に掛ける．$(x-1)(x^2+x+1)=x^3-1$ だから\\
 \hspace*{1.5em}$(x-1)(x^2+x+1)(x^3+1)=(x^3-1)(x^3+1)=(x^3)^2-1={}$\kotae{$x^6-1$}
 \end{kai}
@@ -898,11 +904,13 @@ $P(0\leqq Z\leqq1)=0.3413$，\ $P(0\leqq Z\leqq1.5)=0.4332$，\ $P(0\leqq Z\leqq
 \end{steps}
 (1)\ $27x^3=(3x)^3$，$8=2^3$ だから\\
 \kousiki[定理]{$a^3\pm b^3=(a\pm b)(a^2\mp ab+b^2)$}
-\hspace*{1.5em}$27x^3-8=(3x)^3-2^3=(3x-2)\{(3x)^2+3x\cdot2+2^2\}={}$\kotae{$(3x-2)(9x^2+6x+4)$}\\[2pt]
-(2)\ $x^3+3x^2(2y)+3x(2y)^2+(2y)^3$ の形なので\quad \kotae{$(x+2y)^3$}\\[2pt]
+\hspace*{1.5em}$27x^3-8=(3x)^3-2^3=(3x-2)\{(3x)^2+3x\cdot2+2^2\}={}$\kotae{$(3x-2)(9x^2+6x+4)$}\\[10pt]
+(2)\ $x^3+3x^2(2y)+3x(2y)^2+(2y)^3$ の形なので\quad \kotae{$(x+2y)^3$}\\[10pt]
 (3)\ \point{まず2乗の差と見る}．$x^6-64=(x^3)^2-8^2=(x^3-8)(x^3+8)$\\
-\hspace*{1.5em}$={}$\kotae{$(x-2)(x^2+2x+4)(x+2)(x^2-2x+4)$}\\
-\hspace*{1.5em}\point{先に3乗の差 $(x^2)^3-4^3$ と見ると，$x^4+4x^2+16$ の因数分解が残り面倒になる}
+\hspace*{1.5em}$={}$\kotae{$(x-2)(x^2+2x+4)(x+2)(x^2-2x+4)$}
+\begin{hosoku}
+\point{先に3乗の差 $(x^2)^3-4^3$ と見ると，$x^4+4x^2+16$ の因数分解が残り面倒になる}
+\end{hosoku}
 \end{kai}
 
 \ans{3}{パスカルの三角形}
@@ -932,12 +940,14 @@ $P(0\leqq Z\leqq1)=0.3413$，\ $P(0\leqq Z\leqq1.5)=0.4332$，\ $P(0\leqq Z\leqq
 \end{steps}
 (1)\ 一般項は\quad ${}_6\mathrm C_r(2x)^{6-r}(-1)^r={}_6\mathrm C_r\cdot2^{6-r}\cdot(-1)^r\cdot x^{6-r}$\\
 \kousiki[定理]{二項定理の一般項\quad ${}_n\mathrm C_ra^{n-r}b^r$，\quad 多項定理\quad $\dfrac{n!}{p!\,q!\,r!}a^pb^qc^r$\ \ $(p+q+r=n)$}
-\hspace*{1.5em}$x^4$ の項は $6-r=4$ より $r=2$．係数は\quad ${}_6\mathrm C_2\cdot2^4\cdot(-1)^2=15\cdot16={}$\kotae{$240$}\\[2pt]
+\hspace*{1.5em}$x^4$ の項は $6-r=4$ より $r=2$．係数は\quad ${}_6\mathrm C_2\cdot2^4\cdot(-1)^2=15\cdot16={}$\kotae{$240$}\\[10pt]
 (2)\ 一般項は\quad ${}_6\mathrm C_r(x^2)^{6-r}\left(-\dfrac2x\right)^r={}_6\mathrm C_r(-2)^r\cdot\dfrac{x^{12-2r}}{x^r}={}_6\mathrm C_r(-2)^rx^{12-3r}$\\
-\hspace*{1.5em}定数項は $12-3r=0$ より $r=4$．\quad ${}_6\mathrm C_4(-2)^4=15\cdot16={}$\kotae{$240$}\\[2pt]
+\hspace*{1.5em}定数項は $12-3r=0$ より $r=4$．\quad ${}_6\mathrm C_4(-2)^4=15\cdot16={}$\kotae{$240$}\\[10pt]
 (3)\ $(x+y+2z)^5$ の一般項は\quad $\dfrac{5!}{p!\,q!\,r!}x^py^q(2z)^r$\quad （$p+q+r=5$）\\
-\hspace*{1.5em}$x^2yz^2$ の項は $p=2$，$q=1$，$r=2$．係数は\quad $\dfrac{5!}{2!\,1!\,2!}\cdot2^2=30\cdot4={}$\kotae{$120$}\\
-\hspace*{1.5em}\point{$(2z)^2$ の $2^2$ を掛け忘れない}
+\hspace*{1.5em}$x^2yz^2$ の項は $p=2$，$q=1$，$r=2$．係数は\quad $\dfrac{5!}{2!\,1!\,2!}\cdot2^2=30\cdot4={}$\kotae{$120$}
+\begin{hosoku}
+\point{$(2z)^2$ の $2^2$ を掛け忘れない}
+\end{hosoku}
 \end{kai}
 
 \ans{5}{整式のわり算}
@@ -952,8 +962,11 @@ $P(0\leqq Z\leqq1)=0.3413$，\ $P(0\leqq Z\leqq1.5)=0.4332$，\ $P(0\leqq Z\leqq
 \hspace*{1.5em}$2x^3\div x^2=2x$．\quad $2x(x^2-x+2)=2x^3-2x^2+4x$ を引くと\quad $-x^2+0x-5$\\
 \hspace*{1.5em}$-x^2\div x^2=-1$．\quad $-1\cdot(x^2-x+2)=-x^2+x-2$ を引くと\quad $-x-3$\\
 \hspace*{1.5em}$-x-3$ は1次で，わる式（2次）より次数が低いので終わり．\\
-\hspace*{1.5em}商 $2x-1$，\quad 余り \kotae{$-x-3$}\\
-\hspace*{1.5em}（検算：$(x^2-x+2)(2x-1)+(-x-3)=2x^3-3x^2+5x-2-x-3=2x^3-3x^2+4x-5$）\\[2pt]
+\hspace*{1.5em}商 $2x-1$，\quad 余り \kotae{$-x-3$}
+\begin{hosoku}
+（検算：$(x^2-x+2)(2x-1)+(-x-3)=2x^3-3x^2+5x-2-x-3=2x^3-3x^2+4x-5$）
+\end{hosoku}
+\vspace{8pt}
 (2)\ \point{$A=(\text{わる式})\times(\text{商})+(\text{余り})$}\\
 \kousiki[定理]{$A=BQ+R$\quad（$R$ の次数 $<$ $B$ の次数）}
 \hspace*{1.5em}$A=(x+2)(x^2-3)+5=x^3+2x^2-3x-6+5={}$\kotae{$x^3+2x^2-3x-1$}
@@ -967,12 +980,17 @@ $P(0\leqq Z\leqq1)=0.3413$，\ $P(0\leqq Z\leqq1.5)=0.4332$，\ $P(0\leqq Z\leqq
 \textbf{2}\ 乗除は先に因数分解して約分する
 \end{steps}
 (1)\ $\dfrac1{x-1}-\dfrac1{x+1}=\dfrac{(x+1)-(x-1)}{(x-1)(x+1)}=\dfrac{2}{x^2-1}$\\[2pt]
-\hspace*{1.5em}$\dfrac2{x^2-1}-\dfrac2{x^2+1}=\dfrac{2(x^2+1)-2(x^2-1)}{(x^2-1)(x^2+1)}={}$\kotae{$\dfrac{4}{x^4-1}$}\\[2pt]
-\hspace*{1.5em}\point{3つまとめて通分すると分子の計算が大変．和と差の積がつくれる組から通分する}\\[2pt]
+\hspace*{1.5em}$\dfrac2{x^2-1}-\dfrac2{x^2+1}=\dfrac{2(x^2+1)-2(x^2-1)}{(x^2-1)(x^2+1)}={}$\kotae{$\dfrac{4}{x^4-1}$}
+\begin{hosoku}
+\point{3つまとめて通分すると分子の計算が大変．和と差の積がつくれる組から通分する}
+\end{hosoku}
+\vspace{8pt}
 (2)\ それぞれ因数分解すると\\
 \hspace*{1.5em}$x^2-x-6=(x-3)(x+2)$，\ $x^2-4=(x+2)(x-2)$，\ $x^2+3x+2=(x+1)(x+2)$，\ $x^2-9=(x+3)(x-3)$\\[2pt]
-\hspace*{1.5em}与式 $=\dfrac{(x-3)(x+2)}{(x+2)(x-2)}\times\dfrac{(x+1)(x+2)}{(x+3)(x-3)}={}$\kotae{$\dfrac{(x+1)(x+2)}{(x-2)(x+3)}$}\\
-\hspace*{1.5em}（$x-3$ と1つの $x+2$ が約分される）
+\hspace*{1.5em}与式 $=\dfrac{(x-3)(x+2)}{(x+2)(x-2)}\times\dfrac{(x+1)(x+2)}{(x+3)(x-3)}={}$\kotae{$\dfrac{(x+1)(x+2)}{(x-2)(x+3)}$}
+\begin{hosoku}
+（$x-3$ と1つの $x+2$ が約分される）
+\end{hosoku}
 \end{kai}
 
 \ans{7}{繁分数式の計算}
@@ -985,7 +1003,7 @@ $P(0\leqq Z\leqq1)=0.3413$，\ $P(0\leqq Z\leqq1.5)=0.4332$，\ $P(0\leqq Z\leqq
 (1)\ \point{内側から計算する}\\
 \hspace*{1.5em}$1-\dfrac1x=\dfrac{x-1}x$\quad より\quad $\dfrac1{1-\frac1x}=\dfrac{x}{x-1}$\\[2pt]
 \hspace*{1.5em}$1-\dfrac x{x-1}=\dfrac{(x-1)-x}{x-1}=\dfrac{-1}{x-1}$\\[2pt]
-\hspace*{1.5em}与式 $=\dfrac1{\frac{-1}{x-1}}=-(x-1)={}$\kotae{$1-x$}\\[2pt]
+\hspace*{1.5em}与式 $=\dfrac1{\frac{-1}{x-1}}=-(x-1)={}$\kotae{$1-x$}\\[10pt]
 (2)\ 分母・分子に $x^2y^2$ を掛けて\\
 \hspace*{1.5em}与式 $=\dfrac{xy^2-x^2y}{y^2-x^2}=\dfrac{xy(y-x)}{(y-x)(y+x)}={}$\kotae{$\dfrac{xy}{x+y}$}
 \end{kai}
@@ -999,11 +1017,13 @@ $P(0\leqq Z\leqq1)=0.3413$，\ $P(0\leqq Z\leqq1.5)=0.4332$，\ $P(0\leqq Z\leqq
 \end{steps}
 (1)\ $\left(x+\dfrac1x\right)^2=x^2+2+\dfrac1{x^2}$ より\\
 \kousiki[定理]{$x^2+\dfrac1{x^2}=\left(x+\dfrac1x\right)^2-2$，\quad $x^3+\dfrac1{x^3}=\left(x+\dfrac1x\right)^3-3\left(x+\dfrac1x\right)$}
-\hspace*{1.5em}$x^2+\dfrac1{x^2}=\left(x+\dfrac1x\right)^2-2=16-2={}$\kotae{$14$}\\[2pt]
+\hspace*{1.5em}$x^2+\dfrac1{x^2}=\left(x+\dfrac1x\right)^2-2=16-2={}$\kotae{$14$}\\[10pt]
 (2)\ $\left(x+\dfrac1x\right)^3=x^3+3x+\dfrac3x+\dfrac1{x^3}=x^3+\dfrac1{x^3}+3\left(x+\dfrac1x\right)$ より\\
-\hspace*{1.5em}$x^3+\dfrac1{x^3}=\left(x+\dfrac1x\right)^3-3\left(x+\dfrac1x\right)=64-12={}$\kotae{$52$}\\[2pt]
-(3)\ $\left(x-\dfrac1x\right)^2=x^2-2+\dfrac1{x^2}=\left(x^2+\dfrac1{x^2}\right)-2=14-2={}$\kotae{$12$}\\
-\hspace*{1.5em}（$\left(x+\dfrac1x\right)^2-4=16-4=12$ としてもよい）
+\hspace*{1.5em}$x^3+\dfrac1{x^3}=\left(x+\dfrac1x\right)^3-3\left(x+\dfrac1x\right)=64-12={}$\kotae{$52$}\\[10pt]
+(3)\ $\left(x-\dfrac1x\right)^2=x^2-2+\dfrac1{x^2}=\left(x^2+\dfrac1{x^2}\right)-2=14-2={}$\kotae{$12$}
+\begin{hosoku}
+（$\left(x+\dfrac1x\right)^2-4=16-4=12$ としてもよい）
+\end{hosoku}
 \end{kai}
 
 \ans{9}{比例式（Ⅰ）}
@@ -1015,7 +1035,7 @@ $P(0\leqq Z\leqq1)=0.3413$，\ $P(0\leqq Z\leqq1.5)=0.4332$，\ $P(0\leqq Z\leqq
 \textbf{3}\ $k$ を約分する
 \end{steps}
 $\dfrac x2=\dfrac y3=\dfrac z4=k$ とおくと\quad $x=2k$，$y=3k$，$z=4k$\quad （$k\neq0$）\\[2pt]
-(1)\ $\dfrac{x+y+z}{x-y+z}=\dfrac{2k+3k+4k}{2k-3k+4k}=\dfrac{9k}{3k}={}$\kotae{$3$}\\[2pt]
+(1)\ $\dfrac{x+y+z}{x-y+z}=\dfrac{2k+3k+4k}{2k-3k+4k}=\dfrac{9k}{3k}={}$\kotae{$3$}\\[10pt]
 (2)\ $xy=6k^2$，$yz=12k^2$，$zx=8k^2$，\quad $x^2+y^2+z^2=4k^2+9k^2+16k^2=29k^2$ だから\\
 \hspace*{1.5em}$\dfrac{xy+yz+zx}{x^2+y^2+z^2}=\dfrac{(6+12+8)k^2}{29k^2}={}$\kotae{$\dfrac{26}{29}$}
 \end{kai}
@@ -1028,13 +1048,17 @@ $\dfrac x2=\dfrac y3=\dfrac z4=k$ とおくと\quad $x=2k$，$y=3k$，$z=4k$\qua
 \textbf{2}\ 3式を辺々加える\\
 \textbf{3}\ $a+b+c$ で割れるかどうかで場合分けする
 \end{steps}
-分母を払うと\quad $b+c=ak$ ……①，\quad $c+a=bk$ ……②，\quad $a+b=ck$ ……③\\
-（分母が0にならないので $a,\ b,\ c\neq0$．）\\
+分母を払うと\quad $b+c=ak$ ……①，\quad $c+a=bk$ ……②，\quad $a+b=ck$ ……③
+\begin{hosoku}
+（分母が0にならないので $a,\ b,\ c\neq0$．）
+\end{hosoku}
 ①＋②＋③より\quad $2(a+b+c)=k(a+b+c)$，\quad $(k-2)(a+b+c)=0$\\[2pt]
 (i)\ $a+b+c\neq0$ のとき\quad $k=2$\\
 (ii)\ $a+b+c=0$ のとき\quad $b+c=-a$ だから\quad $k=\dfrac{b+c}{a}=\dfrac{-a}{a}=-1$\\[2pt]
-よって\quad \kotae{$k=2,\ -1$}\\
+よって\quad \kotae{$k=2,\ -1$}
+\begin{hosoku}
 （例：$a=b=c=1$ のとき $k=2$，$a=1,\ b=1,\ c=-2$ のとき $k=-1$ となり，どちらも実際に起こる．）
+\end{hosoku}
 \end{kai}
 
 \ans{11}{恒等式}
@@ -1049,12 +1073,17 @@ $\dfrac x2=\dfrac y3=\dfrac z4=k$ とおくと\quad $x=2k$，$y=3k$，$z=4k$\qua
 \hspace*{1.5em}$a(x^2+2x+1)+b(x+1)+c=ax^2+(2a+b)x+(a+b+c)$\\
 \hspace*{1.5em}右辺 $2x^2-x+3$ と係数を比較して\quad $a=2$，\quad $2a+b=-1$，\quad $a+b+c=3$\\
 \kousiki[性質]{恒等式 ⇔ 両辺の同じ次数の項の係数がすべて等しい}
-\hspace*{1.5em}これを解いて\quad \kotae{$a=2$，$b=-5$，$c=6$}\\
-\hspace*{1.5em}（数値代入法：$x=-1$ を代入すると $c=2+1+3=6$．以下同様．）\\[2pt]
+\hspace*{1.5em}これを解いて\quad \kotae{$a=2$，$b=-5$，$c=6$}
+\begin{hosoku}
+（数値代入法：$x=-1$ を代入すると $c=2+1+3=6$．以下同様．）
+\end{hosoku}
+\vspace{8pt}
 (2)\ 右辺を通分すると\quad $\dfrac{a(x+3)+b(x+1)}{(x+1)(x+3)}=\dfrac{(a+b)x+(3a+b)}{(x+1)(x+3)}$\\
 \hspace*{1.5em}分子が1と恒等的に等しいので，係数を比較して\quad $a+b=0$，\quad $3a+b=1$\\
-\hspace*{1.5em}これを解いて\quad \kotae{$a=\dfrac12$，$b=-\dfrac12$}\\
-\hspace*{1.5em}（$\dfrac{1}{(x+1)(x+3)}=\dfrac12\left(\dfrac1{x+1}-\dfrac1{x+3}\right)$ という部分分数分解になる．）
+\hspace*{1.5em}これを解いて\quad \kotae{$a=\dfrac12$，$b=-\dfrac12$}
+\begin{hosoku}
+（$\dfrac{1}{(x+1)(x+3)}=\dfrac12\left(\dfrac1{x+1}-\dfrac1{x+3}\right)$ という部分分数分解になる．）
+\end{hosoku}
 \end{kai}
 
 \ans{12}{等式の証明}
@@ -1068,8 +1097,11 @@ $\dfrac x2=\dfrac y3=\dfrac z4=k$ とおくと\quad $x=2k$，$y=3k$，$z=4k$\qua
 (1)\ $a+b+c=0$ より $c=-(a+b)$．これを代入する．\\
 \hspace*{1.5em}左辺 $=a^3+b^3-(a+b)^3=a^3+b^3-(a^3+3a^2b+3ab^2+b^3)=-3a^2b-3ab^2=-3ab(a+b)$\\
 \hspace*{1.5em}右辺 $=3ab\cdot\{-(a+b)\}=-3ab(a+b)$\\
-\hspace*{1.5em}よって\quad $a^3+b^3+c^3={}$\kotae{$3abc$}\\
-\hspace*{1.5em}（別解：$a^3+b^3+c^3-3abc=(a+b+c)(a^2+b^2+c^2-ab-bc-ca)=0$）\\[2pt]
+\hspace*{1.5em}よって\quad $a^3+b^3+c^3={}$\kotae{$3abc$}
+\begin{hosoku}
+（別解：$a^3+b^3+c^3-3abc=(a+b+c)(a^2+b^2+c^2-ab-bc-ca)=0$）
+\end{hosoku}
+\vspace{8pt}
 (2)\ $\dfrac ab=\dfrac cd=k$ とおくと\quad $a=bk$，$c=dk$\\
 \hspace*{1.5em}左辺 $=\dfrac{bk+dk}{b+d}=\dfrac{k(b+d)}{b+d}=k$\\
 \hspace*{1.5em}右辺 $=\dfrac{bk-2dk}{b-2d}=\dfrac{k(b-2d)}{b-2d}=k$\\
@@ -1086,15 +1118,17 @@ $\dfrac x2=\dfrac y3=\dfrac z4=k$ とおくと\quad $x=2k$，$y=3k$，$z=4k$\qua
 \end{steps}
 (1)\ \point{(左辺)$-$(右辺) を平方の和にする}\\
 \hspace*{1.5em}$x^2+y^2-\{2(x+y)-2\}=x^2-2x+1+y^2-2y+1=(x-1)^2+(y-1)^2\geqq0$\\
-\hspace*{1.5em}よって $x^2+y^2\geqq2(x+y)-2$．等号は $x-1=0$ かつ $y-1=0$，すなわち \kotae{$x=1,\ y=1$} のとき．\\[2pt]
+\hspace*{1.5em}よって $x^2+y^2\geqq2(x+y)-2$．等号は $x-1=0$ かつ $y-1=0$，すなわち \kotae{$x=1,\ y=1$} のとき．\\[10pt]
 (2)\ \point{相加平均と相乗平均の関係：$a>0,\ b>0$ のとき $a+b\geqq2\sqrt{ab}$}\\
 \kousiki[定理]{相加平均と相乗平均の関係\quad $a>0,\ b>0$ のとき\quad $\dfrac{a+b}2\geqq\sqrt{ab}$（等号は $a=b$）}
 \hspace*{1.5em}$x>0$，$\dfrac9x>0$ だから\quad $x+\dfrac9x\geqq2\sqrt{x\cdot\dfrac9x}=2\sqrt9=6$\\
-\hspace*{1.5em}等号は $x=\dfrac9x$，すなわち $x^2=9$，$x>0$ より \kotae{$x=3$} のとき．\\[2pt]
+\hspace*{1.5em}等号は $x=\dfrac9x$，すなわち $x^2=9$，$x>0$ より \kotae{$x=3$} のとき．\\[10pt]
 (3)\ \point{両辺が正なので2乗して比べる}\\
 \hspace*{1.5em}$(\sqrt a+\sqrt b)^2-(\sqrt{a+b})^2=(a+2\sqrt{ab}+b)-(a+b)=2\sqrt{ab}>0$\\
-\hspace*{1.5em}よって $(\sqrt a+\sqrt b)^2>(\sqrt{a+b})^2$．$\sqrt a+\sqrt b>0$，$\sqrt{a+b}>0$ だから\quad \kotae{$\sqrt a+\sqrt b>\sqrt{a+b}$}\\
-\hspace*{1.5em}\point{2乗して比べてよいのは，両辺が正（0以上）のときだけ}
+\hspace*{1.5em}よって $(\sqrt a+\sqrt b)^2>(\sqrt{a+b})^2$．$\sqrt a+\sqrt b>0$，$\sqrt{a+b}>0$ だから\quad \kotae{$\sqrt a+\sqrt b>\sqrt{a+b}$}
+\begin{hosoku}
+\point{2乗して比べてよいのは，両辺が正（0以上）のときだけ}
+\end{hosoku}
 \end{kai}
 
 \shouans{第2章}{複素数と方程式}
@@ -1107,6 +1141,7 @@ $\dfrac x2=\dfrac y3=\dfrac z4=k$ とおくと\quad $x=2k$，$y=3k$，$z=4k$\qua
 \end{steps}
 (1)\ $x^2=-4$ より\quad $x=\pm\sqrt{-4}={}$\kotae{$\pm2i$}\\[2pt]
 \kousiki[定義]{$a>0$ のとき\quad $\sqrt{-a}=\sqrt a\,i$，\quad $i^2=-1$}
+\vspace{8pt}
 (2)\ $x$ の係数が $-2=2\cdot(-1)$ なので，$b'=-1$ の解の公式を使って\\
 \hspace*{1.5em}$x=\dfrac{-(-1)\pm\sqrt{(-1)^2-3\cdot1}}{3}=\dfrac{1\pm\sqrt{-2}}{3}={}$\kotae{$\dfrac{1\pm\sqrt2\,i}{3}$}
 \end{kai}
@@ -1119,8 +1154,8 @@ $\dfrac x2=\dfrac y3=\dfrac z4=k$ とおくと\quad $x=2k$，$y=3k$，$z=4k$\qua
 \textbf{2}\ 分母に $i$ があれば共役複素数を分母分子に掛ける\\
 \textbf{3}\ $a+bi$ の形に整理する
 \end{steps}
-(1)\ $(2+3i)(1-2i)=2-4i+3i-6i^2=2-i-6\cdot(-1)={}$\kotae{$8-i$}\\[2pt]
-(2)\ $(3-i)^2=9-6i+i^2=9-6i-1={}$\kotae{$8-6i$}\\[2pt]
+(1)\ $(2+3i)(1-2i)=2-4i+3i-6i^2=2-i-6\cdot(-1)={}$\kotae{$8-i$}\\[10pt]
+(2)\ $(3-i)^2=9-6i+i^2=9-6i-1={}$\kotae{$8-6i$}\\[10pt]
 (3)\ 分母 $1-i$ の共役複素数 $1+i$ を分母・分子に掛けて\\
 \hspace*{1.5em}$\dfrac{1+i}{1-i}=\dfrac{(1+i)^2}{(1-i)(1+i)}=\dfrac{1+2i+i^2}{1-i^2}=\dfrac{2i}{2}={}$\kotae{$i$}\quad （$=0+1\cdot i$）
 \end{kai}
@@ -1134,11 +1169,13 @@ $\dfrac x2=\dfrac y3=\dfrac z4=k$ とおくと\quad $x=2k$，$y=3k$，$z=4k$\qua
 \textbf{3}\ 実部と虚部を比べる
 \end{steps}
 (1)\ $(1+i)^2=1+2i+i^2=2i$\\
-\hspace*{1.5em}$(1+i)^8=\{(1+i)^2\}^4=(2i)^4=2^4\cdot i^4=16\cdot1={}$\kotae{$16$}\quad （$i^4=(i^2)^2=1$）\\[2pt]
+\hspace*{1.5em}$(1+i)^8=\{(1+i)^2\}^4=(2i)^4=2^4\cdot i^4=16\cdot1={}$\kotae{$16$}\quad （$i^4=(i^2)^2=1$）\\[10pt]
 (2)\ $x+yi=\dfrac{5+5i}{2-i}=\dfrac{(5+5i)(2+i)}{(2-i)(2+i)}=\dfrac{10+5i+10i+5i^2}{4+1}=\dfrac{5+15i}{5}=1+3i$\\[2pt]
 \hspace*{1.5em}$x,\ y$ は実数だから，実部と虚部を比べて\quad \kotae{$x=1$，$y=3$}\\
 \kousiki[性質]{$a,b,c,d$ が実数のとき\quad $a+bi=c+di\iff a=c$ かつ $b=d$}
-\hspace*{1.5em}（別解：左辺を展開すると $(2x+y)+(-x+2y)i=5+5i$．$2x+y=5$，$-x+2y=5$ を解いても同じ．）
+\begin{hosoku}
+（別解：左辺を展開すると $(2x+y)+(-x+2y)i=5+5i$．$2x+y=5$，$-x+2y=5$ を解いても同じ．）
+\end{hosoku}
 \end{kai}
 
 \ans{17}{解の判別（Ⅰ）}
@@ -1165,11 +1202,15 @@ $D<0$，すなわち \kotae{$-1<k<7$ のとき\quad 異なる2つの虚数解}
 \end{steps}
 ①が虚数解をもつ条件：$\dfrac{D_1}4=a^2-4<0$ より\quad $-2<a<2$\\
 ②が虚数解をもつ条件：$\dfrac{D_2}4=(-1)^2-a=1-a<0$ より\quad $a>1$\\[2pt]
-(1)\ \point{少なくとも一方 → 和集合}．$-2<a<2$ と $a>1$ を合わせると\quad \kotae{$-2<a$}\\[2pt]
-(2)\ 両方が虚数解をもつのは，共通部分の $1<a<2$．\\
-\hspace*{1.5em}\point{一方だけ → 和集合 $-2<a$ から共通部分 $1<a<2$ を除く}\\
-\hspace*{1.5em}よって\quad \kotae{$-2<a\leqq1,\ 2\leqq a$}\\
-\hspace*{1.5em}（$a=1$ のとき①だけ，$a=2$ のとき②だけが虚数解をもつので，端を含む．）
+(1)\ \point{少なくとも一方 → 和集合}．$-2<a<2$ と $a>1$ を合わせると\quad \kotae{$-2<a$}\\[10pt]
+(2)\ 両方が虚数解をもつのは，共通部分の $1<a<2$．
+\begin{hosoku}
+\point{一方だけ → 和集合 $-2<a$ から共通部分 $1<a<2$ を除く}
+\end{hosoku}
+\hspace*{1.5em}よって\quad \kotae{$-2<a\leqq1,\ 2\leqq a$}
+\begin{hosoku}
+（$a=1$ のとき①だけ，$a=2$ のとき②だけが虚数解をもつので，端を含む．）
+\end{hosoku}
 \end{kai}
 
 \ans{19}{$i$ を含んだ方程式（Ⅰ）}
@@ -1185,8 +1226,10 @@ $D<0$，すなわち \kotae{$-1<k<7$ のとき\quad 異なる2つの虚数解}
 これが $5-i$ に等しい．$x,\ y$ は実数なので $2x+y$，$x-3y$ も実数．実部と虚部を比べて\\
 \hspace*{1.5em}$2x+y=5$ ……①，\quad $x-3y=-1$ ……②\\
 ②より $x=3y-1$．①に代入して $2(3y-1)+y=5$，$7y=7$，$y=1$．よって $x=2$．\\
-\hspace*{1.5em}\kotae{$x=2$，\quad $y=1$}\\
+\hspace*{1.5em}\kotae{$x=2$，\quad $y=1$}
+\begin{hosoku}
 \point{「$x,\ y$ は実数」という条件がないと，実部・虚部の比較はできない}
+\end{hosoku}
 \end{kai}
 
 \ans{20}{$i$ を含んだ方程式（Ⅱ）}
@@ -1202,8 +1245,10 @@ $D<0$，すなわち \kotae{$-1<k<7$ のとき\quad 異なる2つの虚数解}
 $x,\ a$ は実数なので $x^2-2x+1$，$a-x$ も実数．よって\\
 \hspace*{1.5em}$x^2-2x+1=0$ ……①，\quad $a-x=0$ ……②\\
 ①より $(x-1)^2=0$，$x=1$．②より $a=x=1$．\\[2pt]
-よって\quad \kotae{$a=1$，実数解は $x=1$}\\
+よって\quad \kotae{$a=1$，実数解は $x=1$}
+\begin{hosoku}
 \point{判別式は係数が実数のときにしか使えない．この方程式は係数に $i$ を含むので使えない}
+\end{hosoku}
 \end{kai}
 
 \ans{21}{解と係数の関係（Ⅰ）}
@@ -1216,10 +1261,13 @@ $x,\ a$ は実数なので $x^2-2x+1$，$a-x$ も実数．よって\\
 \end{steps}
 解と係数の関係より\quad $\alpha+\beta=3$，\quad $\alpha\beta=5$\\[2pt]
 \kousiki[定理]{$ax^2+bx+c=0$ の2解 $\alpha,\ \beta$ について\quad $\alpha+\beta=-\dfrac ba$，\quad $\alpha\beta=\dfrac ca$}
-(1)\ $\alpha^2+\beta^2=(\alpha+\beta)^2-2\alpha\beta=9-10={}$\kotae{$-1$}\\
-\hspace*{1.5em}（$\alpha,\ \beta$ は虚数なので，2乗の和が負になってもおかしくない）\\[2pt]
-(2)\ $\alpha^3+\beta^3=(\alpha+\beta)^3-3\alpha\beta(\alpha+\beta)=27-45={}$\kotae{$-18$}\\[2pt]
-(3)\ $\dfrac1\alpha+\dfrac1\beta=\dfrac{\alpha+\beta}{\alpha\beta}={}$\kotae{$\dfrac35$}\\[2pt]
+(1)\ $\alpha^2+\beta^2=(\alpha+\beta)^2-2\alpha\beta=9-10={}$\kotae{$-1$}
+\begin{hosoku}
+（$\alpha,\ \beta$ は虚数なので，2乗の和が負になってもおかしくない）
+\end{hosoku}
+\vspace{8pt}
+(2)\ $\alpha^3+\beta^3=(\alpha+\beta)^3-3\alpha\beta(\alpha+\beta)=27-45={}$\kotae{$-18$}\\[10pt]
+(3)\ $\dfrac1\alpha+\dfrac1\beta=\dfrac{\alpha+\beta}{\alpha\beta}={}$\kotae{$\dfrac35$}\\[10pt]
 (4)\ $(\alpha-1)(\beta-1)=\alpha\beta-(\alpha+\beta)+1=5-3+1={}$\kotae{$3$}
 \end{kai}
 
@@ -1234,11 +1282,13 @@ $x,\ a$ は実数なので $x^2-2x+1$，$a-x$ も実数．よって\\
 \kousiki[定理]{2数 $p,\ q$ を解とする2次方程式\quad $x^2-(p+q)x+pq=0$}
 (1)\ 和：$(\alpha+1)+(\beta+1)=(\alpha+\beta)+2=5$\\
 \hspace*{1.5em}積：$(\alpha+1)(\beta+1)=\alpha\beta+(\alpha+\beta)+1=5+3+1=9$\\
-\hspace*{1.5em}よって\quad \kotae{$x^2-5x+9=0$}\\[2pt]
+\hspace*{1.5em}よって\quad \kotae{$x^2-5x+9=0$}\\[10pt]
 (2)\ 和：$\alpha^2+\beta^2=(\alpha+\beta)^2-2\alpha\beta=9-10=-1$\\
 \hspace*{1.5em}積：$\alpha^2\beta^2=(\alpha\beta)^2=25$\\
-\hspace*{1.5em}よって\quad $x^2-(-1)x+25=0$，すなわち\quad \kotae{$x^2+x+25=0$}\\
-\hspace*{1.5em}（「1つ求めよ」とあるのは，両辺を定数倍した方程式も同じ解をもつため．）
+\hspace*{1.5em}よって\quad $x^2-(-1)x+25=0$，すなわち\quad \kotae{$x^2+x+25=0$}
+\begin{hosoku}
+（「1つ求めよ」とあるのは，両辺を定数倍した方程式も同じ解をもつため．）
+\end{hosoku}
 \end{kai}
 
 \ans{23}{虚数解}
@@ -1253,8 +1303,10 @@ $a,\ b$ は実数だから，$2+3i$ と共役な $2-3i$ も解である．よっ
 解と係数の関係より\\
 \hspace*{1.5em}和：$(2+3i)+(2-3i)=4=-a$ より\quad $a=-4$\\
 \hspace*{1.5em}積：$(2+3i)(2-3i)=4-9i^2=4+9=13=b$ より\quad $b=13$\\[2pt]
-よって\quad \kotae{$a=-4$，\quad $b=13$，\quad 他の解 $2-3i$}\\
+よって\quad \kotae{$a=-4$，\quad $b=13$，\quad 他の解 $2-3i$}
+\begin{hosoku}
 （別解：$x=2+3i$ を代入して実部・虚部を比較してもよい．）
+\end{hosoku}
 \end{kai}
 
 \ans{24}{剰余の定理（Ⅰ）}
@@ -1267,8 +1319,10 @@ $a,\ b$ は実数だから，$2+3i$ と共役な $2-3i$ も解である．よっ
 $P(x)$ を $x-2$ で割った余りは $P(2)$ だから\\
 \kousiki[定理]{剰余の定理：$P(x)$ を $x-a$ で割った余りは $P(a)$}
 \hspace*{1.5em}$P(2)=2^3-2\cdot2^2+2a+3=8-8+2a+3=2a+3$\\
-これが5に等しいので\quad $2a+3=5$，\quad \kotae{$a=1$}\\
+これが5に等しいので\quad $2a+3=5$，\quad \kotae{$a=1$}
+\begin{hosoku}
 （理由：$P(x)=(x-2)Q(x)+R$ に $x=2$ を代入すると $P(2)=R$．）
+\end{hosoku}
 \end{kai}
 
 \ans{25}{剰余の定理（Ⅱ）}
@@ -1316,7 +1370,7 @@ $x+1$ で割った余りが3だから $P(-1)=3$．$x=-1$ を代入して\\
 \kousiki[定理]{因数定理：$P(a)=0$ ⇔ $P(x)$ は $x-a$ を因数にもつ}
 \hspace*{1.5em}$P(-1)=-1-4-1+6=0$ より，$P(x)$ は $x+1$ を因数にもつ．\\
 \hspace*{1.5em}$P(x)$ を $x+1$ で割ると商は $x^2-5x+6$．\\
-\hspace*{1.5em}$P(x)=(x+1)(x^2-5x+6)={}$\kotae{$(x+1)(x-2)(x-3)$}\\[2pt]
+\hspace*{1.5em}$P(x)=(x+1)(x^2-5x+6)={}$\kotae{$(x+1)(x-2)(x-3)$}\\[10pt]
 (2)\ $P(x)=2x^3-3x^2-11x+6$ とする．候補は $\pm1,\ \pm2,\ \pm3,\ \pm6,\ \pm\dfrac12,\ \pm\dfrac32$．\\
 \hspace*{1.5em}$P(3)=54-27-33+6=0$ より，$P(x)$ は $x-3$ を因数にもつ．\\
 \hspace*{1.5em}$P(x)$ を $x-3$ で割ると商は $2x^2+3x-2$．\\
@@ -1332,10 +1386,10 @@ $x+1$ で割った余りが3だから $P(-1)=3$．$x=-1$ を代入して\\
 \textbf{3}\ 和の式は $\omega^2+\omega+1=0$ で簡単にする
 \end{steps}
 $x^3=1$ より $x^3-1=(x-1)(x^2+x+1)=0$．$\omega$ は虚数なので $\omega\neq1$ で，$\omega$ は $x^2+x+1=0$ の解．\\[2pt]
-(1)\ $\omega$ は $x^2+x+1=0$ の解だから\quad $\omega^2+\omega+1={}$\kotae{$0$}\\[2pt]
+(1)\ $\omega$ は $x^2+x+1=0$ の解だから\quad $\omega^2+\omega+1={}$\kotae{$0$}\\[10pt]
 (2)\ \point{$\omega^3=1$ で次数を下げる}\\
 \hspace*{1.5em}$\omega^{10}=(\omega^3)^3\cdot\omega=\omega$，\quad $\omega^5=\omega^3\cdot\omega^2=\omega^2$ だから\\
-\hspace*{1.5em}$\omega^{10}+\omega^5+1=\omega+\omega^2+1={}$\kotae{$0$}\\[2pt]
+\hspace*{1.5em}$\omega^{10}+\omega^5+1=\omega+\omega^2+1={}$\kotae{$0$}\\[10pt]
 (3)\ $\omega^2+\omega+1=0$ より $1+\omega=-\omega^2$．よって\\
 \hspace*{1.5em}$(1+\omega)^6=(-\omega^2)^6=\omega^{12}=(\omega^3)^4={}$\kotae{$1$}
 \end{kai}
@@ -1369,9 +1423,9 @@ $x^3=1$ より $x^3-1=(x-1)(x^2+x+1)=0$．$\omega$ は虚数なので $\omega\ne
 \end{steps}
 (1)\ $x^3-8=0$ より $(x-2)(x^2+2x+4)=0$\\
 \hspace*{1.5em}$x=2$，または $x^2+2x+4=0$ より $x=-1\pm\sqrt{1-4}=-1\pm\sqrt3\,i$\\
-\hspace*{1.5em}よって\quad \kotae{$x=2,\ -1\pm\sqrt3\,i$}\\[2pt]
+\hspace*{1.5em}よって\quad \kotae{$x=2,\ -1\pm\sqrt3\,i$}\\[10pt]
 (2)\ $x^2=X$ とおくと $X^2+X-12=0$，$(X-3)(X+4)=0$．\\
-\hspace*{1.5em}$(x^2-3)(x^2+4)=0$ より $x^2=3$ または $x^2=-4$．\quad \kotae{$x=\pm\sqrt3,\ \pm2i$}\\[2pt]
+\hspace*{1.5em}$(x^2-3)(x^2+4)=0$ より $x^2=3$ または $x^2=-4$．\quad \kotae{$x=\pm\sqrt3,\ \pm2i$}\\[10pt]
 (3)\ 係数が実数だから，$1+2i$ と共役な $1-2i$ も解．残りの解を $r$ とすると，3次方程式の解は3つなので $r$ は実数．\\
 \hspace*{1.5em}3次方程式 $x^3+ax^2+bx+c=0$ の解 $\alpha,\ \beta,\ \gamma$ について\\
 \kousiki[定理]{$x^3+ax^2+bx+c=0$ の解 $\alpha,\beta,\gamma$ について\quad $\alpha+\beta+\gamma=-a$，\ $\alpha\beta+\beta\gamma+\gamma\alpha=b$，\ $\alpha\beta\gamma=-c$}
@@ -1413,8 +1467,11 @@ $x^3=1$ より $x^3-1=(x-1)(x^2+x+1)=0$．$\omega$ は虚数なので $\omega\ne
 \kousiki[定理]{$m:n$ に内分する点\quad $\left(\dfrac{nx_1+mx_2}{m+n},\ \dfrac{ny_1+my_2}{m+n}\right)$}
 \hspace*{1.5em}$\left(\dfrac{1\cdot1+2\cdot7}{2+1},\ \dfrac{1\cdot2+2\cdot(-4)}{2+1}\right)=\left(\dfrac{15}3,\ \dfrac{-6}3\right)=(5,\ -2)$\\[2pt]
 \hspace*{1.5em}外分点：$n$ を $-1$ にして\\
-\hspace*{1.5em}$\left(\dfrac{-1\cdot1+2\cdot7}{2-1},\ \dfrac{-1\cdot2+2\cdot(-4)}{2-1}\right)={}$\kotae{$(13,\ -10)$}\\
-\hspace*{1.5em}（$2:1$ の外分点は AB の B 側の延長上にあり，B は A と外分点の中点になる．）\\[2pt]
+\hspace*{1.5em}$\left(\dfrac{-1\cdot1+2\cdot7}{2-1},\ \dfrac{-1\cdot2+2\cdot(-4)}{2-1}\right)={}$\kotae{$(13,\ -10)$}
+\begin{hosoku}
+（$2:1$ の外分点は AB の B 側の延長上にあり，B は A と外分点の中点になる．）
+\end{hosoku}
+\vspace{8pt}
 (2)\ 重心は\quad $\left(\dfrac{1+7+4}3,\ \dfrac{2+(-4)+5}3\right)={}$\kotae{$(4,\ 1)$}
 \end{kai}
 
@@ -1428,9 +1485,13 @@ $x^3=1$ より $x^3-1=(x-1)(x^2+x+1)=0$．$\omega$ は虚数なので $\omega\ne
 \end{steps}
 (1)\ $y-(-1)=3(x-2)$ より\quad \kotae{$y=3x-7$}\\[2pt]
 \kousiki[定理]{点 $(x_1,y_1)$ を通り傾き $m$ の直線\quad $y-y_1=m(x-x_1)$}
+\vspace{8pt}
 (2)\ 傾きは\quad $\dfrac{-3-3}{4-1}=\dfrac{-6}3=-2$\\
-\hspace*{1.5em}点 $(1,\ 3)$ を通るので $y-3=-2(x-1)$ より\quad \kotae{$y=-2x+5$}\\
-\hspace*{1.5em}（確認：$x=4$ のとき $y=-3$）\\[2pt]
+\hspace*{1.5em}点 $(1,\ 3)$ を通るので $y-3=-2(x-1)$ より\quad \kotae{$y=-2x+5$}
+\begin{hosoku}
+（確認：$x=4$ のとき $y=-3$）
+\end{hosoku}
+\vspace{8pt}
 (3)\ 2点 $(3,\ 0)$，$(0,\ -2)$ を通る直線．\point{$x$ 切片 $a$，$y$ 切片 $b$ の直線は $\dfrac xa+\dfrac yb=1$}\\
 \hspace*{1.5em}$\dfrac x3+\dfrac y{-2}=1$．両辺に6を掛けて\quad \kotae{$2x-3y=6$}
 \end{kai}
@@ -1456,6 +1517,7 @@ $x^3=1$ より $x^3-1=(x-1)(x^2+x+1)=0$．$\omega$ は虚数なので $\omega\ne
 \end{center}
 (1)\ $\mathrm{AB}=\sqrt{(3-(-1))^2+(5-2)^2}=\sqrt{16+9}={}$\kotae{$5$}\\[2pt]
 \kousiki[定理]{2点間の距離\quad $\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$}
+\vspace{8pt}
 (2)\ P は $x$ 軸上にあるので $\mathrm P(x,\ 0)$ とおく．$\mathrm{AP}=\mathrm{BP}$ より $\mathrm{AP}^2=\mathrm{BP}^2$．\\
 \hspace*{1.5em}$(x+1)^2+(0-2)^2=(x-3)^2+(0-5)^2$\\
 \hspace*{1.5em}$x^2+2x+1+4=x^2-6x+9+25$，\quad $8x=29$，\quad $x=\dfrac{29}8$\\
@@ -1485,6 +1547,7 @@ $x^3=1$ より $x^3-1=(x-1)(x^2+x+1)=0$．$\omega$ は虚数なので $\omega\ne
 \end{center}
 (1)\ $\dfrac{|3\cdot2+4\cdot3-8|}{\sqrt{3^2+4^2}}=\dfrac{|10|}5={}$\kotae{$2$}\\[2pt]
 \kousiki[定理]{点 $(x_1,y_1)$ と直線 $ax+by+c=0$ の距離\quad $\dfrac{|ax_1+by_1+c|}{\sqrt{a^2+b^2}}$}
+\vspace{8pt}
 (2)\ $\mathrm{AB}=\sqrt{(4-1)^2+(5-1)^2}=\sqrt{9+16}=5$\\
 \hspace*{1.5em}直線 AB の傾きは $\dfrac{5-1}{4-1}=\dfrac43$ だから\quad $y-1=\dfrac43(x-1)$\\
 \hspace*{1.5em}両辺に3を掛けて整理すると\quad $4x-3y-1=0$\\
@@ -1518,7 +1581,7 @@ $x^3=1$ より $x^3-1=(x-1)(x^2+x+1)=0$．$\omega$ は虚数なので $\omega\ne
 (1)\ $\mathrm B(p,\ q)$ とする．\\
 \hspace*{1.5em}AB の中点 $\left(\dfrac{p+3}2,\ \dfrac{q+1}2\right)$ が $\ell$ 上にあるので\quad $\dfrac{q+1}2=2\cdot\dfrac{p+3}2$，\quad $q=2p+5$ ……①\\
 \hspace*{1.5em}AB $\perp\ell$ だから，傾きの積が $-1$：\quad $\dfrac{q-1}{p-3}\cdot2=-1$，\quad $p+2q=5$ ……②\\
-\hspace*{1.5em}①を②に代入して $p+4p+10=5$，$p=-1$，$q=3$．\quad \kotae{$\mathrm B(-1,\ 3)$}\\[2pt]
+\hspace*{1.5em}①を②に代入して $p+4p+10=5$，$p=-1$，$q=3$．\quad \kotae{$\mathrm B(-1,\ 3)$}\\[10pt]
 (2)\ $y-2x$ の値は A で $1-6=-5$，C で $2-12=-10$ と同符号なので，A，C は $\ell$ に関して同じ側にある．\\
 \hspace*{1.5em}$\ell$ は線分 AB の垂直二等分線だから $\mathrm{AP}=\mathrm{BP}$．よって\\
 \hspace*{1.5em}$\mathrm{AP}+\mathrm{PC}=\mathrm{BP}+\mathrm{PC}\geqq\mathrm{BC}=\sqrt{(6+1)^2+(2-3)^2}=\sqrt{50}=5\sqrt2$\\
@@ -1549,7 +1612,7 @@ $x^3=1$ より $x^3-1=(x-1)(x^2+x+1)=0$．$\omega$ は虚数なので $\omega\ne
 \end{center}
 (1)\ 直線 $2x-3y+1=0$ の傾きは $\dfrac23$．\\
 \hspace*{1.5em}平行な直線（傾き $\dfrac23$）：$2(x-1)-3(y-2)=0$ より\quad $2x-3y+4=0$\\
-\hspace*{1.5em}垂直な直線（傾き $-\dfrac32$）：$3(x-1)+2(y-2)=0$ より\quad \kotae{$3x+2y-7=0$}\\[2pt]
+\hspace*{1.5em}垂直な直線（傾き $-\dfrac32$）：$3(x-1)+2(y-2)=0$ より\quad \kotae{$3x+2y-7=0$}\\[10pt]
 (2)\ $a_1=a$，$b_1=2$，$a_2=1$，$b_2=a+1$．\\
 \kousiki[性質]{$a_1x+b_1y=c_1$ と $a_2x+b_2y=c_2$ が　平行 ⇔ $a_1b_2-a_2b_1=0$，\quad 垂直 ⇔ $a_1a_2+b_1b_2=0$}
 \hspace*{1.5em}平行：$a(a+1)-2\cdot1=0$，\quad $a^2+a-2=0$，\quad $(a-1)(a+2)=0$ より $a=1,\ -2$\\
@@ -1608,11 +1671,15 @@ $x^3=1$ より $x^3-1=(x-1)(x^2+x+1)=0$．$\omega$ は虚数なので $\omega\ne
 \end{center}
 求める直線は\quad $(2x+y-4)+k(x-y+1)=0$ ……① とおける．\\
 \kousiki[性質]{2直線 $f=0$，$g=0$ の交点を通る直線は\quad $f+kg=0$（$g=0$ 自身を除く）}
-（$x-y+1=0$ 自身は $(3,\ 0)$ を通らないので，この形で表せないものを考えなくてよい．）\\[2pt]
+\begin{hosoku}
+（$x-y+1=0$ 自身は $(3,\ 0)$ を通らないので，この形で表せないものを考えなくてよい．）
+\end{hosoku}
 ①が点 $(3,\ 0)$ を通るので\quad $(6+0-4)+k(3-0+1)=0$，\quad $2+4k=0$，\quad $k=-\dfrac12$\\
 ①に代入して\quad $(2x+y-4)-\dfrac12(x-y+1)=0$\\
-両辺を2倍して $4x+2y-8-x+y-1=0$，\quad $3x+3y-9=0$．\quad よって\quad \kotae{$x+y-3=0$}\\[2pt]
+両辺を2倍して $4x+2y-8-x+y-1=0$，\quad $3x+3y-9=0$．\quad よって\quad \kotae{$x+y-3=0$}
+\begin{hosoku}
 （確認：2直線の交点は $(1,\ 2)$ で，$1+2-3=0$．$(3,\ 0)$ も $3+0-3=0$ をみたす．）
+\end{hosoku}
 \end{kai}
 
 \ans{39}{円の方程式}
@@ -1625,12 +1692,15 @@ $x^3=1$ より $x^3-1=(x-1)(x^2+x+1)=0$．$\omega$ は虚数なので $\omega\ne
 \end{steps}
 (1)\ 半径は中心 $(2,\ -1)$ と点 $(5,\ 3)$ の距離で\quad $\sqrt{(5-2)^2+(3+1)^2}=\sqrt{9+16}=5$\\
 \kousiki[定理]{中心 $(a,b)$，半径 $r$ の円\quad $(x-a)^2+(y-b)^2=r^2$}
-\hspace*{1.5em}\kotae{$(x-2)^2+(y+1)^2=25$}\\[2pt]
+\hspace*{1.5em}\kotae{$(x-2)^2+(y+1)^2=25$}\\[10pt]
 (2)\ $x^2+y^2+lx+my+n=0$ に3点を代入すると\\
 \hspace*{1.5em}$(0,\ 0)$：$n=0$，\quad $(4,\ 0)$：$16+4l+n=0$，\quad $(0,\ 2)$：$4+2m+n=0$\\
 \hspace*{1.5em}よって $n=0$，$l=-4$，$m=-2$．\quad $x^2+y^2-4x-2y=0$\\
-\hspace*{1.5em}平方完成すると $(x-2)^2+(y-1)^2=5$ より\quad \kotae{中心 $(2,\ 1)$，半径 $\sqrt5$}\\
-\hspace*{1.5em}（3点のうち $(4,\ 0)$ と $(0,\ 2)$ を結ぶ線分は，原点で直角をはさむので直径になっている．）\\[2pt]
+\hspace*{1.5em}平方完成すると $(x-2)^2+(y-1)^2=5$ より\quad \kotae{中心 $(2,\ 1)$，半径 $\sqrt5$}
+\begin{hosoku}
+（3点のうち $(4,\ 0)$ と $(0,\ 2)$ を結ぶ線分は，原点で直角をはさむので直径になっている．）
+\end{hosoku}
+\vspace{8pt}
 (3)\ 平方完成すると\quad $(x-3)^2-9+(y+2)^2-4+k=0$，\quad $(x-3)^2+(y+2)^2=13-k$\\
 \begin{center}
 \begin{tikzpicture}[x=3mm,y=3mm]
@@ -1657,8 +1727,10 @@ $x^3=1$ より $x^3-1=(x-1)(x^2+x+1)=0$．$\omega$ は虚数なので $\omega\ne
 \node[below] at (current bounding box.south){\scriptsize (2) 直径の両端は $(4,0),(0,2)$};
 \end{tikzpicture}
 \end{center}
-\hspace*{1.5em}円を表すのは右辺が正のときだから\quad $13-k>0$，\quad \kotae{$k<13$}\\
-\hspace*{1.5em}（$k=13$ なら点 $(3,\ -2)$ だけ，$k>13$ なら図形を表さない．）
+\hspace*{1.5em}円を表すのは右辺が正のときだから\quad $13-k>0$，\quad \kotae{$k<13$}
+\begin{hosoku}
+（$k=13$ なら点 $(3,\ -2)$ だけ，$k>13$ なら図形を表さない．）
+\end{hosoku}
 \end{kai}
 
 \ans{40}{円と直線の位置関係}
@@ -1695,7 +1767,10 @@ $x^3=1$ より $x^3-1=(x-1)(x^2+x+1)=0$．$\omega$ は虚数なので $\omega\ne
 \node[below] at (current bounding box.south){\scriptsize $|k|>5$：0個};
 \end{tikzpicture}
 \end{center}
-\hspace*{1.5em}（判別式でもよい：$x^2+(2x+k)^2=5$，$5x^2+4kx+k^2-5=0$ の $\dfrac D4=4k^2-5(k^2-5)=25-k^2$．）\\[2pt]
+\begin{hosoku}
+（判別式でもよい：$x^2+(2x+k)^2=5$，$5x^2+4kx+k^2-5=0$ の $\dfrac D4=4k^2-5(k^2-5)=25-k^2$．）
+\end{hosoku}
+\vspace{8pt}
 (2)\ $k=\sqrt5$ のとき $d=\dfrac{\sqrt5}{\sqrt5}=1$．\\
 \hspace*{1.5em}中心から弦に下ろした垂線は弦を2等分する．弦の長さの半分を $l$ とすると，三平方の定理より\\
 \begin{center}
@@ -1718,12 +1793,15 @@ $x^3=1$ より $x^3-1=(x-1)(x^2+x+1)=0$．$\omega$ は虚数なので $\omega\ne
 \end{steps}
 (1)\ 点 $(1,\ 2)$ は $1^2+2^2=5$ より円上の点．接線は\quad $1\cdot x+2\cdot y=5$，すなわち\quad \kotae{$x+2y=5$}\\[2pt]
 \kousiki[定理]{円 $x^2+y^2=r^2$ 上の点 $(x_1,y_1)$ における接線\quad $x_1x+y_1y=r^2$}
+\vspace{8pt}
 (2)\ 接点を $(x_1,\ y_1)$ とすると，$x_1^2+y_1^2=5$ ……①，接線は $x_1x+y_1y=5$ ……②．\\
 \hspace*{1.5em}②が点 $(5,\ 0)$ を通るので\quad $5x_1=5$，\quad $x_1=1$\\
 \hspace*{1.5em}①に代入して $1+y_1^2=5$，\quad $y_1=\pm2$\\
 \hspace*{1.5em}$y_1=2$ のとき\quad \kotae{接線 $x+2y=5$，接点 $(1,\ 2)$}\\
-\hspace*{1.5em}$y_1=-2$ のとき\quad \kotae{接線 $x-2y=5$，接点 $(1,\ -2)$}\\
-\hspace*{1.5em}（別解：接線を $y=m(x-5)$ とおき，中心との距離 $=$ 半径 から $m=\pm\dfrac12$ を求めてもよい．）
+\hspace*{1.5em}$y_1=-2$ のとき\quad \kotae{接線 $x-2y=5$，接点 $(1,\ -2)$}
+\begin{hosoku}
+（別解：接線を $y=m(x-5)$ とおき，中心との距離 $=$ 半径 から $m=\pm\dfrac12$ を求めてもよい．）
+\end{hosoku}
 \begin{center}
 \begin{tikzpicture}[x=5mm,y=5mm]
 \ax{-3}{6}{-3.5}{3.5}
@@ -1748,10 +1826,15 @@ $x^3=1$ より $x^3-1=(x-1)(x^2+x+1)=0$．$\omega$ は虚数なので $\omega\ne
 \textbf{2}\ $k=-1$ で直線（2次の項が消える）\\
 \textbf{3}\ 通る点を代入して $k$ を決める
 \end{steps}
-（2円の中心は $(0,\ 0)$ と $(2,\ 1)$ で距離 $\sqrt5$，半径は3と $\sqrt6$．$3-\sqrt6<\sqrt5<3+\sqrt6$ だから2点で交わる．）\\[2pt]
+\begin{hosoku}
+（2円の中心は $(0,\ 0)$ と $(2,\ 1)$ で距離 $\sqrt5$，半径は3と $\sqrt6$．$3-\sqrt6<\sqrt5<3+\sqrt6$ だから2点で交わる．）
+\end{hosoku}
 (1)\ $(x^2+y^2-9)+k(x^2+y^2-4x-2y-1)=0$ で $k=-1$ とすると\\
-\hspace*{1.5em}$(x^2+y^2-9)-(x^2+y^2-4x-2y-1)=0$，\quad $4x+2y-8=0$．すなわち\quad \kotae{$2x+y-4=0$}\\
-\hspace*{1.5em}（2つの交点はどちらも両方の円の式をみたすので，差の式もみたす．）\\[2pt]
+\hspace*{1.5em}$(x^2+y^2-9)-(x^2+y^2-4x-2y-1)=0$，\quad $4x+2y-8=0$．すなわち\quad \kotae{$2x+y-4=0$}
+\begin{hosoku}
+（2つの交点はどちらも両方の円の式をみたすので，差の式もみたす．）
+\end{hosoku}
+\vspace{8pt}
 (2)\ $(x^2+y^2-9)+k(x^2+y^2-4x-2y-1)=0$ ……① が原点を通るので\\
 \hspace*{1.5em}$-9+k\cdot(-1)=0$，\quad $k=-9$\\
 \hspace*{1.5em}①に代入して $(x^2+y^2-9)-9(x^2+y^2-4x-2y-1)=0$，\quad $-8x^2-8y^2+36x+18y=0$\\
@@ -1779,8 +1862,10 @@ $\mathrm P(x,\ y)$ とする．$\mathrm{AP}:\mathrm{BP}=2:1$ より $\mathrm{AP}
 \hspace*{1.5em}$x^2+y^2=4x^2-24x+36+4y^2$，\quad $3x^2+3y^2-24x+36=0$\\
 \hspace*{1.5em}$x^2+y^2-8x+12=0$，\quad $(x-4)^2+y^2=4$\\[2pt]
 逆に，この円上の点はすべて条件をみたす．\\
-よって軌跡は\quad \kotae{中心 $(4,\ 0)$，半径2の円}\quad（アポロニウスの円）\\
+よって軌跡は\quad \kotae{中心 $(4,\ 0)$，半径2の円}\quad（アポロニウスの円）
+\begin{hosoku}
 （この円は AB を $2:1$ に内分する点 $(2,\ 0)$ と外分する点 $(6,\ 0)$ を直径の両端とする．）
+\end{hosoku}
 \begin{center}
 \begin{tikzpicture}[x=6mm,y=6mm]
 \ax{-1}{7}{-2.6}{2.8}
@@ -1823,7 +1908,9 @@ M は AQ の中点だから\quad $x=\dfrac{s+4}2$，\quad $y=\dfrac{t+0}2$\\
 \draw[gray] (0,0) circle (2);\draw[thick,blue!60!black] (2,0) circle (1);\draw (-1.000,1.732)--(4,0);
 \end{tikzpicture}
 \end{center}
+\begin{hosoku}
 （もとの円を A を中心に $\dfrac12$ 倍に縮小した円になっている．）
+\end{hosoku}
 \end{kai}
 
 \ans{45}{軌跡（Ⅲ）}
@@ -1884,7 +1971,9 @@ $x=0$ とすると，①より $y=0$ となり，②は $0=2$ で成りたたな
 \node[below] at (current bounding box.south){\scriptsize 白丸の原点は除く};
 \end{tikzpicture}
 \end{center}
+\begin{hosoku}
 （原点は，直線 $x+my=2$ が原点を通らないことからも除かれる．）
+\end{hosoku}
 \end{kai}
 
 \ans{47}{軌跡（Ⅴ）}
@@ -1927,11 +2016,16 @@ $m<0,\ 12<m$ より\quad $X<0,\ 6<X$\\[2pt]
 \textbf{1}\ 移動後の点 $(x,\ y)$ のもとの点を求める\\
 \textbf{2}\ もとの点を曲線の式に代入する
 \end{steps}
-(1)\ 移動後の点 $(x,\ y)$ のもとの点は $(x-3,\ y+1)$．これが $C$ 上にあるので\\
-\hspace*{1.5em}\point{$x$ を $x-3$，$y$ を $y+1$ におきかえる}\\
+(1)\ 移動後の点 $(x,\ y)$ のもとの点は $(x-3,\ y+1)$．これが $C$ 上にあるので
+\begin{hosoku}
+\point{$x$ を $x-3$，$y$ を $y+1$ におきかえる}
+\end{hosoku}
 \hspace*{1.5em}$y+1=(x-3)^2-2(x-3)=x^2-6x+9-2x+6=x^2-8x+15$\\
-\hspace*{1.5em}よって\quad \kotae{$y=x^2-8x+14$}\\
-\hspace*{1.5em}（確認：$C$ の頂点 $(1,\ -1)$ は $(4,\ -2)$ に移り，$y=(x-4)^2-2=x^2-8x+14$ と一致．）\\[2pt]
+\hspace*{1.5em}よって\quad \kotae{$y=x^2-8x+14$}
+\begin{hosoku}
+（確認：$C$ の頂点 $(1,\ -1)$ は $(4,\ -2)$ に移り，$y=(x-4)^2-2=x^2-8x+14$ と一致．）
+\end{hosoku}
+\vspace{8pt}
 (2)\ 点 $(x,\ y)$ と点 $(1,\ 1)$ に関して対称な点を $(X,\ Y)$ とすると，$(1,\ 1)$ が中点だから\\
 \hspace*{1.5em}$\dfrac{x+X}2=1$，$\dfrac{y+Y}2=1$ より\quad $X=2-x$，$Y=2-y$\\
 \hspace*{1.5em}$(X,\ Y)$ が $C$ 上にあるので\quad $2-y=(2-x)^2-2(2-x)=x^2-2x$\\
@@ -1991,7 +2085,9 @@ $m<0,\ 12<m$ より\quad $X<0,\ 6<X$\\[2pt]
 \textbf{2}\ 2直線で分けられた部分のうち条件に合うものを選ぶ
 \end{steps}
 \begin{minipage}[t]{0.55\linewidth}
-\point{積が正 $\iff$ 2因数が同符号}\\
+\begin{hosoku}
+\point{積が正 $\iff$ 2因数が同符号}
+\end{hosoku}
 $x-y>0\iff y<x$，\quad $x+y-2>0\iff y>-x+2$ だから\\
 「$y<x$ かつ $y>-x+2$」または「$y>x$ かつ $y<-x+2$」．\\
 2直線 $y=x$，$y=-x+2$ は点 $(1,\ 1)$ で交わる．\\
@@ -2037,8 +2133,11 @@ $x+2y=8$ と $3x+y=9$ の交点：第2式より $y=9-3x$，第1式に代入し�
 \hspace*{1.5em}この直線が領域と共有点をもつときの $k$ の最大値を考える．\\
 \hspace*{1.5em}境界の傾きは $x+2y=8$ が $-\dfrac12$，$3x+y=9$ が $-3$ で，$-3<-1<-\dfrac12$ だから，\\
 \hspace*{1.5em}$y$ 切片が最大になるのは直線が頂点 $(2,\ 3)$ を通るとき．\\
-\hspace*{1.5em}最大値 $2+3={}$\kotae{$5$}\quad（$x=2$，$y=3$）\\
-\hspace*{1.5em}（各頂点での値 0，3，5，4 を比べても確かめられる．）\\[2pt]
+\hspace*{1.5em}最大値 $2+3={}$\kotae{$5$}\quad（$x=2$，$y=3$）
+\begin{hosoku}
+（各頂点での値 0，3，5，4 を比べても確かめられる．）
+\end{hosoku}
+\vspace{8pt}
 (2)\ $x^2+y^2=r^2$ とおくと，これは原点を中心とする半径 $r$ の円．$r$ は原点から点 $(x,\ y)$ までの距離．\\
 \begin{center}
 \begin{tikzpicture}[x=6mm,y=6mm]
@@ -2074,9 +2173,12 @@ $x+2y=8$ と $3x+y=9$ の交点：第2式より $y=9-3x$，第1式に代入し�
 \draw[->] (-1.35,0)--(1.4,0) node[right]{\tiny $x$}; \draw[->] (0,-1.35)--(0,1.4) node[above]{\tiny $y$}; \draw[gray] (0,0) circle (1); \node[below left] at (0,0){\tiny O};\draw[] (0.000,0.000)--(0.174,-0.985);\fill (0.174,-0.985) circle (1.4pt);\draw[->,blue!60!black,thin] (0:0.12) arc (0:1000:0.12);\node at (0.45,-0.65){\tiny $280^\circ$};\node[below] at (current bounding box.south){\scriptsize (3) $1000^\circ$：2周＋$280^\circ$};
 \end{tikzpicture}
 \end{center}
-(1)\ $400^\circ=40^\circ+360^\circ$ より\quad $40^\circ+360^\circ\times1$．\quad $0^\circ<40^\circ<90^\circ$ だから\quad \kotae{第1象限}\\[2pt]
-(2)\ $-300^\circ=60^\circ-360^\circ$ より\quad $60^\circ+360^\circ\times(-1)$．\quad \kotae{第1象限}\\
-\hspace*{1.5em}（時計回りに $300^\circ$ 回ると，反時計回りに $60^\circ$ 回ったのと同じ位置）\\[2pt]
+(1)\ $400^\circ=40^\circ+360^\circ$ より\quad $40^\circ+360^\circ\times1$．\quad $0^\circ<40^\circ<90^\circ$ だから\quad \kotae{第1象限}\\[10pt]
+(2)\ $-300^\circ=60^\circ-360^\circ$ より\quad $60^\circ+360^\circ\times(-1)$．\quad \kotae{第1象限}
+\begin{hosoku}
+（時計回りに $300^\circ$ 回ると，反時計回りに $60^\circ$ 回ったのと同じ位置）
+\end{hosoku}
+\vspace{8pt}
 (3)\ $1000^\circ=280^\circ+720^\circ$ より\quad $280^\circ+360^\circ\times2$．\quad $270^\circ<280^\circ<360^\circ$ だから\quad \kotae{第4象限}
 \end{kai}
 
@@ -2090,7 +2192,7 @@ $x+2y=8$ と $3x+y=9$ の交点：第2式より $y=9-3x$，第1式に代入し�
 (1)\ $1^\circ=\dfrac{\pi}{180}$ だから\\
 \kousiki[定理]{$180^\circ=\pi$，\quad 扇形の弧の長さ\quad $\ell=r\theta$，\quad 面積\quad $S=\dfrac12r^2\theta$}
 \hspace*{1.5em}$150^\circ=150\times\dfrac{\pi}{180}=\dfrac56\pi$，\quad $225^\circ=225\times\dfrac{\pi}{180}=\dfrac54\pi$\\
-\hspace*{1.5em}$\pi=180^\circ$ だから\quad $\dfrac56\pi=\dfrac56\times180^\circ=150^\circ$，\quad $\dfrac74\pi=\dfrac74\times180^\circ={}$\kotae{$315^\circ$}\\[2pt]
+\hspace*{1.5em}$\pi=180^\circ$ だから\quad $\dfrac56\pi=\dfrac56\times180^\circ=150^\circ$，\quad $\dfrac74\pi=\dfrac74\times180^\circ={}$\kotae{$315^\circ$}\\[10pt]
 (2)\ 弧の長さ\quad $\ell=6\cdot\dfrac23\pi=4\pi$\\
 \begin{center}
 \begin{tikzpicture}[scale=0.5]
@@ -2112,7 +2214,7 @@ $x+2y=8$ と $3x+y=9$ の交点：第2式より $y=9-3x$，第1式に代入し�
 \kousiki[定理]{$\sin(\alpha\pm\beta)=\sin\alpha\cos\beta\pm\cos\alpha\sin\beta$，\quad $\cos(\alpha\pm\beta)=\cos\alpha\cos\beta\mp\sin\alpha\sin\beta$}
 \hspace*{1.5em}$=\dfrac{\sqrt2}2\cdot\dfrac{\sqrt3}2+\dfrac{\sqrt2}2\cdot\dfrac12=\dfrac{\sqrt6+\sqrt2}{4}$\\[2pt]
 \hspace*{1.5em}$\tan105^\circ=\tan(60^\circ+45^\circ)=\dfrac{\tan60^\circ+\tan45^\circ}{1-\tan60^\circ\tan45^\circ}=\dfrac{\sqrt3+1}{1-\sqrt3}$\\[2pt]
-\hspace*{1.5em}分母・分子に $1+\sqrt3$ を掛けて\quad $=\dfrac{(\sqrt3+1)^2}{1-3}=\dfrac{4+2\sqrt3}{-2}={}$\kotae{$-2-\sqrt3$}\\[2pt]
+\hspace*{1.5em}分母・分子に $1+\sqrt3$ を掛けて\quad $=\dfrac{(\sqrt3+1)^2}{1-3}=\dfrac{4+2\sqrt3}{-2}={}$\kotae{$-2-\sqrt3$}\\[10pt]
 (2)\ $\alpha,\ \beta$ は鋭角なので $\cos\alpha>0$，$\sin\beta>0$．\\
 \hspace*{1.5em}$\cos\alpha=\sqrt{1-\dfrac{9}{25}}=\dfrac45$，\quad $\sin\beta=\sqrt{1-\dfrac{25}{169}}=\dfrac{12}{13}$\\
 \hspace*{1.5em}$\cos(\alpha+\beta)=\cos\alpha\cos\beta-\sin\alpha\sin\beta=\dfrac45\cdot\dfrac5{13}-\dfrac35\cdot\dfrac{12}{13}=\dfrac{20-36}{65}={}$\kotae{$-\dfrac{16}{65}$}
@@ -2134,7 +2236,8 @@ $\dfrac\pi2<\theta<\pi$（第2象限）では $\cos\theta<0$ だから\quad $\co
 \end{center}
 (1)\ $\sin2\theta=2\sin\theta\cos\theta=2\cdot\dfrac35\cdot\left(-\dfrac45\right)={}$\kotae{$-\dfrac{24}{25}$}\\[2pt]
 \kousiki[定理]{$\sin2\theta=2\sin\theta\cos\theta$，\quad $\cos2\theta=1-2\sin^2\theta$，\quad $\cos^2\dfrac\theta2=\dfrac{1+\cos\theta}2$}
-(2)\ $\cos2\theta=1-2\sin^2\theta=1-2\cdot\dfrac{9}{25}={}$\kotae{$\dfrac7{25}$}\\[2pt]
+\vspace{8pt}
+(2)\ $\cos2\theta=1-2\sin^2\theta=1-2\cdot\dfrac{9}{25}={}$\kotae{$\dfrac7{25}$}\\[10pt]
 (3)\ $\cos^2\dfrac\theta2=\dfrac{1+\cos\theta}2=\dfrac{1-\frac45}{2}=\dfrac1{10}$\\
 \hspace*{1.5em}$\dfrac\pi4<\dfrac\theta2<\dfrac\pi2$ だから $\cos\dfrac\theta2>0$．\quad $\cos\dfrac\theta2=\dfrac1{\sqrt{10}}={}$\kotae{$\dfrac{\sqrt{10}}{10}$}
 \end{kai}
@@ -2152,7 +2255,7 @@ $\dfrac\pi2<\theta<\pi$（第2象限）では $\cos\theta<0$ だから\quad $\co
 \hspace*{1.5em}$=2\sin\theta\cos^2\theta+(1-2\sin^2\theta)\sin\theta$\\
 \hspace*{1.5em}$\cos^2\theta=1-\sin^2\theta$ を代入して\\
 \hspace*{1.5em}$=2\sin\theta(1-\sin^2\theta)+\sin\theta-2\sin^3\theta=2\sin\theta-2\sin^3\theta+\sin\theta-2\sin^3\theta$\\
-\hspace*{1.5em}$={}$\kotae{$3\sin\theta-4\sin^3\theta$}\\[2pt]
+\hspace*{1.5em}$={}$\kotae{$3\sin\theta-4\sin^3\theta$}\\[10pt]
 (2)\ $\sin3\theta=3\cdot\dfrac13-4\cdot\left(\dfrac13\right)^3=1-\dfrac4{27}={}$\kotae{$\dfrac{23}{27}$}
 \end{kai}
 
@@ -2165,7 +2268,7 @@ $\dfrac\pi2<\theta<\pi$（第2象限）では $\cos\theta<0$ だから\quad $\co
 \end{steps}
 (1)\ \point{$\sin\alpha\cos\beta=\dfrac12\{\sin(\alpha+\beta)+\sin(\alpha-\beta)\}$}\\
 \kousiki[定理]{$\sin\alpha\cos\beta=\dfrac12\{\sin(\alpha+\beta)+\sin(\alpha-\beta)\}$，\quad $\cos A+\cos B=2\cos\dfrac{A+B}2\cos\dfrac{A-B}2$}
-\hspace*{1.5em}$\sin75^\circ\cos15^\circ=\dfrac12\{\sin90^\circ+\sin60^\circ\}=\dfrac12\left(1+\dfrac{\sqrt3}2\right)={}$\kotae{$\dfrac{2+\sqrt3}{4}$}\\[2pt]
+\hspace*{1.5em}$\sin75^\circ\cos15^\circ=\dfrac12\{\sin90^\circ+\sin60^\circ\}=\dfrac12\left(1+\dfrac{\sqrt3}2\right)={}$\kotae{$\dfrac{2+\sqrt3}{4}$}\\[10pt]
 (2)\ \point{$\cos A+\cos B=2\cos\dfrac{A+B}2\cos\dfrac{A-B}2$}\\
 \hspace*{1.5em}$\cos75^\circ+\cos15^\circ=2\cos\dfrac{75^\circ+15^\circ}2\cos\dfrac{75^\circ-15^\circ}2=2\cos45^\circ\cos30^\circ$\\
 \hspace*{1.5em}$=2\cdot\dfrac{\sqrt2}2\cdot\dfrac{\sqrt3}2={}$\kotae{$\dfrac{\sqrt6}{2}$}
@@ -2190,12 +2293,14 @@ $\dfrac\pi2<\theta<\pi$（第2象限）では $\cos\theta<0$ だから\quad $\co
 \end{center}
 \hspace*{1.5em}$\tan(\alpha-\beta)=\dfrac{\tan\alpha-\tan\beta}{1+\tan\alpha\tan\beta}=\dfrac{3-\frac12}{1+3\cdot\frac12}=\dfrac{\frac52}{\frac52}=1$\\
 \kousiki[定理]{$\tan(\alpha-\beta)=\dfrac{\tan\alpha-\tan\beta}{1+\tan\alpha\tan\beta}$}
-\hspace*{1.5em}$0<\alpha-\beta<\dfrac\pi2$ だから\quad $\theta=\alpha-\beta={}$\kotae{$45^\circ$\quad $\left(\dfrac\pi4\right)$}\\[2pt]
+\hspace*{1.5em}$0<\alpha-\beta<\dfrac\pi2$ だから\quad $\theta=\alpha-\beta={}$\kotae{$45^\circ$\quad $\left(\dfrac\pi4\right)$}\\[10pt]
 (2)\ 求める直線の傾きを $m$ とする．$y=2x$ とのなす角が $45^\circ$ だから\\
 \hspace*{1.5em}$\left|\dfrac{m-2}{1+2m}\right|=\tan45^\circ=1$\quad （$1+2m\neq0$）\\
 \hspace*{1.5em}$m-2=1+2m$ のとき $m=-3$．\quad $m-2=-(1+2m)$ のとき $3m=1$，$m=\dfrac13$．\\
-\hspace*{1.5em}よって\quad \kotae{$y=-3x$，\quad $y=\dfrac13x$}\\
-\hspace*{1.5em}（$y=2x$ を $\pm45^\circ$ 回転させた2本がある．）
+\hspace*{1.5em}よって\quad \kotae{$y=-3x$，\quad $y=\dfrac13x$}
+\begin{hosoku}
+（$y=2x$ を $\pm45^\circ$ 回転させた2本がある．）
+\end{hosoku}
 \begin{center}
 \begin{tikzpicture}[x=10mm,y=10mm]
 \ax{-2}{2}{-2}{2.6}
@@ -2233,10 +2338,12 @@ $\dfrac\pi2<\theta<\pi$（第2象限）では $\cos\theta<0$ だから\quad $\co
 \node[below] at (current bounding box.south){\scriptsize (2)};
 \end{tikzpicture}
 \end{center}
-\hspace*{1.5em}$\cos\alpha=\dfrac{\sqrt3}2$，$\sin\alpha=\dfrac12$ より $\alpha=\dfrac\pi6$．\quad $\sqrt3\sin\theta+\cos\theta={}$\kotae{$2\sin\left(\theta+\dfrac\pi6\right)$}\\[2pt]
+\hspace*{1.5em}$\cos\alpha=\dfrac{\sqrt3}2$，$\sin\alpha=\dfrac12$ より $\alpha=\dfrac\pi6$．\quad $\sqrt3\sin\theta+\cos\theta={}$\kotae{$2\sin\left(\theta+\dfrac\pi6\right)$}\\[10pt]
 (2)\ $a=1$，$b=-1$．$r=\sqrt{1+1}=\sqrt2$．\\
-\hspace*{1.5em}$\cos\alpha=\dfrac1{\sqrt2}$，$\sin\alpha=-\dfrac1{\sqrt2}$ より $\alpha=-\dfrac\pi4$．\quad $\sin\theta-\cos\theta={}$\kotae{$\sqrt2\sin\left(\theta-\dfrac\pi4\right)$}\\[2pt]
+\hspace*{1.5em}$\cos\alpha=\dfrac1{\sqrt2}$，$\sin\alpha=-\dfrac1{\sqrt2}$ より $\alpha=-\dfrac\pi4$．\quad $\sin\theta-\cos\theta={}$\kotae{$\sqrt2\sin\left(\theta-\dfrac\pi4\right)$}
+\begin{hosoku}
 （検算：加法定理で展開すると，たとえば(1)は $2\left(\sin\theta\cdot\dfrac{\sqrt3}2+\cos\theta\cdot\dfrac12\right)$ でもとの式にもどる．）
+\end{hosoku}
 \end{kai}
 
 \ans{60}{三角関数の合成（Ⅱ）}
@@ -2255,7 +2362,9 @@ $0\leqq\theta\leqq\pi$ より\quad $\dfrac\pi3\leqq\theta+\dfrac\pi3\leqq\dfrac4
 \draw[->] (-1.35,0)--(1.4,0) node[right]{\tiny $x$}; \draw[->] (0,-1.35)--(0,1.4) node[above]{\tiny $y$}; \draw[gray] (0,0) circle (1); \node[below left] at (0,0){\tiny O};\draw[] (0.000,0.000)--(0.000,1.000);\fill (0.000,1.000) circle (1.4pt);\node[above right] at (0.000,1.000){\scriptsize 最大};\draw[] (0.000,0.000)--(-0.500,-0.866);\fill (-0.500,-0.866) circle (1.4pt);\node[below left] at (-0.500,-0.866){\scriptsize 最小};\draw[line width=2.5pt,blue!50] (60:1) arc (60:240:1); \fill (60:1) circle (1.4pt); \node[right] at (60:1){\tiny $\frac\pi3$}; \node[left] at (240:1.05){\tiny $\frac43\pi$};\node[below] at (current bounding box.south){\scriptsize $\theta+\frac\pi3$ の動く範囲（太線）};
 \end{tikzpicture}
 \end{center}
-\hspace*{1.5em}（左端 $\dfrac\pi3$ での値は $\dfrac{\sqrt3}2$ で，右端の方が小さい．）\\[2pt]
+\begin{hosoku}
+（左端 $\dfrac\pi3$ での値は $\dfrac{\sqrt3}2$ で，右端の方が小さい．）
+\end{hosoku}
 最大値 $2\cdot1={}$\kotae{$2$}\quad（$\theta+\dfrac\pi3=\dfrac\pi2$ より $\theta=\dfrac\pi6$）\\
 最小値 $2\cdot\left(-\dfrac{\sqrt3}2\right)={}$\kotae{$-\sqrt3$}\quad（$\theta+\dfrac\pi3=\dfrac43\pi$ より $\theta=\pi$）
 \end{kai}
@@ -2272,7 +2381,7 @@ $0\leqq\theta\leqq\pi$ より\quad $\dfrac\pi3\leqq\theta+\dfrac\pi3\leqq\dfrac4
 \hspace*{1.5em}$\sin^2\theta=\dfrac{1-\cos2\theta}2$，\quad $2\sin\theta\cos\theta=\sin2\theta$，\quad $\cos^2\theta=\dfrac{1+\cos2\theta}2$ を代入して\\
 \kousiki[定理]{$\sin^2\theta=\dfrac{1-\cos2\theta}2$，\quad $\cos^2\theta=\dfrac{1+\cos2\theta}2$，\quad $2\sin\theta\cos\theta=\sin2\theta$}
 \hspace*{1.5em}$y=\dfrac{1-\cos2\theta}2+\sin2\theta+\dfrac{3(1+\cos2\theta)}2=\sin2\theta+\dfrac{-1+3}2\cos2\theta+\dfrac{1+3}2$\\
-\hspace*{1.5em}$={}$\kotae{$\sin2\theta+\cos2\theta+2$}\\[2pt]
+\hspace*{1.5em}$={}$\kotae{$\sin2\theta+\cos2\theta+2$}\\[10pt]
 (2)\ $\sin2\theta+\cos2\theta=\sqrt2\sin\left(2\theta+\dfrac\pi4\right)$ と合成して\quad $y=\sqrt2\sin\left(2\theta+\dfrac\pi4\right)+2$\\
 \hspace*{1.5em}$0\leqq\theta\leqq\dfrac\pi2$ より $\dfrac\pi4\leqq2\theta+\dfrac\pi4\leqq\dfrac54\pi$．この範囲で\quad $-\dfrac{\sqrt2}2\leqq\sin\left(2\theta+\dfrac\pi4\right)\leqq1$\\[2pt]
 \begin{center}
@@ -2293,11 +2402,13 @@ $0\leqq\theta\leqq\pi$ より\quad $\dfrac\pi3\leqq\theta+\dfrac\pi3\leqq\dfrac4
 \textbf{3}\ 角の範囲を求めて方程式を解く
 \end{steps}
 (1)\ $y=2\sin2\left(\theta-\dfrac\pi6\right)$．$\sin$ の周期は $2\pi$ なので，$2\theta$ の係数2で割って周期は\quad $\dfrac{2\pi}2=\pi$\\
-\hspace*{1.5em}$-1\leqq\sin\left(2\theta-\dfrac\pi3\right)\leqq1$ より\quad 最大値 \kotae{$2$}，\quad 最小値 \kotae{$-2$}\\[2pt]
+\hspace*{1.5em}$-1\leqq\sin\left(2\theta-\dfrac\pi3\right)\leqq1$ より\quad 最大値 \kotae{$2$}，\quad 最小値 \kotae{$-2$}\\[10pt]
 (2)\ \point{$2\theta-\dfrac\pi3=2\left(\theta-\dfrac\pi6\right)$ と $\theta$ の係数でくくる}\\
 \hspace*{1.5em}$y=2\sin2\left(\theta-\dfrac\pi6\right)$ は，$y=2\sin2\theta$ の $\theta$ を $\theta-\dfrac\pi6$ におきかえたもの．\\
-\hspace*{1.5em}よって，\kotae{$\theta$ 軸方向に $\dfrac\pi6$ だけ平行移動}したもの\\
-\hspace*{1.5em}\point{$\dfrac\pi3$ だけ移動ではない}\\[2pt]
+\hspace*{1.5em}よって，\kotae{$\theta$ 軸方向に $\dfrac\pi6$ だけ平行移動}したもの
+\begin{hosoku}
+\point{$\dfrac\pi3$ だけ移動ではない}
+\end{hosoku}
 \begin{center}
 \begin{tikzpicture}[x=10mm,y=7mm]
 \ax{-0.7}{3.6}{-2.6}{2.8}
@@ -2313,6 +2424,7 @@ $0\leqq\theta\leqq\pi$ より\quad $\dfrac\pi3\leqq\theta+\dfrac\pi3\leqq\dfrac4
 \node[below] at (current bounding box.south){\scriptsize 点線：$y=2\sin2\theta$，実線：$y=2\sin\left(2\theta-\frac\pi3\right)$};
 \end{tikzpicture}
 \end{center}
+\vspace{8pt}
 (3)\ $0\leqq\theta<\pi$ より\quad $-\dfrac\pi3\leqq2\theta-\dfrac\pi3<\dfrac53\pi$\\
 \hspace*{1.5em}この範囲で $\sin\left(2\theta-\dfrac\pi3\right)=0$ となるのは\quad $2\theta-\dfrac\pi3=0,\ \pi$\\
 \hspace*{1.5em}よって\quad \kotae{$\theta=\dfrac\pi6,\ \dfrac23\pi$}
@@ -2336,10 +2448,13 @@ $0\leqq\theta\leqq\pi$ より\quad $\dfrac\pi3\leqq\theta+\dfrac\pi3\leqq\dfrac4
 \draw[->] (-1.35,0)--(1.4,0) node[right]{\tiny $x$}; \draw[->] (0,-1.35)--(0,1.4) node[above]{\tiny $y$}; \draw[gray] (0,0) circle (1); \node[below left] at (0,0){\tiny O};\draw[] (0.000,0.000)--(0.866,0.500);\fill (0.866,0.500) circle (1.4pt);\node[right] at (0.866,0.500){\scriptsize $\frac\pi6$};\draw[] (0.000,0.000)--(-0.866,0.500);\fill (-0.866,0.500) circle (1.4pt);\node[left] at (-0.866,0.500){\scriptsize $\frac56\pi$};\draw[] (0.000,0.000)--(0.000,1.000);\fill (0.000,1.000) circle (1.4pt);\node[above right] at (0.000,1.000){\scriptsize $\frac\pi2$};\draw[dashed,red!70!black] (-1.3,0.5)--(1.3,0.5);\node[below] at (current bounding box.south){\scriptsize $\sin\theta=\frac12,\ 1$};
 \end{tikzpicture}
 \end{center}
+\vspace{8pt}
 (2)\ $\sin\theta-\cos\theta>0$．合成して\quad $\sqrt2\sin\left(\theta-\dfrac\pi4\right)>0$\\
 \hspace*{1.5em}$0\leqq\theta<2\pi$ より $-\dfrac\pi4\leqq\theta-\dfrac\pi4<\dfrac74\pi$．この範囲で $\sin>0$ となるのは\quad $0<\theta-\dfrac\pi4<\pi$\\
-\hspace*{1.5em}よって\quad \kotae{$\dfrac\pi4<\theta<\dfrac54\pi$}\\
-\hspace*{1.5em}（単位円で，直線 $y=x$ より上側にある部分と考えてもよい．）
+\hspace*{1.5em}よって\quad \kotae{$\dfrac\pi4<\theta<\dfrac54\pi$}
+\begin{hosoku}
+（単位円で，直線 $y=x$ より上側にある部分と考えてもよい．）
+\end{hosoku}
 \begin{center}
 \begin{tikzpicture}[scale=1,x=14mm,y=14mm]
 \draw[->] (-1.35,0)--(1.4,0) node[right]{\tiny $x$}; \draw[->] (0,-1.35)--(0,1.4) node[above]{\tiny $y$}; \draw[gray] (0,0) circle (1); \node[below left] at (0,0){\tiny O};\draw[] (0.000,0.000)--(0.707,0.707);\fill (0.707,0.707) circle (1.4pt);\node[right] at (0.707,0.707){\scriptsize $\frac\pi4$};\draw[] (0.000,0.000)--(-0.707,-0.707);\fill (-0.707,-0.707) circle (1.4pt);\node[left] at (-0.707,-0.707){\scriptsize $\frac54\pi$};\draw[line width=2.5pt,blue!50] (45:1) arc (45:225:1); \draw[dashed,red!70!black] (-1.2,-1.2)--(1.2,1.2);\node[below] at (current bounding box.south){\scriptsize $\sin\theta>\cos\theta$ の部分（太線）};
@@ -2359,9 +2474,9 @@ $0\leqq\theta\leqq\pi$ より\quad $\dfrac\pi3\leqq\theta+\dfrac\pi3\leqq\dfrac4
 (1)\ (i)\ $8^{\frac23}=(2^3)^{\frac23}=2^2=4$\\
 \kousiki[定義]{$a^{\frac mn}=\sqrt[n]{a^m}$，\quad $a^{-n}=\dfrac1{a^n}$\quad（$a>0$）}
 \hspace*{1.5em}(ii)\ $27^{-\frac13}=(3^3)^{-\frac13}=3^{-1}={}$\kotae{$\dfrac13$}\\
-\hspace*{1.5em}(iii)\ $\sqrt[3]4\times\sqrt[3]{16}=\sqrt[3]{64}=\sqrt[3]{4^3}={}$\kotae{$4$}\\[2pt]
+\hspace*{1.5em}(iii)\ $\sqrt[3]4\times\sqrt[3]{16}=\sqrt[3]{64}=\sqrt[3]{4^3}={}$\kotae{$4$}\\[10pt]
 (2)\ $\sqrt a=a^{\frac12}$，$\sqrt[4]{a^3}=a^{\frac34}$，$\sqrt[4]a=a^{\frac14}$ だから\\
-\hspace*{1.5em}$a^{\frac12}\times a^{\frac34}\div a^{\frac14}=a^{\frac12+\frac34-\frac14}=a^1={}$\kotae{$a$}\\[2pt]
+\hspace*{1.5em}$a^{\frac12}\times a^{\frac34}\div a^{\frac14}=a^{\frac12+\frac34-\frac14}=a^1={}$\kotae{$a$}\\[10pt]
 (3)\ \point{2乗・3乗して整理}．$x^{\frac12}\cdot x^{-\frac12}=1$ に注意する．\\
 \hspace*{1.5em}$\left(x^{\frac12}+x^{-\frac12}\right)^2=x+2+x^{-1}$ より\quad $x+x^{-1}=3^2-2=7$\\[2pt]
 \hspace*{1.5em}$\left(x^{\frac12}+x^{-\frac12}\right)^3=x^{\frac32}+3x^{\frac12}+3x^{-\frac12}+x^{-\frac32}$ より\\
@@ -2377,7 +2492,7 @@ $0\leqq\theta\leqq\pi$ より\quad $\dfrac\pi3\leqq\theta+\dfrac\pi3\leqq\dfrac4
 \end{steps}
 (1)\ $y-3=2^{x-1}$ と変形すると，$y=2^x$ の $x$ を $x-1$，$y$ を $y-3$ におきかえた形．\\
 \hspace*{1.5em}よって\quad $x$ 軸方向に1，$y$ 軸方向に3だけ平行移動したもの\\
-\hspace*{1.5em}$y=2^x$ の漸近線は $x$ 軸（$y=0$）なので，移動後の漸近線は\quad 直線 \kotae{$y=3$}\\[2pt]
+\hspace*{1.5em}$y=2^x$ の漸近線は $x$ 軸（$y=0$）なので，移動後の漸近線は\quad 直線 \kotae{$y=3$}\\[10pt]
 (2)\ \point{底を2にそろえる}\\
 \hspace*{1.5em}$\sqrt[3]2=2^{\frac13}$，\quad $\sqrt[4]4=4^{\frac14}=2^{\frac24}=2^{\frac12}$，\quad $\sqrt[5]8=8^{\frac15}=2^{\frac35}$\\
 \hspace*{1.5em}指数を通分して比べると\quad $\dfrac13=\dfrac{10}{30}$，$\dfrac12=\dfrac{15}{30}$，$\dfrac35=\dfrac{18}{30}$\\
@@ -2393,7 +2508,7 @@ $0\leqq\theta\leqq\pi$ より\quad $\dfrac\pi3\leqq\theta+\dfrac\pi3\leqq\dfrac4
 \end{steps}
 (1)\ $8=2^3$ だから $8^{x-1}=(2^3)^{x-1}=2^{3x-3}$．\\
 \kousiki[性質]{$a>0,\ a\neq1$ のとき\quad $a^p=a^q\iff p=q$}
-\hspace*{1.5em}$2^{x+1}=2^{3x-3}$ より $x+1=3x-3$，\quad $2x=4$，\quad \kotae{$x=2$}\\[2pt]
+\hspace*{1.5em}$2^{x+1}=2^{3x-3}$ より $x+1=3x-3$，\quad $2x=4$，\quad \kotae{$x=2$}\\[10pt]
 (2)\ $9=3^2$，$\dfrac1{27}=3^{-3}$ だから\quad $3^{2x}=3^{-3}$\\
 \hspace*{1.5em}$2x=-3$ より\quad \kotae{$x=-\dfrac32$}
 \end{kai}
@@ -2408,7 +2523,7 @@ $0\leqq\theta\leqq\pi$ より\quad $\dfrac\pi3\leqq\theta+\dfrac\pi3\leqq\dfrac4
 \end{steps}
 (1)\ $4^x=(2^2)^x=(2^x)^2$．$t=2^x$（$t>0$）とおくと\\
 \hspace*{1.5em}$t^2-3t-4=0$，\quad $(t-4)(t+1)=0$．$t>0$ より $t=4$．\\
-\hspace*{1.5em}$2^x=4=2^2$ より\quad \kotae{$x=2$}\\[2pt]
+\hspace*{1.5em}$2^x=4=2^2$ より\quad \kotae{$x=2$}\\[10pt]
 (2)\ $9^x=(3^x)^2$，$3^{x+1}=3\cdot3^x$．$t=3^x$（$t>0$）とおくと\\
 \hspace*{1.5em}$t^2+3t-18=0$，\quad $(t+6)(t-3)=0$．$t>0$ より $t=3$．\\
 \hspace*{1.5em}$3^x=3$ より\quad \kotae{$x=1$}
@@ -2425,9 +2540,14 @@ $0\leqq\theta\leqq\pi$ より\quad $\dfrac\pi3\leqq\theta+\dfrac\pi3\leqq\dfrac4
 (1)\ $\left(\dfrac12\right)^x=2^{-x}$，$8=2^3$ だから\quad $2^{-x}>2^3$\\
 \hspace*{1.5em}底 $2>1$ だから $-x>3$，\quad \kotae{$x<-3$}\\
 \kousiki[性質]{$a>1$ のとき $a^p>a^q\iff p>q$，\quad $0<a<1$ のとき $a^p>a^q\iff p<q$}
-\hspace*{1.5em}（底を $\dfrac12$ にそろえると $\left(\dfrac12\right)^x>\left(\dfrac12\right)^{-3}$，底 $<1$ なので $x<-3$ となり同じ．）\\[2pt]
-(2)\ $t=2^x$（$t>0$）とおくと\quad $t^2-6t+8<0$，\quad $(t-2)(t-4)<0$，\quad \kotae{$2<t<4$}\\
-\hspace*{1.5em}（これは $t>0$ をみたす．）\quad $2^1<2^x<2^2$．底 $2>1$ だから\quad $1<x<2$
+\begin{hosoku}
+（底を $\dfrac12$ にそろえると $\left(\dfrac12\right)^x>\left(\dfrac12\right)^{-3}$，底 $<1$ なので $x<-3$ となり同じ．）
+\end{hosoku}
+\vspace{8pt}
+(2)\ $t=2^x$（$t>0$）とおくと\quad $t^2-6t+8<0$，\quad $(t-2)(t-4)<0$，\quad \kotae{$2<t<4$}
+\begin{hosoku}
+（これは $t>0$ をみたす．）\quad $2^1<2^x<2^2$．底 $2>1$ だから\quad $1<x<2$
+\end{hosoku}
 \end{kai}
 
 \ans{69}{対数の計算（Ⅰ）}
@@ -2439,7 +2559,8 @@ $0\leqq\theta\leqq\pi$ より\quad $\dfrac\pi3\leqq\theta+\dfrac\pi3\leqq\dfrac4
 \end{steps}
 (1)\ $\log_248-\log_23=\log_2\dfrac{48}3=\log_216=\log_22^4={}$\kotae{$4$}\\[2pt]
 \kousiki[定理]{$\log_aM+\log_aN=\log_aMN$，\quad $\log_aM-\log_aN=\log_a\dfrac MN$，\quad $k\log_aM=\log_aM^k$}
-(2)\ $\sqrt{27}=(3^3)^{\frac12}=3^{\frac32}$ だから\quad $\log_3\sqrt{27}=\log_33^{\frac32}={}$\kotae{$\dfrac32$}\\[2pt]
+\vspace{8pt}
+(2)\ $\sqrt{27}=(3^3)^{\frac12}=3^{\frac32}$ だから\quad $\log_3\sqrt{27}=\log_33^{\frac32}={}$\kotae{$\dfrac32$}\\[10pt]
 (3)\ $2\log_{10}5=\log_{10}5^2=\log_{10}25$ だから\\
 \hspace*{1.5em}$2\log_{10}5+\log_{10}4=\log_{10}(25\times4)=\log_{10}100={}$\kotae{$2$}
 \end{kai}
@@ -2453,9 +2574,12 @@ $0\leqq\theta\leqq\pi$ より\quad $\dfrac\pi3\leqq\theta+\dfrac\pi3\leqq\dfrac4
 \end{steps}
 (1)\ 底を2にそろえて\quad $\log_48=\dfrac{\log_28}{\log_24}={}$\kotae{$\dfrac{3}{2}$}\\
 \kousiki[定理]{底の変換公式\quad $\log_ab=\dfrac{\log_cb}{\log_ca}$}
-\hspace*{1.5em}（確認：$4^{\frac32}=(2^2)^{\frac32}=2^3=8$）\\[2pt]
+\begin{hosoku}
+（確認：$4^{\frac32}=(2^2)^{\frac32}=2^3=8$）
+\end{hosoku}
+\vspace{8pt}
 (2)\ $\log_29=\log_23^2=2\log_23$，\quad $\log_38=3\log_32=3\cdot\dfrac{\log_22}{\log_23}=\dfrac3{\log_23}$\\
-\hspace*{1.5em}よって\quad $\log_29\cdot\log_38=2\log_23\cdot\dfrac3{\log_23}={}$\kotae{$6$}\\[2pt]
+\hspace*{1.5em}よって\quad $\log_29\cdot\log_38=2\log_23\cdot\dfrac3{\log_23}={}$\kotae{$6$}\\[10pt]
 (3)\ $\log_35=p$ とおくと，対数の定義より $3^p=5$．よって\quad $3^{\log_35}={}$\kotae{$5$}
 \end{kai}
 
@@ -2467,8 +2591,11 @@ $0\leqq\theta\leqq\pi$ より\quad $\dfrac\pi3\leqq\theta+\dfrac\pi3\leqq\dfrac4
 \textbf{2}\ 底をそろえて真数を比べる
 \end{steps}
 (1)\ $y-2=\log_2(x-1)$ と変形すると，$y=\log_2x$ の $x$ を $x-1$，$y$ を $y-2$ におきかえた形．\\
-\hspace*{1.5em}\kotae{$x$ 軸方向に1，$y$ 軸方向に2だけ平行移動}したもの\\
-\hspace*{1.5em}（$y=\log_2x$ の漸近線は $y$ 軸なので，移動後の漸近線は直線 $x=1$）\\[2pt]
+\hspace*{1.5em}\kotae{$x$ 軸方向に1，$y$ 軸方向に2だけ平行移動}したもの
+\begin{hosoku}
+（$y=\log_2x$ の漸近線は $y$ 軸なので，移動後の漸近線は直線 $x=1$）
+\end{hosoku}
+\vspace{8pt}
 (2)\ 底を2にそろえる．\\
 \hspace*{1.5em}$2=2\log_22=\log_24$，\quad $\log_430=\dfrac{\log_230}{\log_24}=\dfrac{\log_230}{2}=\log_230^{\frac12}=\log_2\sqrt{30}$\\
 \hspace*{1.5em}真数を比べると $4<5<\sqrt{30}$（$\sqrt{25}<\sqrt{30}$）．底 $2>1$ だから\\
@@ -2487,8 +2614,10 @@ $0\leqq\theta\leqq\pi$ より\quad $\dfrac\pi3\leqq\theta+\dfrac\pi3\leqq\dfrac4
 \kousiki[定義]{真数条件：$\log_aM$ では $M>0$}
 左辺をまとめて $\log_2(x+1)(x-1)=3$．$3=\log_28$ だから\\
 \hspace*{1.5em}$\log_2(x^2-1)=\log_28$，\quad $x^2-1=8$，\quad $x^2=9$，\quad $x=\pm3$\\
-$x>1$ より\quad \kotae{$x=3$}\\
+$x>1$ より\quad \kotae{$x=3$}
+\begin{hosoku}
 \point{$x=-3$ は $x^2-1=8$ をみたすが，もとの式の真数が負になるので不適}
+\end{hosoku}
 \end{kai}
 
 \ans{73}{対数方程式（Ⅱ）}
@@ -2503,8 +2632,10 @@ $x>1$ より\quad \kotae{$x=3$}\\
 $\log_2x^3=3\log_2x$ だから，$t=\log_2x$ とおくと\\
 \hspace*{1.5em}$t^2-3t+2=0$，\quad $(t-1)(t-2)=0$，\quad $t=1,\ 2$\\
 $\log_2x=1$ より $x=2$，\quad $\log_2x=2$ より $x=4$．どちらも $x>0$ をみたす．\\[2pt]
-よって\quad \kotae{$x=2,\ 4$}\\
+よって\quad \kotae{$x=2,\ 4$}
+\begin{hosoku}
 \point{$(\log_2x)^2$ と $\log_2x^2$ は別物．$(\log_2x)^2\neq2\log_2x$}
+\end{hosoku}
 \end{kai}
 
 \ans{74}{対数不等式}
@@ -2518,7 +2649,7 @@ $\log_2x=1$ より $x=2$，\quad $\log_2x=2$ より $x=4$．どちらも $x>0$ �
 (1)\ 真数条件：$x-1>0$ より $x>1$．\\
 \hspace*{1.5em}$-2=-2\log_{\frac12}\dfrac12=\log_{\frac12}\left(\dfrac12\right)^{-2}=\log_{\frac12}4$ だから\quad $\log_{\frac12}(x-1)>\log_{\frac12}4$\\
 \hspace*{1.5em}底 $\dfrac12<1$ だから，真数の大小は逆になり\quad $x-1<4$，\quad $x<5$\\
-\hspace*{1.5em}真数条件と合わせて\quad \kotae{$1<x<5$}\\[2pt]
+\hspace*{1.5em}真数条件と合わせて\quad \kotae{$1<x<5$}\\[10pt]
 (2)\ 真数条件：$x>0$ かつ $x-2>0$ より $x>2$．\\
 \hspace*{1.5em}$\log_2x(x-2)\leqq\log_28$．底 $2>1$ だから\quad $x(x-2)\leqq8$\\
 \hspace*{1.5em}$x^2-2x-8\leqq0$，\quad $(x+2)(x-4)\leqq0$，\quad $-2\leqq x\leqq4$\\
@@ -2535,7 +2666,7 @@ $\log_2x=1$ より $x=2$，\quad $\log_2x=2$ より $x=4$．どちらも $x>0$ �
 \end{steps}
 (1)\ $\log_{10}2^{50}=50\log_{10}2=50\times0.3010=15.05$\\
 \hspace*{1.5em}$15<15.05<16$ より $10^{15}<2^{50}<10^{16}$．\\
-\hspace*{1.5em}$10^{15}$ は16桁の最小の数なので，$2^{50}$ は\quad \kotae{16桁}\\[2pt]
+\hspace*{1.5em}$10^{15}$ は16桁の最小の数なので，$2^{50}$ は\quad \kotae{16桁}\\[10pt]
 (2)\ $2^{50}=10^{15.05}=10^{0.05}\times10^{15}$．最高位の数字は $10^{0.05}$ の整数部分．\\
 \hspace*{1.5em}$\log_{10}1=0<0.05<0.3010=\log_{10}2$ より\quad $1<10^{0.05}<2$\\
 \hspace*{1.5em}よって $2^{50}=1.\cdots\times10^{15}$ となり，最高位の数字は\quad \kotae{1}
@@ -2567,7 +2698,7 @@ $\left(\dfrac13\right)^n<10^{-10}$ の両辺の常用対数をとって\\
 (1)\ $4^x=(2^x)^2$，$2^{x+2}=4\cdot2^x$．$t=2^x$ とおくと，$0\leqq x\leqq2$ より $2^0\leqq t\leqq2^2$，すなわち\quad $1\leqq t\leqq4$\\
 \hspace*{1.5em}$y=t^2-4t+5=(t-2)^2+1$\\
 \hspace*{1.5em}$1\leqq t\leqq4$ で，$t=2$ のとき最小，軸から遠い $t=4$ のとき最大（$t=1$ のとき $y=2$）．\\
-\hspace*{1.5em}最大値 \kotae{$5$}（$t=4$ より $x=2$），\quad 最小値 \kotae{$1$}（$t=2$ より $x=1$）\\[2pt]
+\hspace*{1.5em}最大値 \kotae{$5$}（$t=4$ より $x=2$），\quad 最小値 \kotae{$1$}（$t=2$ より $x=1$）\\[10pt]
 (2)\ $\log_2x^2=2\log_2x$．$t=\log_2x$ とおくと，$1\leqq x\leqq8$ より $\log_21\leqq t\leqq\log_28$，すなわち\quad $0\leqq t\leqq3$\\
 \hspace*{1.5em}$y=t^2-2t=(t-1)^2-1$\\
 \hspace*{1.5em}$0\leqq t\leqq3$ で，$t=1$ のとき最小，$t=3$ のとき最大（$t=0$ のとき $y=0$）．\\
@@ -2581,7 +2712,9 @@ $\left(\dfrac13\right)^n<10^{-10}$ の両辺の常用対数をとって\\
 \textbf{1}\ 累乗根の指数の最小公倍数乗をする\\
 \textbf{2}\ 整数どうしで比べる（正の数なので大小は変わらない）
 \end{steps}
-\point{6乗して比べる}\\
+\begin{hosoku}
+\point{6乗して比べる}
+\end{hosoku}
 \hspace*{1.5em}$(\sqrt2)^6=(2^{\frac12})^6=2^3=8$\\
 \hspace*{1.5em}$(\sqrt[3]3)^6=(3^{\frac13})^6=3^2=9$\\
 \hspace*{1.5em}$(\sqrt[6]6)^6=6$\\
@@ -2596,10 +2729,14 @@ $6<8<9$ で，3数はすべて正だから\quad \kotae{$\sqrt[6]6<\sqrt2<\sqrt[3
 \textbf{2}\ $\dfrac32$ を同じ底の対数で表して，それぞれ比べる
 \end{steps}
 $\dfrac32=\dfrac12\log_28=\log_2\sqrt8$，\quad $\dfrac32=\dfrac12\log_327=\log_3\sqrt{27}$ と表せる．\\[2pt]
-$\log_23-\dfrac32=\log_23-\dfrac12\log_28=\dfrac12(2\log_23-\log_28)=\dfrac12(\log_29-\log_28)>0$\\
-\hspace*{1.5em}（底 $2>1$ で $9>8$）．よって\quad $\log_23>\dfrac32$\\[2pt]
-$\log_34-\dfrac32=\dfrac12(\log_316-\log_327)<0$\\
-\hspace*{1.5em}（底 $3>1$ で $16<27$）．よって\quad $\log_34<\dfrac32$\\[2pt]
+$\log_23-\dfrac32=\log_23-\dfrac12\log_28=\dfrac12(2\log_23-\log_28)=\dfrac12(\log_29-\log_28)>0$
+\begin{hosoku}
+（底 $2>1$ で $9>8$）．よって\quad $\log_23>\dfrac32$
+\end{hosoku}
+$\log_34-\dfrac32=\dfrac12(\log_316-\log_327)<0$
+\begin{hosoku}
+（底 $3>1$ で $16<27$）．よって\quad $\log_34<\dfrac32$
+\end{hosoku}
 したがって\quad \kotae{$\log_34<\dfrac32<\log_23$}
 \end{kai}
 
@@ -2614,8 +2751,10 @@ $2^{10}=1024>1000=10^3$ の両辺の常用対数をとって\\
 \hspace*{1.5em}$\log_{10}2^{10}>\log_{10}10^3$，\quad $10\log_{10}2>3$，\quad $\log_{10}2>0.3$\\[2pt]
 $2^3=8<10$ の両辺の常用対数をとって\\
 \hspace*{1.5em}$\log_{10}2^3<\log_{10}10$，\quad $3\log_{10}2<1$，\quad $\log_{10}2<\dfrac13$\\[2pt]
-よって\quad \kotae{$0.3<\log_{10}2<\dfrac13$}\\
+よって\quad \kotae{$0.3<\log_{10}2<\dfrac13$}
+\begin{hosoku}
 （実際の値 $\log_{10}2=0.3010\cdots$ はこの範囲にある．）
+\end{hosoku}
 \end{kai}
 
 \shouans{第6章}{微分法と積分法}
@@ -2628,10 +2767,12 @@ $2^3=8<10$ の両辺の常用対数をとって\\
 \textbf{3}\ 代入する
 \end{steps}
 (1)\ $x\neq2$ では $\dfrac{x^2-4}{x-2}=\dfrac{(x+2)(x-2)}{x-2}=x+2$ だから\\
-\hspace*{1.5em}$\displaystyle\lim_{x\to2}\frac{x^2-4}{x-2}=\lim_{x\to2}(x+2)={}$\kotae{$4$}\\[2pt]
+\hspace*{1.5em}$\displaystyle\lim_{x\to2}\frac{x^2-4}{x-2}=\lim_{x\to2}(x+2)={}$\kotae{$4$}\\[10pt]
 (2)\ $x^3-1=(x-1)(x^2+x+1)$，$x^2-1=(x-1)(x+1)$ だから\\
-\hspace*{1.5em}$\displaystyle\lim_{x\to1}\frac{x^3-1}{x^2-1}=\lim_{x\to1}\frac{(x-1)(x^2+x+1)}{(x-1)(x+1)}=\lim_{x\to1}\frac{x^2+x+1}{x+1}={}$\kotae{$\frac32$}\\
+\hspace*{1.5em}$\displaystyle\lim_{x\to1}\frac{x^3-1}{x^2-1}=\lim_{x\to1}\frac{(x-1)(x^2+x+1)}{(x-1)(x+1)}=\lim_{x\to1}\frac{x^2+x+1}{x+1}={}$\kotae{$\frac32$}
+\begin{hosoku}
 \point{$x\to1$ では $x\neq1$ なので，$x-1$ で約分してよい}
+\end{hosoku}
 \end{kai}
 
 \ans{82}{極限（Ⅱ）}
@@ -2642,13 +2783,17 @@ $2^3=8<10$ の両辺の常用対数をとって\\
 \textbf{2}\ $a,\ b$ の関係を出して約分する\\
 \textbf{3}\ 極限値の条件から値を決める
 \end{steps}
-$\displaystyle\lim_{x\to1}(x-1)=0$ だから，極限値が存在するためには\quad $\displaystyle\lim_{x\to1}(x^2+ax+b)=1+a+b=0$\\
-\hspace*{1.5em}（もし分子 $\to c\neq0$ なら，$\dfrac{c}{0}$ の形で発散してしまう．）\\
+$\displaystyle\lim_{x\to1}(x-1)=0$ だから，極限値が存在するためには\quad $\displaystyle\lim_{x\to1}(x^2+ax+b)=1+a+b=0$
+\begin{hosoku}
+（もし分子 $\to c\neq0$ なら，$\dfrac{c}{0}$ の形で発散してしまう．）
+\end{hosoku}
 よって\quad $b=-a-1$\\[2pt]
 このとき分子は\quad $x^2+ax-a-1=(x^2-1)+a(x-1)=(x-1)(x+1+a)$\\
 \hspace*{1.5em}$\displaystyle\lim_{x\to1}\frac{(x-1)(x+a+1)}{x-1}=\lim_{x\to1}(x+a+1)=a+2$\\
-これが3に等しいので\quad $a+2=3$，\quad \kotae{$a=1$，\quad $b=-2$}\\
+これが3に等しいので\quad $a+2=3$，\quad \kotae{$a=1$，\quad $b=-2$}
+\begin{hosoku}
 （確認：$\dfrac{x^2+x-2}{x-1}=\dfrac{(x-1)(x+2)}{x-1}=x+2\to3$）
+\end{hosoku}
 \end{kai}
 
 \ans{83}{導関数}
@@ -2660,7 +2805,7 @@ $\displaystyle\lim_{x\to1}(x-1)=0$ だから，極限値が存在するために
 \end{steps}
 (1)\ $(x+h)^3-x^3=x^3+3x^2h+3xh^2+h^3-x^3=3x^2h+3xh^2+h^3$ だから\\
 \kousiki[定義]{$f'(x)=\displaystyle\lim_{h\to0}\frac{f(x+h)-f(x)}{h}$}
-\hspace*{1.5em}$f'(x)=\displaystyle\lim_{h\to0}\frac{3x^2h+3xh^2+h^3}{h}=\lim_{h\to0}(3x^2+3xh+h^2)={}$\kotae{$3x^2$}\\[2pt]
+\hspace*{1.5em}$f'(x)=\displaystyle\lim_{h\to0}\frac{3x^2h+3xh^2+h^3}{h}=\lim_{h\to0}(3x^2+3xh+h^2)={}$\kotae{$3x^2$}\\[10pt]
 (2)\ 展開して\quad $y=2x^3+6x-x^2-3=2x^3-x^2+6x-3$\\
 \kousiki[定理]{$(x^n)'=nx^{n-1}$}
 \hspace*{1.5em}$y'=2\cdot3x^2-2x+6={}$\kotae{$6x^2-2x+6$}
@@ -2676,8 +2821,10 @@ $\displaystyle\lim_{x\to1}(x-1)=0$ だから，極限値が存在するために
 $f(2)=8-4=4$\\
 $f(2+h)=(2+h)^3-2(2+h)=8+12h+6h^2+h^3-4-2h=4+10h+6h^2+h^3$\\
 よって\quad $f(2+h)-f(2)=10h+6h^2+h^3$\\[2pt]
-$f'(2)=\displaystyle\lim_{h\to0}\frac{10h+6h^2+h^3}{h}=\lim_{h\to0}(10+6h+h^2)={}$\kotae{$10$}\\
+$f'(2)=\displaystyle\lim_{h\to0}\frac{10h+6h^2+h^3}{h}=\lim_{h\to0}(10+6h+h^2)={}$\kotae{$10$}
+\begin{hosoku}
 （検算：$f'(x)=3x^2-2$ より $f'(2)=12-2=10$）
+\end{hosoku}
 \end{kai}
 
 \ans{85}{平均変化率と微分係数}
@@ -2690,10 +2837,12 @@ $f'(2)=\displaystyle\lim_{h\to0}\frac{10h+6h^2+h^3}{h}=\lim_{h\to0}(10+6h+h^2)={
 \end{steps}
 (1)\ $f(1)=2$，\quad $f(1+h)=(1+h)^2+(1+h)=2+3h+h^2$\\
 \hspace*{1.5em}平均変化率は\quad $\dfrac{f(1+h)-f(1)}{(1+h)-1}=\dfrac{3h+h^2}{h}=3+h$\\
-\hspace*{1.5em}$f'(1)=\displaystyle\lim_{h\to0}(3+h)={}$\kotae{$3$}\\[2pt]
+\hspace*{1.5em}$f'(1)=\displaystyle\lim_{h\to0}(3+h)={}$\kotae{$3$}\\[10pt]
 (2)\ $f(0)=0$，$f(2)=6$ だから，平均変化率は\quad $\dfrac{6-0}{2-0}=3$\\
-\hspace*{1.5em}$f'(x)=2x+1$ だから，$f'(c)=2c+1=3$ より\quad \kotae{$c=1$}\\
-\hspace*{1.5em}（2点 $(0,\ 0)$，$(2,\ 6)$ を結ぶ直線と平行な接線の接点が $x=1$．$0<c<2$ をみたす．）
+\hspace*{1.5em}$f'(x)=2x+1$ だから，$f'(c)=2c+1=3$ より\quad \kotae{$c=1$}
+\begin{hosoku}
+（2点 $(0,\ 0)$，$(2,\ 6)$ を結ぶ直線と平行な接線の接点が $x=1$．$0<c<2$ をみたす．）
+\end{hosoku}
 \begin{center}
 \begin{tikzpicture}[x=9mm,y=4mm]
 \ax{-1}{3}{-0.8}{7}
@@ -2762,7 +2911,9 @@ $y'=2x$．接点を $(t,\ t^2)$ とすると，接線は\\
 \node[left] at (-1,1){\scriptsize 接点};
 \end{tikzpicture}
 \end{center}
+\begin{hosoku}
 \point{点 $(1,\ -3)$ は曲線上にないので，$y'$ に $x=1$ を代入して傾きとしてはいけない}
+\end{hosoku}
 \end{kai}
 
 \ans{88}{関数決定（Ⅰ）}
@@ -2827,8 +2978,10 @@ $y=-x^2+4x-4$ と $y=mx+n$ から\quad $x^2+(m-4)x+n+4=0$\\
 ①より $4n=-m^2$．②に代入して\\
 \hspace*{1.5em}$(m-4)^2+m^2-16=0$，\quad $2m^2-8m=0$，\quad $2m(m-4)=0$，\quad $m=0,\ 4$\\
 \hspace*{1.5em}$m=0$ のとき $n=0$，\quad $m=4$ のとき $n=-4$\\[2pt]
-よって\quad \kotae{$y=0$，\quad $y=4x-4$}\\
+よって\quad \kotae{$y=0$，\quad $y=4x-4$}
+\begin{hosoku}
 （$y=0$ は $y=x^2$ と原点で，$y=-x^2+4x-4=-(x-2)^2$ と点 $(2,\ 0)$ で接する．）
+\end{hosoku}
 \begin{center}
 \begin{tikzpicture}[x=7mm,y=5mm]
 \ax{-1.5}{4}{-4.5}{4}
@@ -2885,8 +3038,10 @@ $f(-1)=5$ より\quad $-1+0+3+c=5$，\quad $c=3$\\[2pt]
 $f'(x)=3x^2+2ax+3$\\
 $f'(x)=0$ が異なる2つの実数解をもつ条件は\quad $\dfrac D4=a^2-3\cdot3=a^2-9>0$\\
 \kousiki[性質]{3次関数が極値をもつ ⇔ $f'(x)=0$ が異なる2つの実数解をもつ}
-$(a+3)(a-3)>0$ より\quad \kotae{$a<-3,\ 3<a$}\\
+$(a+3)(a-3)>0$ より\quad \kotae{$a<-3,\ 3<a$}
+\begin{hosoku}
 \point{$D\geqq0$ としない．$D=0$ のとき $f'(x)\geqq0$ で単調増加になり，極値をもたない}
+\end{hosoku}
 \end{kai}
 
 \ans{93}{最大・最小}
@@ -2899,8 +3054,10 @@ $(a+3)(a-3)>0$ より\quad \kotae{$a<-3,\ 3<a$}\\
 \end{steps}
 $f'(x)=3x^2-12x+9=3(x^2-4x+3)=3(x-1)(x-3)$\\
 $0\leqq x\leqq4$ での増減：$0\leqq x<1$ で増加，$1<x<3$ で減少，$3<x\leqq4$ で増加．\\
-\hspace*{1.5em}$f(0)=0$，\quad $f(1)=1-6+9=4$（極大），\quad $f(3)=27-54+27=0$（極小），\quad $f(4)=64-96+36=4$\\[2pt]
-\point{極値と端点の値を比べる}\\
+\hspace*{1.5em}$f(0)=0$，\quad $f(1)=1-6+9=4$（極大），\quad $f(3)=27-54+27=0$（極小），\quad $f(4)=64-96+36=4$
+\begin{hosoku}
+\point{極値と端点の値を比べる}
+\end{hosoku}
 \begin{center}
 \begin{tikzpicture}[x=8mm,y=5mm]
 \fill[blue!10] (0,-0.6) rectangle (4,5);
@@ -2954,7 +3111,9 @@ $V(2)=2\cdot(12-4)^2=2\cdot64=128$\\
 \node[below] at (current bounding box.south){\scriptsize $V=x(12-2x)^2$（$0<x<6$）};
 \end{tikzpicture}
 \end{center}
+\begin{hosoku}
 \point{端の $x=0,\ 6$ は範囲に含まれない．増減表で「増加→減少」の切りかわりを確かめてから最大と答える}
+\end{hosoku}
 \end{kai}
 
 \ans{95}{微分法の方程式への応用}
@@ -2987,7 +3146,7 @@ $x\to\pm\infty$ で $f(x)\to\pm\infty$．\\[2pt]
 
 \ans{96}{接線の本数}
 \begin{kai}
-\housin{接点を $(t,\ f(t))$ とおいて接線が点 $(2,\ b)$ を通る条件を $t$ の方程式にする．\point{3次関数では接点が異なれば接線も異なるので，$t$ の実数解の個数＝接線の本数}．あとは類題95と同じく定数を分離する．}
+\housin{接点を $(t,\ f(t))$ とおいて接線が点 $(2,\ b)$ を通る条件を $t$ の方程式にする．\point{3次関数では接点が異なれば接線も異なるので，$t$ の実数解の個数＝接線の本数}．あとは問題95と同じく定数を分離する．}
 \begin{steps}
 \textbf{1}\ 接点を $(t,\ f(t))$ とおき，点 $(2,\ b)$ を通る条件を $t$ の方程式にする\\
 \textbf{2}\ （$t$ の実数解の個数）＝（接線の本数）\\
@@ -3040,7 +3199,9 @@ $x\geqq0$ での増減：$0<x<2$ で $f'(x)<0$（減少），$x>2$ で $f'(x)>0$
 \node[below] at (current bounding box.south){\scriptsize $y=x^3-3x^2+4$（$x\geqq0$）};
 \end{tikzpicture}
 \end{center}
+\begin{hosoku}
 （$f(x)=(x+1)(x-2)^2$ と因数分解できることからも確かめられる．）
+\end{hosoku}
 \end{kai}
 
 \ans{98}{微分法の不等式への応用（Ⅱ）}
@@ -3073,12 +3234,17 @@ $x\geqq0$ での増減：$0<x<1$ で減少，$x>1$ で増加．\\
 \textbf{1}\ 積の形は展開する\\
 \textbf{2}\ 各項を積分して積分定数 $C$ をつける
 \end{steps}
-（$C$ は積分定数）\\
+\begin{hosoku}
+（$C$ は積分定数）
+\end{hosoku}
 (1)\ $\displaystyle\int(3x^2-4x+1)\,dx=3\cdot\frac{x^3}3-4\cdot\frac{x^2}2+x+C={}$\kotae{$x^3-2x^2+x+C$}\\[2pt]
 \kousiki[定理]{$\displaystyle\int x^n\,dx=\frac{x^{n+1}}{n+1}+C$}
+\vspace{8pt}
 (2)\ $(2x+1)(x-3)=2x^2-6x+x-3=2x^2-5x-3$ だから\\
-\hspace*{1.5em}$\displaystyle\int(2x^2-5x-3)\,dx={}$\kotae{$\frac23x^3-\frac52x^2-3x+C$}\\
-\hspace*{1.5em}（微分してもとの式にもどることで検算できる．）
+\hspace*{1.5em}$\displaystyle\int(2x^2-5x-3)\,dx={}$\kotae{$\frac23x^3-\frac52x^2-3x+C$}
+\begin{hosoku}
+（微分してもとの式にもどることで検算できる．）
+\end{hosoku}
 \end{kai}
 
 \ans{100}{不定積分（Ⅱ）}
@@ -3091,10 +3257,12 @@ $x\geqq0$ での増減：$0<x<1$ で減少，$x>1$ で増加．\\
 \end{steps}
 (1)\ $F(x)=\displaystyle\int(6x^2-2x)\,dx=2x^3-x^2+C$\\
 \hspace*{1.5em}$F(1)=2-1+C=1+C=3$ より\quad $C=2$\\
-\hspace*{1.5em}\kotae{$F(x)=2x^3-x^2+2$}\\[2pt]
+\hspace*{1.5em}\kotae{$F(x)=2x^3-x^2+2$}\\[10pt]
 (2)\ \point{$\displaystyle\int(ax+b)^n\,dx=\frac{(ax+b)^{n+1}}{a(n+1)}+C$}\\
-\hspace*{1.5em}$\displaystyle\int(2x+3)^3\,dx=\frac{(2x+3)^4}{2\cdot4}+C={}$\kotae{$\frac{(2x+3)^4}{8}+C$}\\
-\hspace*{1.5em}（検算：$\left\{\dfrac{(2x+3)^4}{8}\right\}'=\dfrac{4(2x+3)^3\cdot2}{8}=(2x+3)^3$．$a=2$ で割るのを忘れない．）
+\hspace*{1.5em}$\displaystyle\int(2x+3)^3\,dx=\frac{(2x+3)^4}{2\cdot4}+C={}$\kotae{$\frac{(2x+3)^4}{8}+C$}
+\begin{hosoku}
+（検算：$\left\{\dfrac{(2x+3)^4}{8}\right\}'=\dfrac{4(2x+3)^3\cdot2}{8}=(2x+3)^3$．$a=2$ で割るのを忘れない．）
+\end{hosoku}
 \end{kai}
 
 \ans{101}{定積分}
@@ -3104,7 +3272,7 @@ $x\geqq0$ での増減：$0<x<1$ で減少，$x>1$ で増加．\\
 \textbf{1}\ 原始関数を求めて上端・下端を代入する\\
 \textbf{2}\ $-a$ から $a$ は奇数次の項が0，偶数次の項は2倍
 \end{steps}
-(1)\ $\displaystyle\int_0^3(x^2-2x+3)\,dx=\left[\frac{x^3}3-x^2+3x\right]_0^3=(9-9+9)-0={}$\kotae{$9$}\\[2pt]
+(1)\ $\displaystyle\int_0^3(x^2-2x+3)\,dx=\left[\frac{x^3}3-x^2+3x\right]_0^3=(9-9+9)-0={}$\kotae{$9$}\\[10pt]
 (2)\ $x^3$，$-x$ は奇関数（グラフが原点対称）なので，$-2$ から $2$ までの積分は0．\\
 \kousiki[性質]{$\displaystyle\int_{-a}^ax^{\text{奇数}}\,dx=0$，\quad $\displaystyle\int_{-a}^ax^{\text{偶数}}\,dx=2\int_0^ax^{\text{偶数}}\,dx$}
 \hspace*{1.5em}$3x^2$，$1$ は偶関数（グラフが $y$ 軸対称）なので，$0$ から $2$ までの積分の2倍．\\
@@ -3120,8 +3288,11 @@ $x\geqq0$ での増減：$0<x<1$ で減少，$x>1$ で増加．\\
 \textbf{3}\ 足し合わせる
 \end{steps}
 (1)\ $|x-1|=\begin{cases}1-x & (0\leqq x\leqq1)\\ x-1 & (1\leqq x\leqq3)\end{cases}$\\[2pt]
-\hspace*{1.5em}$\displaystyle\int_0^3|x-1|\,dx=\int_0^1(1-x)\,dx+\int_1^3(x-1)\,dx=\left[x-\frac{x^2}2\right]_0^1+\left[\frac{x^2}2-x\right]_1^3=\frac12+2={}$\kotae{$\frac52$}\\
-\hspace*{1.5em}（グラフで考えると，2つの直角二等辺三角形の面積 $\dfrac12+2$．）\\[2pt]
+\hspace*{1.5em}$\displaystyle\int_0^3|x-1|\,dx=\int_0^1(1-x)\,dx+\int_1^3(x-1)\,dx=\left[x-\frac{x^2}2\right]_0^1+\left[\frac{x^2}2-x\right]_1^3=\frac12+2={}$\kotae{$\frac52$}
+\begin{hosoku}
+（グラフで考えると，2つの直角二等辺三角形の面積 $\dfrac12+2$．）
+\end{hosoku}
+\vspace{8pt}
 (2)\ $x^2-x-2=(x+1)(x-2)$ は，$0\leqq x\leqq2$ で0以下，$2\leqq x\leqq3$ で0以上．\\
 \begin{center}
 \begin{tikzpicture}[x=9mm,y=9mm]
@@ -3158,8 +3329,10 @@ $\displaystyle k=\int_0^1f(t)\,dt$ とおくと\quad $f(x)=x^2+2k$\\
 これを $k$ の式に代入して\\
 \hspace*{1.5em}$\displaystyle k=\int_0^1(t^2+2k)\,dt=\left[\frac{t^3}3+2kt\right]_0^1=\frac13+2k$\\
 よって $k=\dfrac13+2k$，\quad $k=-\dfrac13$\\[2pt]
-\kotae{$f(x)=x^2-\dfrac23$}\\
+\kotae{$f(x)=x^2-\dfrac23$}
+\begin{hosoku}
 （確認：$\displaystyle\int_0^1\left(t^2-\frac23\right)dt=\frac13-\frac23=-\frac13=k$）
+\end{hosoku}
 \end{kai}
 
 \ans{104}{定積分で表された関数（Ⅱ）}
@@ -3173,8 +3346,10 @@ $\displaystyle k=\int_0^1f(t)\,dt$ とおくと\quad $f(x)=x^2+2k$\\
 \kousiki[定理]{$\dfrac{d}{dx}\displaystyle\int_a^xf(t)\,dt=f(x)$}
 与式に $x=a$ を代入すると，左辺は $\displaystyle\int_a^af(t)\,dt=0$ だから\\
 \hspace*{1.5em}$0=a^2-3a+2=(a-1)(a-2)$\quad より\quad $a=1,\ 2$\\[2pt]
-よって\quad $f(x)=2x-3$，\quad \kotae{$a=1,\ 2$}\\
+よって\quad $f(x)=2x-3$，\quad \kotae{$a=1,\ 2$}
+\begin{hosoku}
 （確認：$\displaystyle\int_1^x(2t-3)\,dt=\Bigl[t^2-3t\Bigr]_1^x=x^2-3x+2$．$a=2$ でも同じ式になる．）
+\end{hosoku}
 \end{kai}
 
 \ans{105}{面積（Ⅰ）}
@@ -3198,7 +3373,9 @@ $x^2-2x=x(x-2)=0$ より，$x$ 軸との交点は $x=0,\ 2$．\\
 $0\leqq x\leqq2$ で $x^2-2x\leqq0$（グラフは $x$ 軸より下）だから\\[2pt]
 $S=-\displaystyle\int_0^2(x^2-2x)\,dx=-\left[\frac{x^3}3-x^2\right]_0^2=-\left(\frac83-4\right)={}$\kotae{$\frac43$}\\[2pt]
 \kousiki[定理]{$\displaystyle\int_\alpha^\beta(x-\alpha)(x-\beta)\,dx=-\frac16(\beta-\alpha)^3$}
+\begin{hosoku}
 （等式 $\displaystyle\int_\alpha^\beta(x-\alpha)(x-\beta)\,dx=-\frac16(\beta-\alpha)^3$ を使うと $S=\dfrac16\cdot2^3=\dfrac43$．）
+\end{hosoku}
 \end{kai}
 
 \ans{106}{面積（Ⅱ）}
@@ -3224,8 +3401,10 @@ $S=-\displaystyle\int_0^2(x^2-2x)\,dx=-\left[\frac{x^3}3-x^2\right]_0^2=-\left(\
 交点の $x$ 座標：$x^2=x+2$，$x^2-x-2=0$，$(x+1)(x-2)=0$ より\quad $x=-1,\ 2$\\
 $-1\leqq x\leqq2$ では直線が放物線より上にあるので\\[2pt]
 $S=\displaystyle\int_{-1}^2\{(x+2)-x^2\}\,dx=-\int_{-1}^2(x+1)(x-2)\,dx$\\[2pt]
-\point{$\displaystyle\int_\alpha^\beta(x-\alpha)(x-\beta)\,dx=-\frac{(\beta-\alpha)^3}6$} を使うと\quad $S=\dfrac{\{2-(-1)\}^3}6=\dfrac{27}6={}$\kotae{$\dfrac92$}\\
+\point{$\displaystyle\int_\alpha^\beta(x-\alpha)(x-\beta)\,dx=-\frac{(\beta-\alpha)^3}6$} を使うと\quad $S=\dfrac{\{2-(-1)\}^3}6=\dfrac{27}6={}$\kotae{$\dfrac92$}
+\begin{hosoku}
 （直接計算：$\left[\dfrac{x^2}2+2x-\dfrac{x^3}3\right]_{-1}^2=\left(2+4-\dfrac83\right)-\left(\dfrac12-2+\dfrac13\right)=\dfrac{10}3+\dfrac76=\dfrac92$）
+\end{hosoku}
 \end{kai}
 
 \ans{107}{面積（Ⅲ）}
@@ -3250,8 +3429,10 @@ $S=\displaystyle\int_{-1}^2\{(x+2)-x^2\}\,dx=-\int_{-1}^2(x+1)(x-2)\,dx$\\[2pt]
 交点の $x$ 座標：$x^2=-x^2+4x$，$2x^2-4x=0$，$2x(x-2)=0$ より\quad $x=0,\ 2$\\
 $0\leqq x\leqq2$ では $y=-x^2+4x$ が上にあるので\\[2pt]
 $S=\displaystyle\int_0^2\{(-x^2+4x)-x^2\}\,dx=\int_0^2(-2x^2+4x)\,dx=-2\int_0^2x(x-2)\,dx$\\[2pt]
-\hspace*{1.5em}$=-2\cdot\left(-\dfrac{2^3}6\right)={}$\kotae{$\dfrac83$}\\
+\hspace*{1.5em}$=-2\cdot\left(-\dfrac{2^3}6\right)={}$\kotae{$\dfrac83$}
+\begin{hosoku}
 （直接計算：$\left[-\dfrac23x^3+2x^2\right]_0^2=-\dfrac{16}3+8=\dfrac83$）
+\end{hosoku}
 \end{kai}
 
 \ans{108}{面積（Ⅳ）}
@@ -3283,8 +3464,10 @@ $\ell_1$ と $\ell_2$ の交点：$-2x-1=4x-4$ より\quad $x=\dfrac12$\\[2pt]
 図の色の部分の面積を求める．$x=\dfrac12$ を境に，下側の線が $\ell_1$ から $\ell_2$ に変わる．\\[2pt]
 放物線は接線より上にあり，$x^2-(-2x-1)=(x+1)^2$，$x^2-(4x-4)=(x-2)^2$ だから\\[2pt]
 $S=\displaystyle\int_{-1}^{\frac12}(x+1)^2\,dx+\int_{\frac12}^2(x-2)^2\,dx=\left[\frac{(x+1)^3}3\right]_{-1}^{\frac12}+\left[\frac{(x-2)^3}3\right]_{\frac12}^2$\\[2pt]
-\hspace*{1.5em}$=\dfrac13\left(\dfrac32\right)^3+\dfrac13\left(\dfrac32\right)^3=\dfrac{9}{8}+\dfrac98={}$\kotae{$\dfrac94$}\\
+\hspace*{1.5em}$=\dfrac13\left(\dfrac32\right)^3+\dfrac13\left(\dfrac32\right)^3=\dfrac{9}{8}+\dfrac98={}$\kotae{$\dfrac94$}
+\begin{hosoku}
 \point{接線の交点の $x$ 座標は2接点の中点 $\dfrac{-1+2}2=\dfrac12$ になる}
+\end{hosoku}
 \end{kai}
 
 \ans{109}{面積（Ⅴ）}
@@ -3313,8 +3496,10 @@ $y'=3x^2-3$ より，$x=1$ での傾きは0．接線は\quad $y=-2$\\[2pt]
 \hspace*{1.5em}$x=1$ で接するので $(x-1)^2$ を因数にもち\quad $(x-1)^2(x+2)=0$．他の交点は $x=-2$\\[2pt]
 $-2\leqq x\leqq1$ では $(x-1)^2(x+2)\geqq0$ だから，曲線が接線より上にある．\\[2pt]
 $S=\displaystyle\int_{-2}^1\{(x^3-3x)-(-2)\}\,dx=\int_{-2}^1(x^3-3x+2)\,dx=\left[\frac{x^4}4-\frac32x^2+2x\right]_{-2}^1$\\[2pt]
-\hspace*{1.5em}$=\left(\dfrac14-\dfrac32+2\right)-(4-6-4)=\dfrac34+6={}$\kotae{$\dfrac{27}4$}\\
+\hspace*{1.5em}$=\left(\dfrac14-\dfrac32+2\right)-(4-6-4)=\dfrac34+6={}$\kotae{$\dfrac{27}4$}
+\begin{hosoku}
 （等式 $\displaystyle\int_\alpha^\beta(x-\alpha)(x-\beta)^2\,dx=\frac{(\beta-\alpha)^4}{12}$ を使うと $\dfrac{3^4}{12}=\dfrac{27}4$．）
+\end{hosoku}
 \end{kai}
 
 \ans{110}{面積（Ⅵ）}
@@ -3359,8 +3544,10 @@ $2-m=\sqrt[3]4$ より\quad \kotae{$m=2-\sqrt[3]4$}\quad （$0<m<2$ をみたす
 \kousiki[定理]{等差数列の一般項\quad $a_n=a+(n-1)d$}
 \hspace*{1.5em}$a_5=a+4d=11$ ……①，\quad $a_{12}=a+11d=32$ ……②\\
 ②$-$①より $7d=21$，$d=3$．①より $a=11-12=-1$．\\[2pt]
-初項 $-1$，公差 $3$，\quad 一般項\quad $a_n=-1+3(n-1)={}$\kotae{$3n-4$}\\
+初項 $-1$，公差 $3$，\quad 一般項\quad $a_n=-1+3(n-1)={}$\kotae{$3n-4$}
+\begin{hosoku}
 （確認：$a_5=11$，$a_{12}=32$）
+\end{hosoku}
 \end{kai}
 
 \ans{112}{等差数列（Ⅱ）}
@@ -3372,6 +3559,7 @@ $2-m=\sqrt[3]4$ より\quad \kotae{$m=2-\sqrt[3]4$}\quad （$0<m<2$ をみたす
 \end{steps}
 (1)\ $S_{20}=\dfrac{20\{2\cdot2+(20-1)\cdot3\}}{2}=10\times61={}$\kotae{$610$}\\[2pt]
 \kousiki[定理]{等差数列の和\quad $S_n=\dfrac{n(a_1+a_n)}2=\dfrac{n\{2a+(n-1)d\}}2$}
+\vspace{8pt}
 (2)\ $100\div7=14$ 余り2 より，3桁の最小の7の倍数は $7\cdot15=105$．\\
 \hspace*{1.5em}$999\div7=142$ 余り5 より，最大の7の倍数は $7\cdot142=994$．\\
 \hspace*{1.5em}$7\cdot15,\ 7\cdot16,\ \cdots,\ 7\cdot142$ だから，個数は\quad $142-15+1=128$（個）\\
@@ -3388,7 +3576,7 @@ $2-m=\sqrt[3]4$ より\quad \kotae{$m=2-\sqrt[3]4$}\quad （$0<m<2$ をみたす
 \textbf{3}\ 和の公式で計算する
 \end{steps}
 (1)\ $a_n=47+(n-1)\cdot(-3)=50-3n$\\
-\hspace*{1.5em}$a_n<0$ より $50-3n<0$，$n>\dfrac{50}3=16.6\cdots$．これをみたす最小の自然数は17．\quad \kotae{第17項}\\[2pt]
+\hspace*{1.5em}$a_n<0$ より $50-3n<0$，$n>\dfrac{50}3=16.6\cdots$．これをみたす最小の自然数は17．\quad \kotae{第17項}\\[10pt]
 (2)\ $a_{16}=50-48=2>0$，$a_{17}=50-51=-1<0$．\\
 \hspace*{1.5em}第16項までは正の数を加えるので $S_n$ は増え，第17項以降は負の数を加えるので減る．\\
 \hspace*{1.5em}よって $S_n$ が最大となるのは\quad \kotae{$n=16$}\\
@@ -3423,8 +3611,10 @@ $d=3$ のとき $2,\ 5,\ 8$，\quad $d=-3$ のとき $8,\ 5,\ 2$\\
 \hspace*{1.5em}$a_2=ar=6$ ……①，\quad $a_5=ar^4=162$ ……②\\
 ②÷①より\quad $r^3=27$\\
 $r$ は実数だから\quad $r=3$．①より $a=2$．\\[2pt]
-一般項は\quad \kotae{$a_n=2\cdot3^{n-1}$}\\
+一般項は\quad \kotae{$a_n=2\cdot3^{n-1}$}
+\begin{hosoku}
 （$r^3=27$ の虚数解 $r=\dfrac{-3\pm3\sqrt3\,i}{2}$ は「公比は実数」の条件で除かれる．）
+\end{hosoku}
 \end{kai}
 
 \ans{116}{等比数列（Ⅱ）}
@@ -3437,10 +3627,13 @@ $r$ は実数だから\quad $r=3$．①より $a=2$．\\[2pt]
 \end{steps}
 (1)\ $S_{10}=\dfrac{3(2^{10}-1)}{2-1}=3(1024-1)={}$\kotae{$3069$}\\[2pt]
 \kousiki[定理]{等比数列の和\quad $S_n=\dfrac{a(r^n-1)}{r-1}$\quad（$r\neq1$）}
+\vspace{8pt}
 (2)\ $S_n=\dfrac{3(2^n-1)}{2-1}=3(2^n-1)$．$S_n>1000$ より\\
 \hspace*{1.5em}$2^n-1>\dfrac{1000}3=333.3\cdots$，\quad $2^n>334.3\cdots$\\
-\hspace*{1.5em}$2^8=256<334.3$，\quad $2^9=512>334.3$ だから，初めて超えるのは\quad \kotae{$n=9$}\\
-\hspace*{1.5em}（確認：$S_8=3\cdot255=765$，$S_9=3\cdot511=1533$）
+\hspace*{1.5em}$2^8=256<334.3$，\quad $2^9=512>334.3$ だから，初めて超えるのは\quad \kotae{$n=9$}
+\begin{hosoku}
+（確認：$S_8=3\cdot255=765$，$S_9=3\cdot511=1533$）
+\end{hosoku}
 \end{kai}
 
 \ans{117}{等差中項・等比中項}
@@ -3455,8 +3648,10 @@ $a,\ 4,\ b$ が等差数列だから\quad $2\cdot4=a+b$，\quad $a+b=8$ ……�
 $4,\ b,\ a$ が等比数列だから\quad $b^2=4a$ ……②\\[2pt]
 ①より $a=8-b$．②に代入して\quad $b^2=4(8-b)$，\quad $b^2+4b-32=0$，\quad $(b+8)(b-4)=0$\\
 \hspace*{1.5em}$b=4$ のとき $a=4$，\quad $b=-8$ のとき $a=16$\\[2pt]
-よって\quad \kotae{$(a,\ b)=(4,\ 4),\ (16,\ -8)$}\\
+よって\quad \kotae{$(a,\ b)=(4,\ 4),\ (16,\ -8)$}
+\begin{hosoku}
 （確認：$16,\ 4,\ -8$ は公差 $-12$，$4,\ -8,\ 16$ は公比 $-2$．）
+\end{hosoku}
 \end{kai}
 
 \ans{118}{$\Sigma$ 記号を用いた和の計算（Ⅰ）}
@@ -3469,11 +3664,16 @@ $4,\ b,\ a$ が等比数列だから\quad $b^2=4a$ ……②\\[2pt]
 \end{steps}
 (1)\ $\displaystyle\sum_{k=1}^n(2k-1)=2\sum_{k=1}^nk-\sum_{k=1}^n1=2\cdot\frac{n(n+1)}2-n=n^2+n-n={}$\kotae{$n^2$}\\
 \kousiki[定理]{$\displaystyle\sum_{k=1}^nk=\frac{n(n+1)}2$，\quad $\displaystyle\sum_{k=1}^nk^2=\frac{n(n+1)(2n+1)}6$}
-\hspace*{1.5em}（1から始まる奇数を $n$ 個足すと $n^2$．）\\[2pt]
+\begin{hosoku}
+（1から始まる奇数を $n$ 個足すと $n^2$．）
+\end{hosoku}
+\vspace{8pt}
 (2)\ $k(k+1)=k^2+k$ だから\\
 \hspace*{1.5em}$\displaystyle\sum_{k=1}^nk(k+1)=\frac{n(n+1)(2n+1)}6+\frac{n(n+1)}2=\frac{n(n+1)}6\{(2n+1)+3\}$\\
-\hspace*{1.5em}$=\dfrac{n(n+1)(2n+4)}6={}$\kotae{$\dfrac{n(n+1)(n+2)}3$}\\
-\hspace*{1.5em}（確認：$n=2$ のとき $1\cdot2+2\cdot3=8$，求めた式 $\dfrac{2\cdot3\cdot4}3=8$）
+\hspace*{1.5em}$=\dfrac{n(n+1)(2n+4)}6={}$\kotae{$\dfrac{n(n+1)(n+2)}3$}
+\begin{hosoku}
+（確認：$n=2$ のとき $1\cdot2+2\cdot3=8$，求めた式 $\dfrac{2\cdot3\cdot4}3=8$）
+\end{hosoku}
 \end{kai}
 
 \ans{119}{$\Sigma$ 記号を用いた和の計算（Ⅱ）}
@@ -3484,7 +3684,7 @@ $4,\ b,\ a$ が等比数列だから\quad $b^2=4a$ ……②\\[2pt]
 \textbf{2}\ 他の項は和の公式で計算して足す
 \end{steps}
 (1)\ $\displaystyle\sum_{k=1}^n3^k=3+3^2+\cdots+3^n$ は，初項3，公比3，項数 $n$ の等比数列の和だから\\
-\hspace*{1.5em}$\dfrac{3(3^n-1)}{3-1}=\dfrac{3(3^n-1)}2={}$\kotae{$\dfrac{3^{n+1}-3}2$}\\[2pt]
+\hspace*{1.5em}$\dfrac{3(3^n-1)}{3-1}=\dfrac{3(3^n-1)}2={}$\kotae{$\dfrac{3^{n+1}-3}2$}\\[10pt]
 (2)\ $\displaystyle\sum_{k=1}^n(k^2+2^k)=\sum_{k=1}^nk^2+\sum_{k=1}^n2^k$\\
 \hspace*{1.5em}$\displaystyle\sum_{k=1}^n2^k$ は初項2，公比2，項数 $n$ の等比数列の和で $\dfrac{2(2^n-1)}{2-1}=2^{n+1}-2$\\
 \hspace*{1.5em}よって\quad \kotae{$\dfrac{n(n+1)(2n+1)}6+2^{n+1}-2$}
@@ -3502,12 +3702,14 @@ $4,\ b,\ a$ が等比数列だから\quad $b^2=4a$ ……②\\[2pt]
 \kousiki[定理]{$\dfrac1{AB}=\dfrac1{B-A}\left(\dfrac1A-\dfrac1B\right)$}
 \hspace*{1.5em}$\displaystyle\sum_{k=1}^n\frac1{k(k+1)}$\\
 \hspace*{3em}$\displaystyle=\left(\frac11-\frac12\right)+\left(\frac12-\frac13\right)+\cdots+\left(\frac1n-\frac1{n+1}\right)$\\
-\hspace*{1.5em}途中が打ち消しあって最初と最後だけが残り\quad $=1-\dfrac1{n+1}={}$\kotae{$\dfrac n{n+1}$}\\[2pt]
+\hspace*{1.5em}途中が打ち消しあって最初と最後だけが残り\quad $=1-\dfrac1{n+1}={}$\kotae{$\dfrac n{n+1}$}\\[10pt]
 (2)\ $(2k+1)-(2k-1)=2$ だから\quad $\dfrac1{(2k-1)(2k+1)}=\dfrac12\left(\dfrac1{2k-1}-\dfrac1{2k+1}\right)$\\
 \hspace*{1.5em}$\displaystyle\sum_{k=1}^n\frac1{(2k-1)(2k+1)}$\\
 \hspace*{3em}$\displaystyle=\frac12\biggl\{\left(\frac11-\frac13\right)+\left(\frac13-\frac15\right)+\cdots+\left(\frac1{2n-1}-\frac1{2n+1}\right)\biggr\}$\\
-\hspace*{1.5em}$=\dfrac12\left(1-\dfrac1{2n+1}\right)=\dfrac12\cdot\dfrac{2n}{2n+1}={}$\kotae{$\dfrac n{2n+1}$}\\
-\hspace*{1.5em}\point{係数 $\dfrac12$ を忘れない．分けた式を通分して検算するとよい}
+\hspace*{1.5em}$=\dfrac12\left(1-\dfrac1{2n+1}\right)=\dfrac12\cdot\dfrac{2n}{2n+1}={}$\kotae{$\dfrac n{2n+1}$}
+\begin{hosoku}
+\point{係数 $\dfrac12$ を忘れない．分けた式を通分して検算するとよい}
+\end{hosoku}
 \end{kai}
 
 \ans{121}{$\Sigma$ 記号を用いた和の計算（Ⅳ）}
@@ -3523,8 +3725,10 @@ $2S_n=\phantom{1\cdot2+{}}1\cdot2^2+2\cdot2^3+\cdots+(n-1)\cdot2^n+n\cdot2^{n+1}
 上の式から下の式を引くと（$2^k$ の係数をそろえて引く）\\
 \hspace*{1.5em}$S_n-2S_n=2+2^2+2^3+\cdots+2^n-n\cdot2^{n+1}$\\
 \hspace*{1.5em}$-S_n=\dfrac{2(2^n-1)}{2-1}-n\cdot2^{n+1}=2^{n+1}-2-n\cdot2^{n+1}=(1-n)2^{n+1}-2$\\[2pt]
-よって\quad \kotae{$S_n=(n-1)2^{n+1}+2$}\\
+よって\quad \kotae{$S_n=(n-1)2^{n+1}+2$}
+\begin{hosoku}
 （確認：$n=2$ のとき $2+8=10$，求めた式 $1\cdot8+2=10$）
+\end{hosoku}
 \end{kai}
 
 \ans{122}{階差数列}
@@ -3539,8 +3743,10 @@ $2S_n=\phantom{1\cdot2+{}}1\cdot2^2+2\cdot2^3+\cdots+(n-1)\cdot2^n+n\cdot2^{n+1}
 これは初項1，公差2の等差数列で，第 $k$ 項は $b_k=2k-1$．\\[2pt]
 $n\geqq2$ のとき\\
 \kousiki[定理]{$n\geqq2$ のとき\quad $a_n=a_1+\displaystyle\sum_{k=1}^{n-1}b_k$\quad（$b_k$ は階差数列）}
-\hspace*{1.5em}$a_n=1+\displaystyle\sum_{k=1}^{n-1}(2k-1)=1+(n-1)^2=n^2-2n+2$\\
-\hspace*{1.5em}（類題118(1)より，1から始まる奇数 $n-1$ 個の和は $(n-1)^2$）\\
+\hspace*{1.5em}$a_n=1+\displaystyle\sum_{k=1}^{n-1}(2k-1)=1+(n-1)^2=n^2-2n+2$
+\begin{hosoku}
+（問題118(1)より，1から始まる奇数 $n-1$ 個の和は $(n-1)^2$）
+\end{hosoku}
 $n=1$ のとき $1-2+2=1=a_1$ で成りたつ．\\[2pt]
 よって\quad \kotae{$a_n=n^2-2n+2$}
 \end{kai}
@@ -3555,8 +3761,10 @@ $n=1$ のとき $1-2+2=1=a_1$ で成りたつ．\\[2pt]
 \end{steps}
 $a_{n+1}-a_n=4n$ より，$\{a_n\}$ の階差数列の第 $n$ 項は $4n$．\\
 $n\geqq2$ のとき\\
-\hspace*{1.5em}$a_n=3+\displaystyle\sum_{k=1}^{n-1}4k=3+4\cdot\frac{(n-1)n}2=3+2n(n-1)=2n^2-2n+3$\\
-\hspace*{1.5em}\point{$\displaystyle\sum_{k=1}^{n-1}k=\frac{(n-1)n}2$．$n$ を $n-1$ におきかえる}\\
+\hspace*{1.5em}$a_n=3+\displaystyle\sum_{k=1}^{n-1}4k=3+4\cdot\frac{(n-1)n}2=3+2n(n-1)=2n^2-2n+3$
+\begin{hosoku}
+\point{$\displaystyle\sum_{k=1}^{n-1}k=\frac{(n-1)n}2$．$n$ を $n-1$ におきかえる}
+\end{hosoku}
 $n=1$ のとき $2-2+3=3=a_1$ で成りたつ．\\[2pt]
 よって\quad \kotae{$a_n=2n^2-2n+3$}
 \end{kai}
@@ -3577,8 +3785,10 @@ $\alpha=3\alpha+2$ を解くと\quad $\alpha=-1$\\
 よって数列 $\{a_n+1\}$ は，初項 $a_1+1=2$，公比3の等比数列．\\
 \kousiki[定理]{$b_{n+1}=rb_n$ のとき\quad$b_n=b_1r^{n-1}$}
 \hspace*{1.5em}$a_n+1=2\cdot3^{n-1}$\\[2pt]
-よって\quad \kotae{$a_n=2\cdot3^{n-1}-1$}\\
+よって\quad \kotae{$a_n=2\cdot3^{n-1}-1$}
+\begin{hosoku}
 （確認：$a_2=3\cdot1+2=5$，求めた式 $2\cdot3-1=5$）
+\end{hosoku}
 \end{kai}
 
 \ans{125}{2項間の漸化式（Ⅲ）}
@@ -3594,8 +3804,10 @@ $\alpha=3\alpha+2$ を解くと\quad $\alpha=-1$\\
 $\alpha=\dfrac23\alpha+\dfrac13$ より $\alpha=1$．よって\quad $b_{n+1}-1=\dfrac23(b_n-1)$\\
 $b_1=\dfrac{a_1}3=\dfrac13$ より $b_1-1=-\dfrac23$．$\{b_n-1\}$ は初項 $-\dfrac23$，公比 $\dfrac23$ の等比数列で\\
 \hspace*{1.5em}$b_n-1=-\dfrac23\left(\dfrac23\right)^{n-1}=-\left(\dfrac23\right)^n$，\quad $b_n=1-\left(\dfrac23\right)^n$\\[2pt]
-$a_n=3^nb_n=3^n-3^n\cdot\dfrac{2^n}{3^n}={}$\kotae{$3^n-2^n$}\\
+$a_n=3^nb_n=3^n-3^n\cdot\dfrac{2^n}{3^n}={}$\kotae{$3^n-2^n$}
+\begin{hosoku}
 （確認：$a_2=2\cdot1+3=5$，求めた式 $9-4=5$）
+\end{hosoku}
 \end{kai}
 
 \ans{126}{2項間の漸化式（Ⅳ）}
@@ -3624,12 +3836,14 @@ $c_n=\dfrac1{a_n}$ とおくと $c_{n+1}=c_n+2$ で，$\{c_n\}$ は初項 $c_1=1
 (1)\ $a_{n+1}+\alpha(n+1)+\beta=2(a_n+\alpha n+\beta)$ を $a_{n+1}$ について解くと\\
 \hspace*{1.5em}$a_{n+1}=2a_n+2\alpha n+2\beta-\alpha n-\alpha-\beta=2a_n+\alpha n+(\beta-\alpha)$\\
 \hspace*{1.5em}これが $a_{n+1}=2a_n+n$ と一致するように，係数を比べて\quad $\alpha=1$，\quad $\beta-\alpha=0$\\
-\hspace*{1.5em}よって\quad \kotae{$\alpha=1$，$\beta=1$}\\[2pt]
+\hspace*{1.5em}よって\quad \kotae{$\alpha=1$，$\beta=1$}\\[10pt]
 (2)\ (1)より\quad $a_{n+1}+(n+1)+1=2(a_n+n+1)$\\
 \hspace*{1.5em}$\{a_n+n+1\}$ は，初項 $a_1+1+1=3$，公比2の等比数列．\\
 \hspace*{1.5em}$a_n+n+1=3\cdot2^{n-1}$\\
-\hspace*{1.5em}よって\quad \kotae{$a_n=3\cdot2^{n-1}-n-1$}\\
-\hspace*{1.5em}（確認：$a_2=2\cdot1+1=3$，求めた式 $6-2-1=3$）
+\hspace*{1.5em}よって\quad \kotae{$a_n=3\cdot2^{n-1}-n-1$}
+\begin{hosoku}
+（確認：$a_2=2\cdot1+1=3$，求めた式 $6-2-1=3$）
+\end{hosoku}
 \end{kai}
 
 \ans{128}{和と一般項}
@@ -3646,8 +3860,10 @@ $n\geqq2$ のとき\\
 \hspace*{1.5em}$a_n=S_n-S_{n-1}=(n^2+2n+1)-\{(n-1)^2+2(n-1)+1\}$\\
 \hspace*{1.5em}$=(n^2+2n+1)-(n^2-2n+1+2n-2+1)=(n^2+2n+1)-n^2=2n+1$\\[2pt]
 \point{$n=1$ のとき $2n+1=3\neq a_1$} なので，1つの式にはまとめられない．\\
-よって\quad \kotae{$a_1=4$，\quad $a_n=2n+1\ (n\geqq2)$}\\
+よって\quad \kotae{$a_1=4$，\quad $a_n=2n+1\ (n\geqq2)$}
+\begin{hosoku}
 （$S_n$ に定数項1があるため，$a_1$ だけずれる．）
+\end{hosoku}
 \end{kai}
 
 \ans{129}{3項間の漸化式}
@@ -3659,8 +3875,10 @@ $n\geqq2$ のとき\\
 \textbf{3}\ 階差数列から $a_n$ を求める
 \end{steps}
 特性方程式 $t^2=4t-3$，$t^2-4t+3=0$，$(t-1)(t-3)=0$ より\quad $t=1,\ 3$\\
-$\alpha=1$，$\beta=3$ として変形すると\quad $a_{n+2}-a_{n+1}=3(a_{n+1}-a_n)$\\
-（確認：展開すると $a_{n+2}=4a_{n+1}-3a_n$ にもどる．）\\[2pt]
+$\alpha=1$，$\beta=3$ として変形すると\quad $a_{n+2}-a_{n+1}=3(a_{n+1}-a_n)$
+\begin{hosoku}
+（確認：展開すると $a_{n+2}=4a_{n+1}-3a_n$ にもどる．）
+\end{hosoku}
 階差数列 $\{a_{n+1}-a_n\}$ は，初項 $a_2-a_1=2$，公比3の等比数列．\\
 \hspace*{1.5em}$a_{n+1}-a_n=2\cdot3^{n-1}$\\
 $n\geqq2$ のとき\\
@@ -3682,8 +3900,10 @@ $n=1$ のとき $3^0=1=a_1$ で成りたつ．\\[2pt]
 $\{a_n+b_n\}$ は初項 $a_1+b_1=3$，公比3の等比数列で\quad $a_n+b_n=3\cdot3^{n-1}=3^n$ ……①\\
 $\{a_n-b_n\}$ は初項 $a_1-b_1=-1$，公比 $-1$ の等比数列で\quad $a_n-b_n=(-1)\cdot(-1)^{n-1}=(-1)^n$ ……②\\[2pt]
 (①＋②)÷2，(①－②)÷2 より\\
-\hspace*{1.5em}\kotae{$a_n=\dfrac{3^n+(-1)^n}2$，\quad $b_n=\dfrac{3^n-(-1)^n}2$}\\
+\hspace*{1.5em}\kotae{$a_n=\dfrac{3^n+(-1)^n}2$，\quad $b_n=\dfrac{3^n-(-1)^n}2$}
+\begin{hosoku}
 （確認：$n=1$ のとき $a_1=\dfrac{3-1}2=1$，$b_1=\dfrac{3+1}2=2$）
+\end{hosoku}
 \end{kai}
 
 \ans{131}{群数列（Ⅰ）}
@@ -3697,7 +3917,7 @@ $\{a_n-b_n\}$ は初項 $a_1-b_1=-1$，公比 $-1$ の等比数列で\quad $a_n-
 (1)\ 第 $k$ 群には $k$ 個の数がある．第1群から第 $(n-1)$ 群までの数の個数は\\
 \hspace*{1.5em}$1+2+\cdots+(n-1)=\dfrac{(n-1)n}2$\\
 \hspace*{1.5em}自然数が順に並んでいるので，第 $(n-1)$ 群の末項は $\dfrac{n(n-1)}2$．よって第 $n$ 群の最初の数は\\
-\hspace*{1.5em}\kotae{$\dfrac{n(n-1)}2+1$}\quad （$n\geqq2$．$n=1$ のときも1で成りたつ）\\[2pt]
+\hspace*{1.5em}\kotae{$\dfrac{n(n-1)}2+1$}\quad （$n\geqq2$．$n=1$ のときも1で成りたつ）\\[10pt]
 (2)\ 第 $m$ 群の末項は $\dfrac{m(m+1)}2$．$\dfrac{m(m+1)}2\geqq100$ となる最小の $m$ を探す．\\
 \hspace*{1.5em}$m=13$ のとき $\dfrac{13\cdot14}2=91$，\quad $m=14$ のとき $\dfrac{14\cdot15}2=105$\\
 \hspace*{1.5em}$91<100\leqq105$ だから，100は第14群にある．$100-91=9$ より\quad 第14群の9番目
@@ -3713,7 +3933,7 @@ $\{a_n-b_n\}$ は初項 $a_1-b_1=-1$，公比 $-1$ の等比数列で\quad $a_n-
 \end{steps}
 分母が $k$ の項を第 $k$ 群とすると，第 $k$ 群は $k$ 項．\\
 第 $m$ 群までの項数は $\dfrac{m(m+1)}2$ で，$m=9$ のとき45，$m=10$ のとき55．\\[2pt]
-(1)\ $45<50\leqq55$ だから，第50項は第10群の $50-45=5$ 番目．\quad $\dfrac5{10}={}$\kotae{$\dfrac12$}\\[2pt]
+(1)\ $45<50\leqq55$ だから，第50項は第10群の $50-45=5$ 番目．\quad $\dfrac5{10}={}$\kotae{$\dfrac12$}\\[10pt]
 (2)\ 第 $k$ 群の和は\quad $\dfrac{1+2+\cdots+k}{k}=\dfrac{1}{k}\cdot\dfrac{k(k+1)}2=\dfrac{k+1}2$\\
 \hspace*{1.5em}第1群から第9群までの和：$\displaystyle\sum_{k=1}^9\frac{k+1}2=\frac12\left(\frac{9\cdot10}2+9\right)=\frac{54}2=27$\\
 \hspace*{1.5em}第10群の1番目から5番目までの和：$\dfrac{1+2+3+4+5}{10}=\dfrac{15}{10}=\dfrac32$\\
@@ -3731,9 +3951,11 @@ $y\geqq0$，$x\geqq0$ と $x+2y\leqq2n$ から，$y$ のとりうる整数値は
 直線 $y=k$（$k=0,\ 1,\ \cdots,\ n$）上では $0\leqq x\leqq2n-2k$ だから，格子点は\quad $2n-2k+1$ 個\\[2pt]
 総数は\\
 \hspace*{1.5em}$\displaystyle\sum_{k=0}^n(2n-2k+1)=(2n+1)(n+1)-2\sum_{k=0}^nk=(2n+1)(n+1)-n(n+1)$\\
-\hspace*{1.5em}$=(n+1)(2n+1-n)={}$\kotae{$(n+1)^2$}（個）\\
+\hspace*{1.5em}$=(n+1)(2n+1-n)={}$\kotae{$(n+1)^2$}（個）
+\begin{hosoku}
 \point{$k=0$ から始まるので項数は $n+1$ 個}\\
 （確認：$n=1$ のとき $(0,0),(1,0),(2,0),(0,1)$ の4個 $=2^2$）
+\end{hosoku}
 \end{kai}
 
 \ans{134}{漸化式の応用}
@@ -3747,11 +3969,13 @@ $y\geqq0$，$x\geqq0$ と $x+2y\leqq2n$ から，$y$ のとりうる整数値は
 (1)\ $(n+1)$ 本目の直線は，他の $n$ 本とそれぞれ1点で交わり，交点はすべて異なる（どの3本も1点で交わらない）．\\
 \hspace*{1.5em}よって $(n+1)$ 本目の直線は $n$ 個の交点で $n+1$ 個の部分（線分と半直線）に分けられる．\\
 \hspace*{1.5em}その各部分が，それが通る領域を2つに分けるので，領域は $n+1$ 個増える．\\
-\hspace*{1.5em}$a_{n+1}={}$\kotae{$a_n+n+1$}\\[2pt]
+\hspace*{1.5em}$a_{n+1}={}$\kotae{$a_n+n+1$}\\[10pt]
 (2)\ 1本の直線は平面を2つに分けるので $a_1=2$．階差数列が $n+1$ だから，$n\geqq2$ のとき\\
 \hspace*{1.5em}$a_n=2+\displaystyle\sum_{k=1}^{n-1}(k+1)=2+\frac{(n-1)n}2+(n-1)=\frac{n^2+n+2}2$\\
-\hspace*{1.5em}$n=1$ のとき $\dfrac{1+1+2}2=2$ で成りたつ．\quad よって\quad \kotae{$a_n=\dfrac{n^2+n+2}2$}\\
-\hspace*{1.5em}（確認：$a_2=4$，$a_3=7$）
+\hspace*{1.5em}$n=1$ のとき $\dfrac{1+1+2}2=2$ で成りたつ．\quad よって\quad \kotae{$a_n=\dfrac{n^2+n+2}2$}
+\begin{hosoku}
+（確認：$a_2=4$，$a_3=7$）
+\end{hosoku}
 \end{kai}
 
 \ans{135}{場合の数と漸化式}
@@ -3767,7 +3991,7 @@ $y\geqq0$，$x\geqq0$ と $x+2y\leqq2n$ から，$y$ のとりうる整数値は
 \hspace*{1.5em}横 $n+2$ の長方形について，右端に置くタイルで場合分けする．\\
 \hspace*{1.5em}右端が横1のタイルのとき，残りは横 $n+1$ の長方形で\quad $a_{n+1}$ 通り\\
 \hspace*{1.5em}右端が横2のタイルのとき，残りは横 $n$ の長方形で\quad $a_n$ 通り\\
-\hspace*{1.5em}この2つは重複しないので\quad $a_{n+2}={}$\kotae{$a_{n+1}+a_n$}\\[2pt]
+\hspace*{1.5em}この2つは重複しないので\quad $a_{n+2}={}$\kotae{$a_{n+1}+a_n$}\\[10pt]
 (2)\ 漸化式を順に使って\\
 \hspace*{1.5em}$a_3=2+1=3$，$a_4=3+2=5$，$a_5=5+3=8$，$a_6=8+5=13$，$a_7=13+8=21$，$a_8=21+13=34$\\
 \hspace*{1.5em}よって\quad \kotae{$a_8=34$}\quad （フィボナッチ数列になっている）
@@ -3784,12 +4008,14 @@ $y\geqq0$，$x\geqq0$ と $x+2y\leqq2n$ から，$y$ のとりうる整数値は
 (1)\ $(n+1)$ 回投げて1の目が偶数回になるのは，次の2つの場合（互いに排反）．\\
 \hspace*{1.5em}(i)\ $n$ 回目までに偶数回で，$(n+1)$ 回目に1以外が出る：確率\quad $p_n\times\dfrac56$\\
 \hspace*{1.5em}(ii)\ $n$ 回目までに奇数回で，$(n+1)$ 回目に1が出る：確率\quad $(1-p_n)\times\dfrac16$\\
-\hspace*{1.5em}よって\quad $p_{n+1}=\dfrac56p_n+\dfrac16(1-p_n)={}$\kotae{$\dfrac23p_n+\dfrac16$}\\[2pt]
+\hspace*{1.5em}よって\quad $p_{n+1}=\dfrac56p_n+\dfrac16(1-p_n)={}$\kotae{$\dfrac23p_n+\dfrac16$}\\[10pt]
 (2)\ $\alpha=\dfrac23\alpha+\dfrac16$ より $\alpha=\dfrac12$．\quad $p_{n+1}-\dfrac12=\dfrac23\left(p_n-\dfrac12\right)$\\
 \hspace*{1.5em}$p_1$ は1回投げて1が0回（1以外が出る）確率で $p_1=\dfrac56$．$p_1-\dfrac12=\dfrac13$．\\
 \hspace*{1.5em}$p_n-\dfrac12=\dfrac13\left(\dfrac23\right)^{n-1}=\dfrac12\left(\dfrac23\right)^n$\\
-\hspace*{1.5em}よって\quad \kotae{$p_n=\dfrac12+\dfrac12\left(\dfrac23\right)^n$}\\
-\hspace*{1.5em}（$n$ が大きくなると $p_n$ は $\dfrac12$ に近づく．）
+\hspace*{1.5em}よって\quad \kotae{$p_n=\dfrac12+\dfrac12\left(\dfrac23\right)^n$}
+\begin{hosoku}
+（$n$ が大きくなると $p_n$ は $\dfrac12$ に近づく．）
+\end{hosoku}
 \end{kai}
 
 \ans{137}{数学的帰納法（Ⅰ）}
@@ -3803,8 +4029,10 @@ $y\geqq0$，$x\geqq0$ と $x+2y\leqq2n$ から，$y$ のとりうる整数値は
 {[1]}\ $n=1$ のとき，左辺 $=1\cdot2=2$，右辺 $=\dfrac{1\cdot2\cdot3}3=2$ で成りたつ．\\[2pt]
 {[2]}\ $n=k$ のとき成りたつと仮定すると\quad $1\cdot2+2\cdot3+\cdots+k(k+1)=\dfrac{k(k+1)(k+2)}3$\\
 \hspace*{1.5em}$n=k+1$ のときの左辺は，これに $(k+1)(k+2)$ を加えたものだから\\
-\hspace*{1.5em}左辺 $=\dfrac{k(k+1)(k+2)}3+(k+1)(k+2)=\dfrac{(k+1)(k+2)(k+3)}3$\\
-\hspace*{1.5em}（$(k+1)(k+2)$ でくくると $\dfrac{k}{3}+1=\dfrac{k+3}3$）\\
+\hspace*{1.5em}左辺 $=\dfrac{k(k+1)(k+2)}3+(k+1)(k+2)=\dfrac{(k+1)(k+2)(k+3)}3$
+\begin{hosoku}
+（$(k+1)(k+2)$ でくくると $\dfrac{k}{3}+1=\dfrac{k+3}3$）
+\end{hosoku}
 \hspace*{1.5em}これは $n=k+1$ のときの右辺 $\dfrac{(k+1)\{(k+1)+1\}\{(k+1)+2\}}3$ に等しい．よって $n=k+1$ でも成りたつ．\\[2pt]
 {[1]}，[2]より，すべての自然数 $n$ について等式は成りたつ．
 \end{kai}
@@ -3823,8 +4051,10 @@ $y\geqq0$，$x\geqq0$ と $x+2y\leqq2n$ から，$y$ のとりうる整数値は
 \hspace*{1.5em}ここで\quad $2k^2-(k+1)^2=k^2-2k-1=(k-1)^2-2$\\
 \hspace*{1.5em}$k\geqq5$ より $(k-1)^2\geqq16$ だから $(k-1)^2-2>0$，すなわち $2k^2>(k+1)^2$ ……②\\
 \hspace*{1.5em}①，②より\quad $2^{k+1}>(k+1)^2$．よって $n=k+1$ でも成りたつ．\\[2pt]
-{[1]}，[2]より，$n\geqq5$ をみたすすべての自然数 $n$ について $2^n>n^2$ は成りたつ．\\
+{[1]}，[2]より，$n\geqq5$ をみたすすべての自然数 $n$ について $2^n>n^2$ は成りたつ．
+\begin{hosoku}
 （$n=2,\ 3,\ 4$ では成りたたない：$4=4$，$8<9$，$16=16$．）
+\end{hosoku}
 \end{kai}
 
 \shouans{第8章}{ベクトル}
@@ -3845,7 +4075,9 @@ $m\vec a+n\vec b=m(2,\ 1)+n(-1,\ 3)=(2m-n,\ m+3n)$\\
 \draw[->,thick] (0.000,0.000)--(2.000,1.000);\draw[->,thick] (2.000,1.000)--(4.000,2.000);\draw[->,thick] (4.000,2.000)--(6.000,3.000);\draw[->,thick,blue!60!black] (6.000,3.000)--(7.000,0.000);\draw[->,very thick,red!70!black] (0.000,0.000)--(7.000,0.000);\draw[->,gray] (0.000,0.000)--(-1.000,3.000);\node[above left] at (1.000,0.500){\scriptsize $\vec a$};\node[right] at (6.600,1.600){\scriptsize $-\vec b$};\node[below] at (3.500,0.000){\scriptsize $\vec c$};\node[left] at (-1.000,3.000){\scriptsize $\vec b$};
 \end{tikzpicture}
 \end{center}
+\begin{hosoku}
 （確認：$3(2,\ 1)-(-1,\ 3)=(6+1,\ 3-3)=(7,\ 0)$）
+\end{hosoku}
 \end{kai}
 
 \ans{140}{分点の位置ベクトル}
@@ -3863,8 +4095,10 @@ Q は AB を $2:3$ に外分するので，$3$ を $-3$ にして\\
 \draw (-10.5,0)--(5.5,0);\fill (0.000,0.000) circle (1.4pt);\fill (5.000,0.000) circle (1.4pt);\fill (2.000,0.000) circle (1.4pt);\fill (-10.000,0.000) circle (1.4pt);\node[above] at (0.000,0.000){\scriptsize A};\node[above] at (5.000,0.000){\scriptsize B};\node[above] at (2.000,0.000){\scriptsize P};\node[above] at (-10.000,0.000){\scriptsize Q};\node[below] at (1.000,0.000){\scriptsize 2};\node[below] at (3.500,0.000){\scriptsize 3};\node[below] at (-5,0){\scriptsize 10};
 \end{tikzpicture}
 \end{center}
-\hspace*{1.5em}$\vec q=\dfrac{-3\vec a+2\vec b}{2-3}=\dfrac{-3\vec a+2\vec b}{-1}={}$\kotae{$3\vec a-2\vec b$}\\
+\hspace*{1.5em}$\vec q=\dfrac{-3\vec a+2\vec b}{2-3}=\dfrac{-3\vec a+2\vec b}{-1}={}$\kotae{$3\vec a-2\vec b$}
+\begin{hosoku}
 （$2<3$ なので Q は A の側の延長上にある．係数の和が1になっていることで検算できる．）
+\end{hosoku}
 \end{kai}
 
 \ans{141}{3点が一直線上にある条件}
@@ -3891,8 +4125,10 @@ $\overrightarrow{\mathrm{AB}}=(3-1,\ 5-2)=(2,\ 3)$，\quad $\overrightarrow{\mat
 \kousiki[性質]{3点 A，B，C が一直線上 ⇔ $\overrightarrow{\mathrm{AC}}=k\overrightarrow{\mathrm{AB}}$ となる実数 $k$ がある}
 $\overrightarrow{\mathrm{AC}}=k\overrightarrow{\mathrm{AB}}$ より\quad $(x-1,\ 9)=(2k,\ 3k)$\\
 $y$ 成分から $3k=9$，$k=3$．$x$ 成分から $x-1=6$．\\[2pt]
-よって\quad \kotae{$x=7$}\\
+よって\quad \kotae{$x=7$}
+\begin{hosoku}
 （直線 AB の式 $y=\dfrac32x+\dfrac12$ に $y=11$ を代入しても $x=7$．）
+\end{hosoku}
 \end{kai}
 
 \ans{142}{三角形の重心の位置ベクトル}
@@ -3923,7 +4159,7 @@ $\vec g=\dfrac{\vec a+\vec b+\vec c}3$ より $3\vec g=\vec a+\vec b+\vec c$ だ
 \textbf{3}\ 実数倍・和は成分ごとに計算する
 \end{steps}
 (1)\ $|\vec a|=\sqrt{3^2+(-4)^2}=\sqrt{25}=5$\\
-\hspace*{1.5em}$\vec a$ と同じ向きの単位ベクトルは\quad $\dfrac{\vec a}{|\vec a|}=\dfrac15(3,\ -4)={}$\kotae{$\left(\dfrac35,\ -\dfrac45\right)$}\\[2pt]
+\hspace*{1.5em}$\vec a$ と同じ向きの単位ベクトルは\quad $\dfrac{\vec a}{|\vec a|}=\dfrac15(3,\ -4)={}$\kotae{$\left(\dfrac35,\ -\dfrac45\right)$}\\[10pt]
 (2)\ $2\vec a-3\vec b=2(3,\ -4)-3(1,\ 2)=(6,\ -8)-(3,\ 6)={}$\kotae{$(3,\ -14)$}
 \end{kai}
 
@@ -3937,8 +4173,10 @@ $\vec g=\dfrac{\vec a+\vec b+\vec c}3$ より $3\vec g=\vec a+\vec b+\vec c$ だ
 $\vec a=(2,\ x)$，$\vec b=(x+1,\ 3)$ が平行である条件は\\
 \kousiki[性質]{$\vec a=(a_1,a_2)$，$\vec b=(b_1,b_2)$ が平行 ⇔ $a_1b_2-a_2b_1=0$}
 \hspace*{1.5em}$2\cdot3-x(x+1)=0$，\quad $x^2+x-6=0$，\quad $(x+3)(x-2)=0$\\
-よって\quad \kotae{$x=2,\ -3$}\\[2pt]
+よって\quad \kotae{$x=2,\ -3$}
+\begin{hosoku}
 （確認：$x=2$ のとき $\vec a=(2,\ 2)$，$\vec b=(3,\ 3)$．$x=-3$ のとき $\vec a=(2,\ -3)$，$\vec b=(-2,\ 3)=-\vec a$．）
+\end{hosoku}
 \end{kai}
 
 \ans{145}{ベクトルの大きさ（Ⅰ）}
@@ -3952,8 +4190,10 @@ $\vec a=(2,\ x)$，$\vec b=(x+1,\ 3)$ が平行である条件は\\
 $|\vec a+2\vec b|^2=(\vec a+2\vec b)\cdot(\vec a+2\vec b)=|\vec a|^2+4\vec a\cdot\vec b+4|\vec b|^2$\\
 \kousiki[定理]{$|\vec a+\vec b|^2=|\vec a|^2+2\vec a\cdot\vec b+|\vec b|^2$}
 \hspace*{1.5em}$=2^2+4\cdot(-2)+4\cdot3^2=4-8+36=32$\\
-$|\vec a+2\vec b|\geqq0$ だから\quad $|\vec a+2\vec b|=\sqrt{32}={}$\kotae{$4\sqrt2$}\\
+$|\vec a+2\vec b|\geqq0$ だから\quad $|\vec a+2\vec b|=\sqrt{32}={}$\kotae{$4\sqrt2$}
+\begin{hosoku}
 \point{$|\vec a+2\vec b|=|\vec a|+2|\vec b|$ としてはいけない}
+\end{hosoku}
 \end{kai}
 
 \ans{146}{ベクトルの大きさ（Ⅱ）}
@@ -3967,8 +4207,10 @@ $|\vec a+2\vec b|\geqq0$ だから\quad $|\vec a+2\vec b|=\sqrt{32}={}$\kotae{$4
 $\vec a+t\vec b=(3,\ 1)+t(1,\ 1)=(3+t,\ 1+t)$\\
 $|\vec a+t\vec b|^2=(3+t)^2+(1+t)^2=2t^2+8t+10=2(t+2)^2+2$\\
 $t=-2$ のとき最小値2をとる．$|\vec a+t\vec b|\geqq0$ だから\\[2pt]
-最小値\quad \kotae{$\sqrt2$}\quad（$t=-2$）\\
+最小値\quad \kotae{$\sqrt2$}\quad（$t=-2$）
+\begin{hosoku}
 （このとき $\vec a+t\vec b=(1,\ -1)$ は $\vec b$ と垂直になっている．）
+\end{hosoku}
 \begin{center}
 \begin{tikzpicture}[x=8mm,y=8mm]
 \ax{-0.8}{4}{-1.6}{2.2}
@@ -3993,8 +4235,10 @@ $t=-2$ のとき最小値2をとる．$|\vec a+t\vec b|\geqq0$ だから\\[2pt]
 \end{center}
 OD は $\angle\mathrm{AOB}$ の二等分線だから\quad $\mathrm{AD}:\mathrm{DB}=\mathrm{OA}:\mathrm{OB}=|\vec a|:|\vec b|=2:3$\\
 D は AB を $2:3$ に内分するので\\
-\hspace*{1.5em}$\overrightarrow{\mathrm{OD}}=\dfrac{3\vec a+2\vec b}{2+3}={}$\kotae{$\dfrac{3\vec a+2\vec b}{5}$}\\
+\hspace*{1.5em}$\overrightarrow{\mathrm{OD}}=\dfrac{3\vec a+2\vec b}{2+3}={}$\kotae{$\dfrac{3\vec a+2\vec b}{5}$}
+\begin{hosoku}
 \point{比 $2:3$ に対し，$\vec a$ に掛かるのは3，$\vec b$ に掛かるのは2（遠い方の比）}
+\end{hosoku}
 \end{kai}
 
 \ans{148}{角の2等分ベクトルの扱い（Ⅱ）}
@@ -4015,8 +4259,10 @@ $\angle\mathrm O$ の二等分線と AB の交点を D とすると\quad $\mathr
 \hspace*{1.5em}$\overrightarrow{\mathrm{OD}}=\dfrac{4\vec a+3\vec b}7$，\quad $\mathrm{AD}=5\times\dfrac37=\dfrac{15}7$\\[2pt]
 I は OD 上にあり，$\triangle\mathrm{OAD}$ で AI は $\angle\mathrm{OAD}$ の二等分線だから\\
 \hspace*{1.5em}$\mathrm{OI}:\mathrm{ID}=\mathrm{AO}:\mathrm{AD}=3:\dfrac{15}7=21:15=7:5$\\[2pt]
-$\overrightarrow{\mathrm{OI}}=\dfrac7{12}\overrightarrow{\mathrm{OD}}=\dfrac7{12}\cdot\dfrac{4\vec a+3\vec b}7=\dfrac{4\vec a+3\vec b}{12}={}$\kotae{$\dfrac13\vec a+\dfrac14\vec b$}\\
+$\overrightarrow{\mathrm{OI}}=\dfrac7{12}\overrightarrow{\mathrm{OD}}=\dfrac7{12}\cdot\dfrac{4\vec a+3\vec b}7=\dfrac{4\vec a+3\vec b}{12}={}$\kotae{$\dfrac13\vec a+\dfrac14\vec b$}
+\begin{hosoku}
 （確認：O を原点，A$(3,\ 0)$，B$(0,\ 4)$ とすると I$(1,\ 1)$ で，内接円の半径 $\dfrac{3+4-5}2=1$ と一致．）
+\end{hosoku}
 \end{kai}
 
 \ans{149}{$l\overrightarrow{\mathrm{PA}}+m\overrightarrow{\mathrm{PB}}+n\overrightarrow{\mathrm{PC}}=\vec0$}
@@ -4029,10 +4275,12 @@ $\overrightarrow{\mathrm{OI}}=\dfrac7{12}\overrightarrow{\mathrm{OD}}=\dfrac7{12
 \end{steps}
 (1)\ $\overrightarrow{\mathrm{PA}}=-\overrightarrow{\mathrm{AP}}$，$\overrightarrow{\mathrm{PB}}=\overrightarrow{\mathrm{AB}}-\overrightarrow{\mathrm{AP}}$，$\overrightarrow{\mathrm{PC}}=\overrightarrow{\mathrm{AC}}-\overrightarrow{\mathrm{AP}}$ を代入して\\
 \hspace*{1.5em}$-2\overrightarrow{\mathrm{AP}}+3(\overrightarrow{\mathrm{AB}}-\overrightarrow{\mathrm{AP}})+4(\overrightarrow{\mathrm{AC}}-\overrightarrow{\mathrm{AP}})=\vec0$，\quad $9\overrightarrow{\mathrm{AP}}=3\overrightarrow{\mathrm{AB}}+4\overrightarrow{\mathrm{AC}}$\\[2pt]
-\hspace*{1.5em}$\overrightarrow{\mathrm{AP}}=\dfrac{3\overrightarrow{\mathrm{AB}}+4\overrightarrow{\mathrm{AC}}}{9}=\dfrac79\cdot\dfrac{3\overrightarrow{\mathrm{AB}}+4\overrightarrow{\mathrm{AC}}}{7}$\\
-\hspace*{1.5em}\point{分子の係数の和 $3+4=7$ で割った形をつくる}\\
+\hspace*{1.5em}$\overrightarrow{\mathrm{AP}}=\dfrac{3\overrightarrow{\mathrm{AB}}+4\overrightarrow{\mathrm{AC}}}{9}=\dfrac79\cdot\dfrac{3\overrightarrow{\mathrm{AB}}+4\overrightarrow{\mathrm{AC}}}{7}$
+\begin{hosoku}
+\point{分子の係数の和 $3+4=7$ で割った形をつくる}
+\end{hosoku}
 \hspace*{1.5em}$\dfrac{3\overrightarrow{\mathrm{AB}}+4\overrightarrow{\mathrm{AC}}}{7}$ は，辺 BC を $4:3$ に内分する点 D の位置ベクトル．\\
-\hspace*{1.5em}$\overrightarrow{\mathrm{AP}}=\dfrac79\overrightarrow{\mathrm{AD}}$ だから，P は\kotae{線分 AD を $7:2$ に内分する点}．\\[2pt]
+\hspace*{1.5em}$\overrightarrow{\mathrm{AP}}=\dfrac79\overrightarrow{\mathrm{AD}}$ だから，P は\kotae{線分 AD を $7:2$ に内分する点}．\\[10pt]
 (2)\ $\triangle\mathrm{ABC}=S$ とする．\\
 \begin{center}
 \begin{tikzpicture}[scale=0.8]
@@ -4042,8 +4290,10 @@ $\overrightarrow{\mathrm{OI}}=\dfrac7{12}\overrightarrow{\mathrm{OD}}=\dfrac7{12
 \hspace*{1.5em}$\triangle\mathrm{PBC}$：底辺 BC 共通で，高さの比は $\mathrm{PD}:\mathrm{AD}=2:9$ だから\quad $\dfrac29S$\\
 \hspace*{1.5em}$\triangle\mathrm{PAB}=\dfrac{\mathrm{AP}}{\mathrm{AD}}\triangle\mathrm{ABD}=\dfrac79\cdot\dfrac{\mathrm{BD}}{\mathrm{BC}}S=\dfrac79\cdot\dfrac47S=\dfrac49S$\\
 \hspace*{1.5em}$\triangle\mathrm{PCA}=\dfrac{\mathrm{AP}}{\mathrm{AD}}\triangle\mathrm{ADC}=\dfrac79\cdot\dfrac37S=\dfrac39S$\\
-\hspace*{1.5em}$\triangle\mathrm{PBC}:\triangle\mathrm{PCA}:\triangle\mathrm{PAB}={}$\kotae{$2:3:4$}\\
-\hspace*{1.5em}\point{面積比はもとの式の係数 $2:3:4$ と同じ並びになる}
+\hspace*{1.5em}$\triangle\mathrm{PBC}:\triangle\mathrm{PCA}:\triangle\mathrm{PAB}={}$\kotae{$2:3:4$}
+\begin{hosoku}
+\point{面積比はもとの式の係数 $2:3:4$ と同じ並びになる}
+\end{hosoku}
 \end{kai}
 
 \ans{150}{内積（Ⅰ）}
@@ -4055,9 +4305,12 @@ $\overrightarrow{\mathrm{OI}}=\dfrac7{12}\overrightarrow{\mathrm{OD}}=\dfrac7{12
 \end{steps}
 (1)\ $\vec a\cdot\vec b=|\vec a||\vec b|\cos60^\circ=2\cdot3\cdot\dfrac12={}$\kotae{$3$}\\[2pt]
 \kousiki[定義]{$\vec a\cdot\vec b=|\vec a||\vec b|\cos\theta$\quad（成分では $a_1b_1+a_2b_2$）}
+\vspace{8pt}
 (2)\ $\vec a\cdot\vec b=1\cdot\sqrt3+\sqrt3\cdot1=2\sqrt3$，\quad $|\vec a|=\sqrt{1+3}=2$，\quad $|\vec b|=\sqrt{3+1}=2$\\
-\hspace*{1.5em}$\cos\theta=\dfrac{2\sqrt3}{2\cdot2}=\dfrac{\sqrt3}2$．$0^\circ\leqq\theta\leqq180^\circ$ より\quad \kotae{$\theta=30^\circ$}\\
-\hspace*{1.5em}（$\vec a$ は $x$ 軸と $60^\circ$，$\vec b$ は $30^\circ$ をなすので，差の $30^\circ$ と一致．）
+\hspace*{1.5em}$\cos\theta=\dfrac{2\sqrt3}{2\cdot2}=\dfrac{\sqrt3}2$．$0^\circ\leqq\theta\leqq180^\circ$ より\quad \kotae{$\theta=30^\circ$}
+\begin{hosoku}
+（$\vec a$ は $x$ 軸と $60^\circ$，$\vec b$ は $30^\circ$ をなすので，差の $30^\circ$ と一致．）
+\end{hosoku}
 \begin{center}
 \begin{tikzpicture}[x=13mm,y=13mm]
 \ax{-0.4}{2}{-0.4}{2}
@@ -4074,13 +4327,15 @@ $\overrightarrow{\mathrm{OI}}=\dfrac7{12}\overrightarrow{\mathrm{OD}}=\dfrac7{12
 \textbf{2}\ 単位ベクトルは大きさ1の条件も加える\\
 \textbf{3}\ 連立して解く
 \end{steps}
-(1)\ $\vec a\cdot\vec b=2x+3\cdot(-4)=2x-12=0$ より\quad \kotae{$x=6$}\\[2pt]
+(1)\ $\vec a\cdot\vec b=2x+3\cdot(-4)=2x-12=0$ より\quad \kotae{$x=6$}\\[10pt]
 (2)\ 求める単位ベクトルを $(x,\ y)$ とすると\\
 \hspace*{1.5em}垂直：$3x+4y=0$ ……①，\quad 単位ベクトル：$x^2+y^2=1$ ……②\\
 \hspace*{1.5em}①より $y=-\dfrac34x$．②に代入して $x^2+\dfrac9{16}x^2=1$，$\dfrac{25}{16}x^2=1$，$x=\pm\dfrac45$\\
 \hspace*{1.5em}$x=\dfrac45$ のとき $y=-\dfrac35$，\quad $x=-\dfrac45$ のとき $y=\dfrac35$\\
-\hspace*{1.5em}よって\quad \kotae{$\left(\dfrac45,\ -\dfrac35\right)$，\quad $\left(-\dfrac45,\ \dfrac35\right)$}\\
-\hspace*{1.5em}\point{垂直な単位ベクトルは向きが逆の2つある}
+\hspace*{1.5em}よって\quad \kotae{$\left(\dfrac45,\ -\dfrac35\right)$，\quad $\left(-\dfrac45,\ \dfrac35\right)$}
+\begin{hosoku}
+\point{垂直な単位ベクトルは向きが逆の2つある}
+\end{hosoku}
 \begin{center}
 \begin{tikzpicture}[x=16mm,y=16mm]
 \ax{-1.3}{1.6}{-1}{1.4}
@@ -4109,8 +4364,10 @@ $\overrightarrow{\mathrm{OI}}=\dfrac7{12}\overrightarrow{\mathrm{OD}}=\dfrac7{12
 \end{center}
 $\vec a=\overrightarrow{\mathrm{OA}}=(3,\ 1)$，$\vec b=\overrightarrow{\mathrm{OB}}=(1,\ 2)$ とする．\\
 \hspace*{1.5em}$|\vec a|^2=9+1=10$，\quad $|\vec b|^2=1+4=5$，\quad $\vec a\cdot\vec b=3\cdot1+1\cdot2=5$\\[2pt]
-$S=\dfrac12\sqrt{|\vec a|^2|\vec b|^2-(\vec a\cdot\vec b)^2}=\dfrac12\sqrt{10\cdot5-5^2}=\dfrac12\sqrt{25}={}$\kotae{$\dfrac52$}\\[2pt]
+$S=\dfrac12\sqrt{|\vec a|^2|\vec b|^2-(\vec a\cdot\vec b)^2}=\dfrac12\sqrt{10\cdot5-5^2}=\dfrac12\sqrt{25}={}$\kotae{$\dfrac52$}
+\begin{hosoku}
 （成分では $S=\dfrac12|a_1b_2-a_2b_1|=\dfrac12|3\cdot2-1\cdot1|=\dfrac52$ でも同じ）
+\end{hosoku}
 \end{kai}
 
 \ans{153}{内積（Ⅳ）}
@@ -4137,8 +4394,10 @@ $0^\circ\leqq\theta\leqq180^\circ$ より\quad \kotae{$\theta=60^\circ$}
 \end{steps}
 $\vec a\cdot\vec b=4\cdot3+2\cdot1=14$，\quad $|\vec b|^2=3^2+1^2=10$\\
 \kousiki[定理]{$\vec a$ の $\vec b$ 方向への正射影ベクトル\quad $\dfrac{\vec a\cdot\vec b}{|\vec b|^2}\vec b$}
-正射影ベクトルは\quad $\dfrac{14}{10}(3,\ 1)=\dfrac75(3,\ 1)={}$\kotae{$\left(\dfrac{21}5,\ \dfrac75\right)$}\\[2pt]
+正射影ベクトルは\quad $\dfrac{14}{10}(3,\ 1)=\dfrac75(3,\ 1)={}$\kotae{$\left(\dfrac{21}5,\ \dfrac75\right)$}
+\begin{hosoku}
 （確認：$\vec a-\left(\dfrac{21}5,\ \dfrac75\right)=\left(-\dfrac15,\ \dfrac35\right)$ と $\vec b$ の内積は $-\dfrac35+\dfrac35=0$ で垂直．）
+\end{hosoku}
 \begin{center}
 \begin{tikzpicture}[x=10mm,y=10mm]
 \ax{-0.5}{5}{-0.5}{2.6}
@@ -4157,10 +4416,12 @@ $\vec a\cdot\vec b=4\cdot3+2\cdot1=14$，\quad $|\vec b|^2=3^2+1^2=10$\\
 \end{steps}
 (1)\ $(x,\ y)=(1,\ 2)+t(3,\ -1)$，すなわち\quad $x=1+3t$，\quad $y=2-t$\\
 \hspace*{1.5em}第2式より $t=2-y$．第1式に代入して $x=1+3(2-y)=7-3y$．\\
-\hspace*{1.5em}よって\quad \kotae{$x+3y-7=0$}\\[2pt]
+\hspace*{1.5em}よって\quad \kotae{$x+3y-7=0$}\\[10pt]
 (2)\ 直線上の点を $\mathrm P(x,\ y)$ とすると，$\vec n\perp\overrightarrow{\mathrm{AP}}$ より $\vec n\cdot\overrightarrow{\mathrm{AP}}=0$\quad （A は点 $(2,\ -1)$）\\
-\hspace*{1.5em}$2(x-2)+3(y+1)=0$，すなわち\quad \kotae{$2x+3y-1=0$}\\
-\hspace*{1.5em}\point{法線ベクトル $(a,\ b)$ の成分が，そのまま直線の式の $x,\ y$ の係数になる}
+\hspace*{1.5em}$2(x-2)+3(y+1)=0$，すなわち\quad \kotae{$2x+3y-1=0$}
+\begin{hosoku}
+\point{法線ベクトル $(a,\ b)$ の成分が，そのまま直線の式の $x,\ y$ の係数になる}
+\end{hosoku}
 \begin{center}
 \begin{tikzpicture}[x=5mm,y=5mm]
 \ax{-1}{7.5}{-0.5}{3.4}
@@ -4192,8 +4453,10 @@ $\vec p-\vec a=\overrightarrow{\mathrm{AP}}$，$\vec p-\vec b=\overrightarrow{\m
 これは「$\overrightarrow{\mathrm{AP}}\perp\overrightarrow{\mathrm{BP}}$」または「P が A または B に一致する」ことを表す．\\
 よって P の全体は\quad AB を直径とする円\\[2pt]
 中心は AB の中点\quad $\left(\dfrac{1+3}2,\ \dfrac{0+4}2\right)=(2,\ 2)$\\
-半径は\quad $\dfrac12\mathrm{AB}=\dfrac12\sqrt{(3-1)^2+(4-0)^2}=\dfrac12\sqrt{20}={}$\kotae{$\sqrt5$}\\[2pt]
+半径は\quad $\dfrac12\mathrm{AB}=\dfrac12\sqrt{(3-1)^2+(4-0)^2}=\dfrac12\sqrt{20}={}$\kotae{$\sqrt5$}
+\begin{hosoku}
 （成分で計算すると $(x-1)(x-3)+y(y-4)=0$，すなわち $(x-2)^2+(y-2)^2=5$．）
+\end{hosoku}
 \begin{center}
 \begin{tikzpicture}[x=8mm,y=8mm]
 \ax{-0.5}{4.6}{-0.5}{4.8}
@@ -4220,7 +4483,7 @@ $\vec p-\vec a=\overrightarrow{\mathrm{AP}}$，$\vec p-\vec b=\overrightarrow{\m
 \end{steps}
 (1)\ $s+t=1$ より $t=1-s$ で，$\overrightarrow{\mathrm{OP}}=(1-s)\overrightarrow{\mathrm{OA}}+s\overrightarrow{\mathrm{OB}}$．\\
 \kousiki[性質]{$\overrightarrow{\mathrm{OP}}=s\overrightarrow{\mathrm{OA}}+t\overrightarrow{\mathrm{OB}}$，$s+t=1$，$s,\ t\geqq0$ ⇔ P は線分 AB 上}
-\hspace*{1.5em}これは $\overrightarrow{\mathrm{AP}}=s\overrightarrow{\mathrm{AB}}$ を表し，$0\leqq s\leqq1$ だから P は\quad \kotae{線分 AB}\\[2pt]
+\hspace*{1.5em}これは $\overrightarrow{\mathrm{AP}}=s\overrightarrow{\mathrm{AB}}$ を表し，$0\leqq s\leqq1$ だから P は\quad \kotae{線分 AB}\\[10pt]
 (2)\ $s+t=2$ の両辺を2で割ると\quad $\dfrac s2+\dfrac t2=1$\\
 \hspace*{1.5em}$\overrightarrow{\mathrm{OP}}=\dfrac s2(2\overrightarrow{\mathrm{OA}})+\dfrac t2(2\overrightarrow{\mathrm{OB}})$ と変形し，$\overrightarrow{\mathrm{OA'}}=2\overrightarrow{\mathrm{OA}}$，$\overrightarrow{\mathrm{OB'}}=2\overrightarrow{\mathrm{OB}}$ とすると\\
 \hspace*{1.5em}$\overrightarrow{\mathrm{OP}}=\dfrac s2\overrightarrow{\mathrm{OA'}}+\dfrac t2\overrightarrow{\mathrm{OB'}}$，\quad $\dfrac s2+\dfrac t2=1$，\quad $\dfrac s2\geqq0$，$\dfrac t2\geqq0$\\
@@ -4234,7 +4497,7 @@ $\vec p-\vec a=\overrightarrow{\mathrm{AP}}$，$\vec p-\vec b=\overrightarrow{\m
 
 \ans{158}{軌跡（Ⅱ）}
 \begin{kai}
-\housin{\point{$s+t=k$ と固定して}類題157と同様に考えると，P は線分 $\mathrm A_k\mathrm B_k$ 上を動く．$k$ を1から2まで動かしたときに線分が通過する範囲を考える．}
+\housin{\point{$s+t=k$ と固定して}問題157と同様に考えると，P は線分 $\mathrm A_k\mathrm B_k$ 上を動く．$k$ を1から2まで動かしたときに線分が通過する範囲を考える．}
 \begin{steps}
 \textbf{1}\ $s+t=k$ と固定して，P が動く線分を求める\\
 \textbf{2}\ $k$ を動かして線分の通過範囲を考える\\
@@ -4268,11 +4531,15 @@ $\triangle\mathrm{OA_2B_2}$ は $\triangle\mathrm{OAB}$ を2倍に拡大した�
 \end{tikzpicture}
 \end{center}
 平行四辺形 OACB では\quad $\overrightarrow{\mathrm{OC}}=\overrightarrow{\mathrm{OA}}+\overrightarrow{\mathrm{AC}}=\vec a+\vec b$，\quad $\overrightarrow{\mathrm{AB}}=\overrightarrow{\mathrm{OB}}-\overrightarrow{\mathrm{OA}}=\vec b-\vec a$\\[2pt]
-$\overrightarrow{\mathrm{OC}}\cdot\overrightarrow{\mathrm{AB}}=(\vec b+\vec a)\cdot(\vec b-\vec a)=|\vec b|^2-|\vec a|^2$\\
-（$\vec a\cdot\vec b$ と $\vec b\cdot\vec a$ の項は打ち消しあう．）\\[2pt]
+$\overrightarrow{\mathrm{OC}}\cdot\overrightarrow{\mathrm{AB}}=(\vec b+\vec a)\cdot(\vec b-\vec a)=|\vec b|^2-|\vec a|^2$
+\begin{hosoku}
+（$\vec a\cdot\vec b$ と $\vec b\cdot\vec a$ の項は打ち消しあう．）
+\end{hosoku}
 $\overrightarrow{\mathrm{OC}}\neq\vec0$，$\overrightarrow{\mathrm{AB}}\neq\vec0$ だから\\
-\hspace*{1.5em}$\mathrm{OC}\perp\mathrm{AB}\iff\overrightarrow{\mathrm{OC}}\cdot\overrightarrow{\mathrm{AB}}=0\iff|\vec b|^2-|\vec a|^2=0\iff|\vec a|=|\vec b|$\\
-\hspace*{1.5em}（$|\vec a|,\ |\vec b|\geqq0$ なので，2乗が等しければ大きさも等しい）\\
+\hspace*{1.5em}$\mathrm{OC}\perp\mathrm{AB}\iff\overrightarrow{\mathrm{OC}}\cdot\overrightarrow{\mathrm{AB}}=0\iff|\vec b|^2-|\vec a|^2=0\iff|\vec a|=|\vec b|$
+\begin{hosoku}
+（$|\vec a|,\ |\vec b|\geqq0$ なので，2乗が等しければ大きさも等しい）
+\end{hosoku}
 よって示された．（$|\vec a|=|\vec b|$ のとき平行四辺形はひし形で，「ひし形の対角線は直交する」ことを表している．）
 \end{kai}
 
@@ -4284,7 +4551,7 @@ $\overrightarrow{\mathrm{OC}}\neq\vec0$，$\overrightarrow{\mathrm{AB}}\neq\vec0
 \textbf{2}\ 等距離は距離の2乗で比べる
 \end{steps}
 (1)\ $\mathrm{AB}=\sqrt{(4-1)^2+(-2-2)^2+(3-3)^2}=\sqrt{9+16+0}=5$\\
-\hspace*{1.5em}中点は\quad $\left(\dfrac{1+4}2,\ \dfrac{2-2}2,\ \dfrac{3+3}2\right)={}$\kotae{$\left(\dfrac52,\ 0,\ 3\right)$}\\[2pt]
+\hspace*{1.5em}中点は\quad $\left(\dfrac{1+4}2,\ \dfrac{2-2}2,\ \dfrac{3+3}2\right)={}$\kotae{$\left(\dfrac52,\ 0,\ 3\right)$}\\[10pt]
 (2)\ $y$ 軸上の点を $\mathrm P(0,\ y,\ 0)$ とする．$\mathrm{AP}^2=\mathrm{BP}^2$ より\\
 \hspace*{1.5em}$1^2+(y-2)^2+3^2=4^2+(y+2)^2+3^2$\\
 \hspace*{1.5em}$y^2-4y+14=y^2+4y+29$，\quad $-8y=15$，\quad $y=-\dfrac{15}8$\\
@@ -4300,14 +4567,16 @@ $\overrightarrow{\mathrm{OC}}\neq\vec0$，$\overrightarrow{\mathrm{AB}}\neq\vec0
 \textbf{3}\ 大きさの条件で決める
 \end{steps}
 (1)\ $|\vec a|=\sqrt{1^2+2^2+(-2)^2}=\sqrt9=3$\\
-\hspace*{1.5em}$\vec a\cdot\vec b=1\cdot2+2\cdot0+(-2)\cdot1={}$\kotae{$0$}\quad （$\vec a\perp\vec b$ である）\\[2pt]
+\hspace*{1.5em}$\vec a\cdot\vec b=1\cdot2+2\cdot0+(-2)\cdot1={}$\kotae{$0$}\quad （$\vec a\perp\vec b$ である）\\[10pt]
 (2)\ $\vec n=(x,\ y,\ z)$ とすると\\
 \hspace*{1.5em}$\vec n\cdot\vec a=x+2y-2z=0$ ……①，\quad $\vec n\cdot\vec b=2x+z=0$ ……②\\
 \hspace*{1.5em}②より $z=-2x$．①に代入して $x+2y+4x=0$，$y=-\dfrac52x$．\\
 \hspace*{1.5em}$\vec n=\left(x,\ -\dfrac52x,\ -2x\right)=\dfrac x2(2,\ -5,\ -4)$\\
 \hspace*{1.5em}$|(2,\ -5,\ -4)|=\sqrt{4+25+16}=\sqrt{45}=3\sqrt5$ だから，大きさ3にするには $\dfrac{3}{3\sqrt5}=\dfrac1{\sqrt5}$ 倍する．\\
-\hspace*{1.5em}よって\quad $\pm\dfrac{1}{\sqrt5}(2,\ -5,\ -4)$，すなわち\quad \kotae{$\pm\left(\dfrac{2}{\sqrt5},\ -\dfrac{5}{\sqrt5},\ -\dfrac{4}{\sqrt5}\right)$}\\
-\hspace*{1.5em}（確認：$(2,\ -5,\ -4)\cdot(1,\ 2,\ -2)=2-10+8=0$，$(2,\ -5,\ -4)\cdot(2,\ 0,\ 1)=4-4=0$）
+\hspace*{1.5em}よって\quad $\pm\dfrac{1}{\sqrt5}(2,\ -5,\ -4)$，すなわち\quad \kotae{$\pm\left(\dfrac{2}{\sqrt5},\ -\dfrac{5}{\sqrt5},\ -\dfrac{4}{\sqrt5}\right)$}
+\begin{hosoku}
+（確認：$(2,\ -5,\ -4)\cdot(1,\ 2,\ -2)=2-10+8=0$，$(2,\ -5,\ -4)\cdot(2,\ 0,\ 1)=4-4=0$）
+\end{hosoku}
 \end{kai}
 
 \ans{162}{三角形の面積}
@@ -4341,8 +4610,10 @@ A を原点とすると，$\mathrm B(2,\ 0,\ 0)$，$\mathrm D(0,\ 1,\ 0)$，$\ma
 \hspace*{1.5em}$\mathrm G(2,\ 1,\ 1)$（A の対頂点），\quad $\mathrm H(0,\ 1,\ 1)$（E の上の面で D の真上）\\[2pt]
 $\overrightarrow{\mathrm{AG}}=(2,\ 1,\ 1)$，\quad $\overrightarrow{\mathrm{BH}}=(0-2,\ 1-0,\ 1-0)=(-2,\ 1,\ 1)$\\
 $\overrightarrow{\mathrm{AG}}\cdot\overrightarrow{\mathrm{BH}}=-4+1+1=-2$，\quad $|\overrightarrow{\mathrm{AG}}|=|\overrightarrow{\mathrm{BH}}|=\sqrt{4+1+1}=\sqrt6$\\[2pt]
-$\cos\theta=\dfrac{-2}{\sqrt6\cdot\sqrt6}={}$\kotae{$-\dfrac13$}\\
+$\cos\theta=\dfrac{-2}{\sqrt6\cdot\sqrt6}={}$\kotae{$-\dfrac13$}
+\begin{hosoku}
 （ベクトル $\overrightarrow{\mathrm{AG}}$，$\overrightarrow{\mathrm{BH}}$ のなす角としての答え．2直線のなす鋭角を問われたら $\cos\theta=\dfrac13$ になる．）
+\end{hosoku}
 \end{kai}
 
 \ans{164}{四面体（Ⅰ）}
@@ -4359,7 +4630,7 @@ $\cos\theta=\dfrac{-2}{\sqrt6\cdot\sqrt6}={}$\kotae{$-\dfrac13$}\\
 \end{tikzpicture}
 \end{center}
 (1)\ G は $\triangle\mathrm{ABC}$ の重心だから\quad $\overrightarrow{\mathrm{OG}}=\dfrac{\vec a+\vec b+\vec c}3$\\
-\hspace*{1.5em}P は OG を $3:1$ に内分するので\quad $\overrightarrow{\mathrm{OP}}=\dfrac34\overrightarrow{\mathrm{OG}}={}$\kotae{$\dfrac{\vec a+\vec b+\vec c}4$}\\[2pt]
+\hspace*{1.5em}P は OG を $3:1$ に内分するので\quad $\overrightarrow{\mathrm{OP}}=\dfrac34\overrightarrow{\mathrm{OG}}={}$\kotae{$\dfrac{\vec a+\vec b+\vec c}4$}\\[10pt]
 (2)\ Q は $\triangle\mathrm{OBC}$ の重心だから\quad $\overrightarrow{\mathrm{OQ}}=\dfrac{\vec0+\vec b+\vec c}3=\dfrac{\vec b+\vec c}3$\\
 \hspace*{1.5em}$\overrightarrow{\mathrm{AP}}=\overrightarrow{\mathrm{OP}}-\overrightarrow{\mathrm{OA}}=\dfrac{\vec a+\vec b+\vec c}4-\vec a=\dfrac{-3\vec a+\vec b+\vec c}4$\\[2pt]
 \hspace*{1.5em}$\overrightarrow{\mathrm{AQ}}=\overrightarrow{\mathrm{OQ}}-\overrightarrow{\mathrm{OA}}=\dfrac{\vec b+\vec c}3-\vec a=\dfrac{-3\vec a+\vec b+\vec c}3$\\[2pt]
@@ -4385,8 +4656,10 @@ X は直線 OD 上にあるので，実数 $k$ を用いて\\
 X は平面 ABC 上にあるので，\point{係数の和が1}：\\
 \kousiki[性質]{$\overrightarrow{\mathrm{OX}}=s\vec a+t\vec b+u\vec c$ のとき，X が平面 ABC 上 ⇔ $s+t+u=1$}
 \hspace*{1.5em}$\dfrac k2+\dfrac k3+k=1$，\quad $\dfrac{11}6k=1$，\quad $k=\dfrac6{11}$\\[2pt]
-よって\quad $\overrightarrow{\mathrm{OX}}={}$\kotae{$\dfrac3{11}\vec a+\dfrac2{11}\vec b+\dfrac6{11}\vec c$}\\
+よって\quad $\overrightarrow{\mathrm{OX}}={}$\kotae{$\dfrac3{11}\vec a+\dfrac2{11}\vec b+\dfrac6{11}\vec c$}
+\begin{hosoku}
 （$\vec a,\ \vec b,\ \vec c$ は同じ平面上にない（1次独立）ので，係数の比較ができる．）
+\end{hosoku}
 \end{kai}
 
 \ans{166}{垂線の足のベクトル}
@@ -4423,16 +4696,20 @@ $\mathrm{OH}=\sqrt{\dfrac19+\dfrac19+\dfrac49}=\sqrt{\dfrac69}={}$\kotae{$\dfrac
 \begin{center}
 \begin{tikzpicture}[scale=0.9]
 \draw[thick,blue!60!black] (0.250,2.486)--(-1.400,-0.608);\draw[thick] (0.250,2.486)--(1.800,0.000);\draw[thick] (0.250,2.486)--(0.100,0.532);\draw[thick] (-1.400,-0.608)--(1.800,0.000);\draw[thick] (-1.400,-0.608)--(0.100,0.532);\draw[thick,red!70!black,dashed] (1.800,0.000)--(0.100,0.532);\node[above] at (0.250,2.486){\scriptsize O};\node[below] at (-1.400,-0.608){\scriptsize A};\node[right] at (1.800,0.000){\scriptsize B};\node[left] at (0.100,0.532){\scriptsize C};
-\end{tikzpicture}\\
-\hspace*{1.5em}（青の辺 OA と，赤の辺 BC がねじれの位置で垂直になる）
+\end{tikzpicture}
+\begin{hosoku}
+（青の辺 OA と，赤の辺 BC がねじれの位置で垂直になる）
+\end{hosoku}
 \end{center}
 正四面体の1辺の長さを1とすると\quad $|\vec a|=|\vec b|=|\vec c|=1$\\
 各面は正三角形なので，$\vec a$ と $\vec b$，$\vec a$ と $\vec c$ のなす角はともに $60^\circ$．\\
 \hspace*{1.5em}$\vec a\cdot\vec b=\vec a\cdot\vec c=1\cdot1\cdot\cos60^\circ=\dfrac12$\\[2pt]
 $\overrightarrow{\mathrm{BC}}=\vec c-\vec b$ だから\\
 \hspace*{1.5em}$\overrightarrow{\mathrm{OA}}\cdot\overrightarrow{\mathrm{BC}}=\vec a\cdot(\vec c-\vec b)=\vec a\cdot\vec c-\vec a\cdot\vec b=\dfrac12-\dfrac12=0$\\
-$\overrightarrow{\mathrm{OA}}\neq\vec0$，$\overrightarrow{\mathrm{BC}}\neq\vec0$ だから\quad \kotae{$\mathrm{OA}\perp\mathrm{BC}$}\\
+$\overrightarrow{\mathrm{OA}}\neq\vec0$，$\overrightarrow{\mathrm{BC}}\neq\vec0$ だから\quad \kotae{$\mathrm{OA}\perp\mathrm{BC}$}
+\begin{hosoku}
 （1辺の長さを1としなくても，$\vec a\cdot\vec b=\vec a\cdot\vec c$ であることから同様に示せる．）
+\end{hosoku}
 \end{kai}
 
 \ans{168}{球と直線}
@@ -4445,8 +4722,11 @@ $\overrightarrow{\mathrm{OA}}\neq\vec0$，$\overrightarrow{\mathrm{BC}}\neq\vec0
 球面 $S$ は中心 $(1,\ -2,\ 2)$，半径3．\\[2pt]
 \kousiki[定理]{中心 $(a,b,c)$，半径 $r$ の球面\quad $(x-a)^2+(y-b)^2+(z-c)^2=r^2$}
 (1)\ $z=0$ を代入して\quad $(x-1)^2+(y+2)^2+4=9$，\quad $(x-1)^2+(y+2)^2=5$\\
-\hspace*{1.5em}$xy$ 平面上で，\kotae{中心 $(1,\ -2,\ 0)$，半径 $\sqrt5$ の円}\\
-\hspace*{1.5em}（球の中心と $xy$ 平面の距離は2なので，三平方の定理で半径 $\sqrt{3^2-2^2}=\sqrt5$ としてもよい．）\\[2pt]
+\hspace*{1.5em}$xy$ 平面上で，\kotae{中心 $(1,\ -2,\ 0)$，半径 $\sqrt5$ の円}
+\begin{hosoku}
+（球の中心と $xy$ 平面の距離は2なので，三平方の定理で半径 $\sqrt{3^2-2^2}=\sqrt5$ としてもよい．）
+\end{hosoku}
+\vspace{8pt}
 (2)\ $y=0$，$z=0$ を代入して\quad $(x-1)^2+4+4=9$，\quad $(x-1)^2=1$，\quad $x=0,\ 2$\\
 \hspace*{1.5em}交点は\quad \kotae{$(0,\ 0,\ 0)$，\quad $(2,\ 0,\ 0)$}
 \end{kai}
@@ -4463,8 +4743,10 @@ $\overrightarrow{\mathrm{OA}}\neq\vec0$，$\overrightarrow{\mathrm{BC}}\neq\vec0
 2枚の3を $3_a$，$3_b$ と区別すると，取り出し方は ${}_4\mathrm C_2=6$ 通りで，これらは同様に確からしい．\\
 \hspace*{1.5em}$\{1,\ 2\}$：和3\qquad $\{1,\ 3_a\}$，$\{1,\ 3_b\}$：和4\qquad $\{2,\ 3_a\}$，$\{2,\ 3_b\}$：和5\qquad $\{3_a,\ 3_b\}$：和6\\[2pt]
 $X$ の確率分布は\\[2pt]
-\hspace*{1.5em}$\begin{array}{c|cccc|c}X&3&4&5&6&\text{計}\\ \hline P&\frac16&\frac26&\frac26&\frac16&1\end{array}$\\[4pt]
+\hspace*{1.5em}$\begin{array}{c|cccc|c}X&3&4&5&6&\text{計}\\ \hline P&\frac16&\frac26&\frac26&\frac16&1\end{array}$
+\begin{hosoku}
 \point{確率の合計が1になることを確かめる}
+\end{hosoku}
 \end{kai}
 
 \ans{170}{確率変数の期待値}
@@ -4473,10 +4755,12 @@ $X$ の確率分布は\\[2pt]
 \begin{steps}
 \textbf{1}\ （値）×（確率）の和を計算する
 \end{steps}
-類題169の確率分布より\\
+問題169の確率分布より\\
 \kousiki[定義]{$E(X)=\sum x_kp_k$}
-\hspace*{1.5em}$E(X)=3\cdot\dfrac16+4\cdot\dfrac26+5\cdot\dfrac26+6\cdot\dfrac16=\dfrac{3+8+10+6}6=\dfrac{27}6={}$\kotae{$\dfrac92$}\\
+\hspace*{1.5em}$E(X)=3\cdot\dfrac16+4\cdot\dfrac26+5\cdot\dfrac26+6\cdot\dfrac16=\dfrac{3+8+10+6}6=\dfrac{27}6={}$\kotae{$\dfrac92$}
+\begin{hosoku}
 （分布は $X=\dfrac92$ に関して対称なので，期待値が $\dfrac92$ になることは計算前からわかる．）
+\end{hosoku}
 \end{kai}
 
 \ans{171}{確率変数の変換後の期待値}
@@ -4485,8 +4769,10 @@ $X$ の確率分布は\\[2pt]
 \begin{steps}
 \textbf{1}\ $E(aX+b)=aE(X)+b$ を使う
 \end{steps}
-$E(Y)=E(2X-3)=2E(X)-3=2\cdot\dfrac92-3=9-3={}$\kotae{$6$}\\
+$E(Y)=E(2X-3)=2E(X)-3=2\cdot\dfrac92-3=9-3={}$\kotae{$6$}
+\begin{hosoku}
 （確認：$Y$ のとる値は $3,\ 5,\ 7,\ 9$ で，確率はそれぞれ $\dfrac16,\ \dfrac26,\ \dfrac26,\ \dfrac16$．$\dfrac{3+10+14+9}6=6$）
+\end{hosoku}
 \end{kai}
 
 \ans{172}{確率変数の分散・標準偏差}
@@ -4500,8 +4786,10 @@ $E(Y)=E(2X-3)=2E(X)-3=2\cdot\dfrac92-3=9-3={}$\kotae{$6$}\\
 $E(X^2)=3^2\cdot\dfrac16+4^2\cdot\dfrac26+5^2\cdot\dfrac26+6^2\cdot\dfrac16=\dfrac{9+32+50+36}{6}=\dfrac{127}6$\\[2pt]
 $V(X)=E(X^2)-\{E(X)\}^2=\dfrac{127}6-\left(\dfrac92\right)^2=\dfrac{127}6-\dfrac{81}4=\dfrac{254-243}{12}=\dfrac{11}{12}$\\[2pt]
 \kousiki[定理]{$V(X)=E(X^2)-\{E(X)\}^2$}
-$\sigma(X)=\sqrt{\dfrac{11}{12}}=\dfrac{\sqrt{11}}{2\sqrt3}={}$\kotae{$\dfrac{\sqrt{33}}6$}\\
+$\sigma(X)=\sqrt{\dfrac{11}{12}}=\dfrac{\sqrt{11}}{2\sqrt3}={}$\kotae{$\dfrac{\sqrt{33}}6$}
+\begin{hosoku}
 （偏差で計算すると：偏差は $-\dfrac32,\ -\dfrac12,\ \dfrac12,\ \dfrac32$ で，$\dfrac94\cdot\dfrac16\cdot2+\dfrac14\cdot\dfrac26\cdot2=\dfrac34+\dfrac16=\dfrac{11}{12}$）
+\end{hosoku}
 \end{kai}
 
 \ans{173}{確率変数の変換後の分散・標準偏差}
@@ -4512,8 +4800,10 @@ $\sigma(X)=\sqrt{\dfrac{11}{12}}=\dfrac{\sqrt{11}}{2\sqrt3}={}$\kotae{$\dfrac{\s
 \textbf{2}\ $\sigma(aX+b)=|a|\sigma(X)$
 \end{steps}
 $V(Y)=V(2X-3)=2^2V(X)=4\cdot\dfrac{11}{12}=\dfrac{11}3$\\[2pt]
-$\sigma(Y)=|2|\sigma(X)=2\cdot\dfrac{\sqrt{33}}6={}$\kotae{$\dfrac{\sqrt{33}}3$}\\
+$\sigma(Y)=|2|\sigma(X)=2\cdot\dfrac{\sqrt{33}}6={}$\kotae{$\dfrac{\sqrt{33}}3$}
+\begin{hosoku}
 \point{$V(Y)=2V(X)-3$ や $V(Y)=2V(X)$ としない．分散は2乗の単位なので $a^2$ 倍}
+\end{hosoku}
 \end{kai}
 
 \ans{174}{2つの確率変数が独立であるときの積の期待値}
@@ -4527,8 +4817,10 @@ $E(X)=\dfrac{1+2+3+4+5+6}{6}=\dfrac72$，\quad $E(Y)=1\cdot\dfrac12+0\cdot\dfrac
 $E(X+Y)=E(X)+E(Y)=\dfrac72+\dfrac12=4$\\[2pt]
 サイコロと硬貨は互いに影響しないので，$X$ と $Y$ は独立．よって\\
 \kousiki[定理]{$X,\ Y$ が独立のとき\quad $E(XY)=E(X)E(Y)$}
-\hspace*{1.5em}$E(XY)=E(X)E(Y)=\dfrac72\cdot\dfrac12={}$\kotae{$\dfrac74$}\\
+\hspace*{1.5em}$E(XY)=E(X)E(Y)=\dfrac72\cdot\dfrac12={}$\kotae{$\dfrac74$}
+\begin{hosoku}
 （直接：$XY$ は裏なら0，表なら $X$ なので $E(XY)=\dfrac12\cdot\dfrac72=\dfrac74$）
+\end{hosoku}
 \end{kai}
 
 \ans{175}{2つの確率変数が独立であるときの分散}
@@ -4567,9 +4859,12 @@ $\sigma(X)=\sqrt{25}={}$\kotae{$5$}
 \textbf{2}\ 確率は区間での積分（面積）\\
 \textbf{3}\ 期待値は $\int xf(x)\,dx$
 \end{steps}
-(1)\ $\displaystyle\int_0^2ax\,dx=a\left[\frac{x^2}2\right]_0^2=2a=1$ より\quad \kotae{$a=\dfrac12$}\\[2pt]
-(2)\ $P(1\leqq X\leqq2)=\displaystyle\int_1^2\frac x2\,dx=\left[\frac{x^2}4\right]_1^2=1-\frac14={}$\kotae{$\frac34$}\\
-\hspace*{1.5em}（グラフは原点を通る直線なので，台形の面積 $\dfrac12\left(\dfrac12+1\right)\cdot1=\dfrac34$ としてもよい．）\\[2pt]
+(1)\ $\displaystyle\int_0^2ax\,dx=a\left[\frac{x^2}2\right]_0^2=2a=1$ より\quad \kotae{$a=\dfrac12$}\\[10pt]
+(2)\ $P(1\leqq X\leqq2)=\displaystyle\int_1^2\frac x2\,dx=\left[\frac{x^2}4\right]_1^2=1-\frac14={}$\kotae{$\frac34$}
+\begin{hosoku}
+（グラフは原点を通る直線なので，台形の面積 $\dfrac12\left(\dfrac12+1\right)\cdot1=\dfrac34$ としてもよい．）
+\end{hosoku}
+\vspace{8pt}
 (3)\ $E(X)=\displaystyle\int_0^2x\cdot\frac x2\,dx=\left[\frac{x^3}6\right]_0^2=\frac86={}$\kotae{$\frac43$}
 \end{kai}
 
@@ -4584,11 +4879,13 @@ $\sigma(X)=\sqrt{25}={}$\kotae{$5$}
 $X$ は $N(50,\ 10^2)$ にしたがうので，$Z=\dfrac{X-50}{10}$ は $N(0,\ 1)$ にしたがう．\\[2pt]
 \kousiki[定理]{$X$ が $N(m,\sigma^2)$ にしたがうとき，$Z=\dfrac{X-m}\sigma$ は $N(0,1)$ にしたがう}
 (1)\ $X\geqq65\iff Z\geqq\dfrac{65-50}{10}=1.5$\\
-\hspace*{1.5em}$P(X\geqq65)=P(Z\geqq1.5)=P(Z\geqq0)-P(0\leqq Z\leqq1.5)=0.5-0.4332={}$\kotae{$0.0668$}\\[2pt]
+\hspace*{1.5em}$P(X\geqq65)=P(Z\geqq1.5)=P(Z\geqq0)-P(0\leqq Z\leqq1.5)=0.5-0.4332={}$\kotae{$0.0668$}\\[10pt]
 (2)\ $40\leqq X\leqq70\iff-1\leqq Z\leqq2$\\
 \hspace*{1.5em}$P(-1\leqq Z\leqq2)=P(-1\leqq Z\leqq0)+P(0\leqq Z\leqq2)$\\
-\hspace*{1.5em}$=P(0\leqq Z\leqq1)+P(0\leqq Z\leqq2)=0.3413+0.4772={}$\kotae{$0.8185$}\\
-\hspace*{1.5em}\point{負の側は対称性で $P(-1\leqq Z\leqq0)=P(0\leqq Z\leqq1)$}
+\hspace*{1.5em}$=P(0\leqq Z\leqq1)+P(0\leqq Z\leqq2)=0.3413+0.4772={}$\kotae{$0.8185$}
+\begin{hosoku}
+\point{負の側は対称性で $P(-1\leqq Z\leqq0)=P(0\leqq Z\leqq1)$}
+\end{hosoku}
 \end{kai}
 
 \ans{179}{二項分布の正規近似}
@@ -4600,14 +4897,18 @@ $X$ は $N(50,\ 10^2)$ にしたがうので，$Z=\dfrac{X-50}{10}$ は $N(0,\ 1
 \textbf{3}\ 標準化して正規分布表を使う
 \end{steps}
 表の回数 $X$ は二項分布 $B\left(400,\ \dfrac12\right)$ にしたがうから\\
-\hspace*{1.5em}$E(X)=400\cdot\dfrac12=200$，\quad $V(X)=400\cdot\dfrac12\cdot\dfrac12=100$，\quad $\sigma(X)=\sqrt{100}=10$\\
-\point{$B(n,\ p)$ は $n$ が大きいとき，近似的に $N(np,\ np(1-p))$ にしたがう}\\
+\hspace*{1.5em}$E(X)=400\cdot\dfrac12=200$，\quad $V(X)=400\cdot\dfrac12\cdot\dfrac12=100$，\quad $\sigma(X)=\sqrt{100}=10$
+\begin{hosoku}
+\point{$B(n,\ p)$ は $n$ が大きいとき，近似的に $N(np,\ np(1-p))$ にしたがう}
+\end{hosoku}
 よって $X$ は近似的に正規分布 $N(200,\ 10^2)$ にしたがう．\\[2pt]
 $Z=\dfrac{X-200}{10}$ とおくと，$Z$ は近似的に標準正規分布 $N(0,\ 1)$ にしたがい\\
 \hspace*{1.5em}$X\geqq220\iff Z\geqq\dfrac{220-200}{10}=2$\\
 したがって\\
-\hspace*{1.5em}$P(X\geqq220)=P(Z\geqq2)=P(Z\geqq0)-P(0\leqq Z\leqq2)=0.5-0.4772={}$\kotae{$0.0228$}\\
+\hspace*{1.5em}$P(X\geqq220)=P(Z\geqq2)=P(Z\geqq0)-P(0\leqq Z\leqq2)=0.5-0.4772={}$\kotae{$0.0228$}
+\begin{hosoku}
 \point{正規分布表の値 $0.4772$ は $P(0\leqq Z\leqq2)$．右側の確率は $0.5$ から引いて求める}
+\end{hosoku}
 \end{kai}
 
 \ans{180}{標本平均と正規分布}
@@ -4619,10 +4920,13 @@ $Z=\dfrac{X-200}{10}$ とおくと，$Z$ は近似的に標準正規分布 $N(0,
 \end{steps}
 (1)\ $E(\overline X)=60$，\quad $\sigma(\overline X)=\dfrac{12}{\sqrt{36}}=\dfrac{12}{6}={}$\kotae{$2$}\\[2pt]
 \kousiki[定理]{$E(\overline X)=m$，\quad $\sigma(\overline X)=\dfrac\sigma{\sqrt n}$}
+\vspace{8pt}
 (2)\ $\overline X$ は近似的に $N(60,\ 2^2)$ にしたがう．$Z=\dfrac{\overline X-60}2$ とおくと\\
 \hspace*{1.5em}$\overline X\geqq63\iff Z\geqq\dfrac{63-60}2=1.5$\\
-\hspace*{1.5em}$P(\overline X\geqq63)=P(Z\geqq1.5)=0.5-0.4332={}$\kotae{$0.0668$}\\
-\hspace*{1.5em}\point{標準化には母標準偏差12ではなく，標本平均の標準偏差2を使う}
+\hspace*{1.5em}$P(\overline X\geqq63)=P(Z\geqq1.5)=0.5-0.4332={}$\kotae{$0.0668$}
+\begin{hosoku}
+\point{標準化には母標準偏差12ではなく，標本平均の標準偏差2を使う}
+\end{hosoku}
 \end{kai}
 
 \ans{181}{母平均の推定}
@@ -4635,8 +4939,10 @@ $Z=\dfrac{X-200}{10}$ とおくと，$Z$ は近似的に標準正規分布 $N(0,
 $\overline X=52.0$，$\sigma=10$，$n=100$ だから\\
 \kousiki[定理]{信頼度95\,\%の信頼区間\quad $\left[\overline X-1.96\dfrac\sigma{\sqrt n},\ \overline X+1.96\dfrac\sigma{\sqrt n}\right]$}
 \hspace*{1.5em}$1.96\cdot\dfrac{\sigma}{\sqrt n}=1.96\cdot\dfrac{10}{\sqrt{100}}=1.96\cdot1=1.96$\\[2pt]
-信頼区間は\quad $[52.0-1.96,\ 52.0+1.96]={}$\kotae{$[50.04,\ 53.96]$}（単位 g）\\
+信頼区間は\quad $[52.0-1.96,\ 52.0+1.96]={}$\kotae{$[50.04,\ 53.96]$}（単位 g）
+\begin{hosoku}
 \point{「母平均がこの区間に入る確率が95\,\%」ではなく，「このように区間をつくると，その約95\,\% が母平均を含む」という意味}
+\end{hosoku}
 \end{kai}
 
 \ans{182}{母比率の推定}
@@ -4670,8 +4976,10 @@ $Z=\dfrac{X-200}{10}$ の値は，$X=220$ のとき\quad $Z=\dfrac{220-200}{10}=
 有意水準5\,\% の両側検定の棄却域は\quad $|Z|\geqq1.96$（$P(|Z|\geqq1.96)=0.05$）\\[2pt]
 \kousiki[定義]{有意水準5\,\%の両側検定の棄却域\quad $|Z|\geqq1.96$}
 $Z=2$ は棄却域に入るので，帰無仮説は棄却される．\\
-よって，\kotae{表と裏の出やすさは等しいとはいえない}．\\
+よって，\kotae{表と裏の出やすさは等しいとはいえない}．
+\begin{hosoku}
 \point{「両側」なので，表が多すぎる場合と少なすぎる場合の両方を棄却域に入れる}
+\end{hosoku}
 \end{kai}
 
 \end{document}

@@ -271,6 +271,8 @@ class Conv:
         if env in ('kakunin', 'steps'):
             label = '確認' if env == 'kakunin' else 'STEP'
             return f'<details class="{env}"><summary>{label}</summary><div class="dbody">{self.conv(body.strip())}</div></details>'
+        if env == 'hosoku':
+            return f'<div class="notebox">{self.conv(body.strip())}</div>'
         if env == 'kai':
             return self.conv(body)
         unknown['env:' + env] = unknown.get('env:' + env, 0) + 1
